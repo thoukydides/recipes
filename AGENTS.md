@@ -35,6 +35,23 @@ Checks performed:
 
 Use it as a sanity check after bulk edits; the per-file stderr output is the quickest way to locate individual problems.
 
+`cook doctor validate` (from the [cooklang CLI](https://cooklang.org/)) validates every `.cook` file for syntax errors and metadata warnings, and checks that references between recipes resolve. Run it from the repo root with:
+
+```sh
+cook doctor validate
+```
+
+Problems are printed per file (a `📄 <path>` header followed by each warning/error and a snippet of the offending line), then a `=== Recipe References ===` section (expect `✓ All recipe references are valid`) and a `=== Validation Summary ===` with the total scanned and the warning/error counts.
+
+One warning is **expected and can be ignored** for every recipe that uses an item-count `yield` (e.g. `yield: 2%loaves`):
+
+```
+Warning: Unsupported value for key: 'yield'
+  ╰▶  Expected 'number' but got 'string'
+```
+
+The `N%unit` form is what the [cooklang conventions](https://cooklang.org/docs/conventions/) document for `yield`, so this is a known tooling gap — do not change the value to silence it. **No other warnings or errors should appear**; if any do, they indicate a real problem introduced by recent edits (e.g. a non-standard metadata key or an unresolvable recipe reference).
+
 ## File naming
 
 - One file per recipe: `<Recipe Name>.cook`, e.g. `Savoury/Bolognese.cook`.
