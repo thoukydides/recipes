@@ -11,6 +11,30 @@ Everything else in this repo (docs, tooling under `bin/`) is GitHub repository s
 
 This repo is public, and recipes are included in the [Cooklang Federation](https://recipes.cooklang.org/). Recipe content (metadata, method body, notes) should avoid inappropriate personal information — no home details, contact info, or sensitive remarks about people. Identifying an individual as a recipe source or author (e.g. `source: Mum`) is fine and encouraged.
 
+## Tooling
+
+`bin/check-metadata.ts` is a lint script for the whole collection. Run it from the repo root with:
+
+```sh
+npx tsx bin/check-metadata.ts
+```
+
+It recursively parses every `.cook` file and reports:
+
+- **stdout** — the recipe count, tag usage counts across all recipes, then a summary of problems grouped by type (with counts) or `No problems found`.
+- **stderr** — per-file problem detail: the file path, followed by an indented line for each problem.
+
+Checks performed:
+
+- `description`, `cuisine`, and `prep time`/`cook time` are present.
+- Every recipe has an `image` URL **or** a local `.jpg`/`.png` file whose name matches the recipe (optionally with a step suffix, e.g. `2.jpg`); flags a recipe that has both, and stray image files that match no recipe.
+- `source` is present, and `author` is present whenever `source` is.
+- Tags: all in kebab-case; include the `cuisine` value, any `diet` values (lowercased), and the folder path components (`savoury`/`sweet`).
+- No non-standard metadata fields are used.
+- References to other recipes (`@./...`) resolve to existing `.cook` files.
+
+Use it as a sanity check after bulk edits; the per-file stderr output is the quickest way to locate individual problems.
+
 ## File naming
 
 - One file per recipe: `<Recipe Name>.cook`, e.g. `Savoury/Bolognese.cook`.
