@@ -51,7 +51,7 @@ Only include fields that apply (e.g. omit `cook time` for no-cook recipes, omit 
 
 ## Metadata fields
 
-`description`, `source`, and `cuisine` are intended for **every** recipe. Backfilling is still in progress on older recipes, but new or updated recipes should include them.
+`description`, `source`, and `cuisine` are intended for **every** recipe. `description` is now present in all of them; backfilling `source` and `cuisine` on older recipes is still in progress. New or updated recipes should include all three.
 
 | Field | Expected? | Format / allowed values |
 |---|---|---|
