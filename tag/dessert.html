@@ -352,49 +352,54 @@
         </ol>
     </nav>
 
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
-        <div class="flex items-center gap-5 min-w-0">
-            <div class="tag-mosaic tag-cover" data-count="4" aria-hidden="true">
+    <div class="flex items-center gap-5 mb-6">
+        <div class="tag-mosaic tag-cover" data-count="4" aria-hidden="true">
+            
+            <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2013/4/16/1366124814461/Felicity-Cloakes-perfect--010.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+            <img src="https://i.guim.co.uk/img/media/74cb468838f9b20a8ba1b74f360a00654a7a1831/0_1098_5680_6797/master/5680.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+            <img src="https://www.thedailymeal.com/img/gallery/boozy-just-slightly-cherry-cheesecake-recipe/intro-1661637289.webp" alt="">
+            
+            <img src="https://www.deliaonline.com/sites/default/files/styles/16_by_9_700/public/quick_media/chocolate-buche-de-noel-chocolate-chesnut-log-zoomed-out.png" alt="">
+            
+        </div>
+        
+        <div class="flex-1 min-w-0"><div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                    <h1 class="text-display font-bold text-text break-words min-w-0">#dessert</h1>
+                    <button id="pick-recipe" type="button" class="icon-btn shrink-0 hidden" aria-label="Random recipe" title="Random recipe">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </button>
+                    
+                </div>
                 
-                <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2013/4/16/1366124814461/Felicity-Cloakes-perfect--010.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
-                
-                <img src="https://i.guim.co.uk/img/media/74cb468838f9b20a8ba1b74f360a00654a7a1831/0_1098_5680_6797/master/5680.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
-                
-                <img src="https://www.thedailymeal.com/img/gallery/boozy-just-slightly-cherry-cheesecake-recipe/intro-1661637289.webp" alt="">
-                
-                <img src="https://www.deliaonline.com/sites/default/files/styles/16_by_9_700/public/quick_media/chocolate-buche-de-noel-chocolate-chesnut-log-zoomed-out.png" alt="">
+                <div id="sort-controls" class="hidden items-center" title="Sort by:">
+    <label for="sort-field" class="sr-only">Sort by:</label><div class="relative">
+        <select id="sort-field" class="select rounded-r-none appearance-none pl-3 pr-9">
+            <option value="name">Name</option>
+            <option value="modified">Modified</option>
+            <option value="created" id="sort-created-option">Created</option>
+        </select>
+        <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+    <button id="sort-dir" type="button" class="btn rounded-l-none -ml-px px-3" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+</div>
                 
             </div>
             
-            <div class="min-w-0">
-                <h1 class="text-display font-bold text-text break-words">#dessert</h1>
-                
-                <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;,&quot;11 recipes&quot;,&quot;12 recipes&quot;,&quot;13 recipes&quot;,&quot;14 recipes&quot;,&quot;15 recipes&quot;,&quot;16 recipes&quot;,&quot;17 recipes&quot;,&quot;18 recipes&quot;,&quot;19 recipes&quot;,&quot;20 recipes&quot;,&quot;21 recipes&quot;,&quot;22 recipes&quot;,&quot;23 recipes&quot;,&quot;24 recipes&quot;,&quot;25 recipes&quot;,&quot;26 recipes&quot;,&quot;27 recipes&quot;,&quot;28 recipes&quot;,&quot;29 recipes&quot;,&quot;30 recipes&quot;,&quot;31 recipes&quot;,&quot;32 recipes&quot;,&quot;33 recipes&quot;,&quot;34 recipes&quot;,&quot;35 recipes&quot;,&quot;36 recipes&quot;]">36 recipes</p>
-                
-            </div>
+            <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;,&quot;11 recipes&quot;,&quot;12 recipes&quot;,&quot;13 recipes&quot;,&quot;14 recipes&quot;,&quot;15 recipes&quot;,&quot;16 recipes&quot;,&quot;17 recipes&quot;,&quot;18 recipes&quot;,&quot;19 recipes&quot;,&quot;20 recipes&quot;,&quot;21 recipes&quot;,&quot;22 recipes&quot;,&quot;23 recipes&quot;,&quot;24 recipes&quot;,&quot;25 recipes&quot;,&quot;26 recipes&quot;,&quot;27 recipes&quot;,&quot;28 recipes&quot;,&quot;29 recipes&quot;,&quot;30 recipes&quot;,&quot;31 recipes&quot;,&quot;32 recipes&quot;,&quot;33 recipes&quot;,&quot;34 recipes&quot;,&quot;35 recipes&quot;,&quot;36 recipes&quot;]">36 recipes</p>
+            
         </div>
-        
-        <div class="flex flex-wrap items-center gap-2">
-            <div id="sort-controls" class="hidden items-center gap-2">
-                <label for="sort-field" class="text-sm text-muted">Sort by:</label>
-                <select id="sort-field" class="select">
-                    <option value="name">Name</option>
-                    <option value="modified">Modified</option>
-                    <option value="created" id="sort-created-option">Created</option>
-                </select>
-                <button id="sort-dir" type="button" class="btn" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
-            </div><button id="pick-recipe" type="button" class="icon-btn hidden" aria-label="Random recipe" title="Random recipe">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
-                    <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                </svg>
-            </button>
-        </div>
-        
     </div>
 
     <div id="tag-refine" class="hidden flex-wrap items-center gap-2 mb-6" role="group" aria-label="Narrow down">
@@ -535,8 +540,8 @@
         <a href="../recipe/Sweet/Apple Pie.html"
    data-type="recipe"
    data-name="Apple Pie"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|british|sweet|vegetarian|pie"
    class="recipe-card">
     
@@ -588,8 +593,8 @@
         <a href="../recipe/Sweet/Bakewell Tart.html"
    data-type="recipe"
    data-name="Bakewell Tart"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|sweet|british|vegetarian"
    class="recipe-card">
     
@@ -639,8 +644,8 @@
         <a href="../recipe/Sweet/Baklava.html"
    data-type="recipe"
    data-name="Baklava"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|greek|sweet|snack|vegetarian"
    class="recipe-card">
     
@@ -690,8 +695,8 @@
         <a href="../recipe/Sweet/Banana and Walnut Bread.html"
    data-type="recipe"
    data-name="Banana and Walnut Bread"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|snack|british"
    class="recipe-card">
     
@@ -741,8 +746,8 @@
         <a href="../recipe/Sweet/Basque Cheesecake.html"
    data-type="recipe"
    data-name="Basque Cheesecake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|basque|sweet|vegetarian"
    class="recipe-card">
     
@@ -792,8 +797,8 @@
         <a href="../recipe/Sweet/Boozy Cherry Cheesecake.html"
    data-type="recipe"
    data-name="Boozy (Just Slightly) Cherry Cheesecake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|american"
    class="recipe-card">
     
@@ -843,8 +848,8 @@
         <a href="../recipe/Sweet/Buche de Noel.html"
    data-type="recipe"
    data-name="Bûche de Noël"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|french|vegetarian|christmas|sweet"
    class="recipe-card">
     
@@ -896,8 +901,8 @@
         <a href="../recipe/Sweet/Chai Bread and Butter Pudding.html"
    data-type="recipe"
    data-name="Chai Bread and Butter Pudding"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|british|pudding|sweet"
    class="recipe-card">
     
@@ -949,8 +954,8 @@
         <a href="../recipe/Sweet/Chocolate Roulade.html"
    data-type="recipe"
    data-name="Chocolate Roulade"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|french|christmas|sweet"
    class="recipe-card">
     
@@ -1000,8 +1005,8 @@
         <a href="../recipe/Sweet/Christmas Cake.html"
    data-type="recipe"
    data-name="Christmas Cake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|british|cake|christmas|sweet"
    class="recipe-card">
     
@@ -1053,8 +1058,8 @@
         <a href="../recipe/Sweet/Christmas Pudding.html"
    data-type="recipe"
    data-name="Christmas Pudding"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|british|christmas|pudding|sweet"
    class="recipe-card">
     
@@ -1104,8 +1109,8 @@
         <a href="../recipe/Sweet/Ciasto Pijak.html"
    data-type="recipe"
    data-name="Ciasto Pijak (Drunkard&#x27;s Cake)"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|cake|polish|vegetarian|sweet"
    class="recipe-card">
     
@@ -1155,8 +1160,8 @@
         <a href="../recipe/Sweet/Cinnamon Doughnuts.html"
    data-type="recipe"
    data-name="Cinnamon Doughnuts"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|doughnuts|sweet|american"
    class="recipe-card">
     
@@ -1206,8 +1211,8 @@
         <a href="../recipe/Sweet/Egg Custard.html"
    data-type="recipe"
    data-name="Egg Custard"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|custard|sweet|vegetarian|british"
    class="recipe-card">
     
@@ -1259,8 +1264,8 @@
         <a href="../recipe/Sweet/Frangipane Mince Pies.html"
    data-type="recipe"
    data-name="Frangipane Mince Pies"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|british|christmas|pie|sweet"
    class="recipe-card">
     
@@ -1310,8 +1315,8 @@
         <a href="../recipe/Sweet/Fresh Gooseberry Cake.html"
    data-type="recipe"
    data-name="Fresh Gooseberry Cake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|cake|sweet|siemens-oven|british"
    class="recipe-card">
     
@@ -1363,8 +1368,8 @@
         <a href="../recipe/Sweet/Galaktoboureko.html"
    data-type="recipe"
    data-name="Galaktoboureko"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|greek|sweet"
    class="recipe-card">
     
@@ -1412,8 +1417,8 @@
         <a href="../recipe/Sweet/German Apple Cake.html"
    data-type="recipe"
    data-name="German Apple Cake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|cake|sweet|german"
    class="recipe-card">
     
@@ -1463,8 +1468,8 @@
         <a href="../recipe/Sweet/Gingersnap Log.html"
    data-type="recipe"
    data-name="Gingersnap Log"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|british"
    class="recipe-card">
     
@@ -1512,8 +1517,8 @@
         <a href="../recipe/Sweet/Gateau aux Poire.html"
    data-type="recipe"
    data-name="Gâteau aux Poires"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|french"
    class="recipe-card">
     
@@ -1561,8 +1566,8 @@
         <a href="../recipe/Sweet/Hot Cross Buns.html"
    data-type="recipe"
    data-name="Hot Cross Buns"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|buns|bread|british|easter"
    class="recipe-card">
     
@@ -1616,8 +1621,8 @@
         <a href="../recipe/Sweet/Lemon Drizzle Cake.html"
    data-type="recipe"
    data-name="Lemon Drizzle Cake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|cake|sweet|british"
    class="recipe-card">
     
@@ -1667,8 +1672,8 @@
         <a href="../recipe/Sweet/Macarons.html"
    data-type="recipe"
    data-name="Macarons (French Style)"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|french"
    class="recipe-card">
     
@@ -1716,8 +1721,8 @@
         <a href="../recipe/Sweet/Moroccan Whole Boiled-Orange and Almond Cake.html"
    data-type="recipe"
    data-name="Moroccan Whole Boiled-Orange and Almond Cake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|cake|sweet|moroccan"
    class="recipe-card">
     
@@ -1769,8 +1774,8 @@
         <a href="../recipe/Sweet/Pancakes.html"
    data-type="recipe"
    data-name="Pancakes"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|sweet|british|vegetarian"
    class="recipe-card">
     
@@ -1818,8 +1823,8 @@
         <a href="../recipe/Sweet/Pear and Almond Cream Tart.html"
    data-type="recipe"
    data-name="Pear and Almond Cream Tart"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|tart|sweet|french"
    class="recipe-card">
     
@@ -1871,8 +1876,8 @@
         <a href="../recipe/Sweet/Raspberry Coulis.html"
    data-type="recipe"
    data-name="Raspberry Coulis"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|coulis|sweet|french"
    class="recipe-card">
     
@@ -1922,8 +1927,8 @@
         <a href="../recipe/Sweet/Rhubarb Crumble.html"
    data-type="recipe"
    data-name="Rhubarb Crumble"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|british"
    class="recipe-card">
     
@@ -1973,8 +1978,8 @@
         <a href="../recipe/Sweet/Scones.html"
    data-type="recipe"
    data-name="Scones"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|british|sweet|vegetarian"
    class="recipe-card">
     
@@ -2022,8 +2027,8 @@
         <a href="../recipe/Sweet/Semolina and Nut Halva.html"
    data-type="recipe"
    data-name="Semolina and Nut Halva"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|turkish"
    class="recipe-card">
     
@@ -2073,8 +2078,8 @@
         <a href="../recipe/Sweet/Semolina Pudding.html"
    data-type="recipe"
    data-name="Semolina Pudding"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|british|sweet|vegetarian"
    class="recipe-card">
     
@@ -2124,8 +2129,8 @@
         <a href="../recipe/Sweet/Sherry Trifle.html"
    data-type="recipe"
    data-name="Sherry Trifle"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|sweet|british"
    class="recipe-card">
     
@@ -2175,8 +2180,8 @@
         <a href="../recipe/Sweet/Stollen.html"
    data-type="recipe"
    data-name="Stollen"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|german|bread|cake|sweet|vegetarian"
    class="recipe-card">
     
@@ -2230,8 +2235,8 @@
         <a href="../recipe/Sweet/Summer Pudding.html"
    data-type="recipe"
    data-name="Summer Pudding"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|british|vegetarian|pudding|sweet"
    class="recipe-card">
     
@@ -2283,8 +2288,8 @@
         <a href="../recipe/Sweet/Tarte au Citron.html"
    data-type="recipe"
    data-name="Tarte au Citron"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|tart|sweet|french"
    class="recipe-card">
     
@@ -2336,8 +2341,8 @@
         <a href="../recipe/Sweet/Truffle Torte.html"
    data-type="recipe"
    data-name="Truffle Torte"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="dessert|vegetarian|torte|sweet|british"
    class="recipe-card">
     

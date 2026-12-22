@@ -342,33 +342,35 @@
         <main>
             
 <div>
-    
-
     <div class="flex flex-wrap items-center justify-between gap-3 mb-8">
-        <h1 class="text-display font-bold text-text">
-            All Recipes
-        </h1>
-        <div class="flex flex-wrap items-center gap-2">
-            <a href="./tags.html" id="all-tags" class="btn">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12V4a1 1 0 011-1h8l9 9-9 9-9-9z"></path>
-                    <circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" stroke="none"></circle>
-                </svg>
-                Tags
-            </a>
-            
+        <div class="flex items-center gap-2 min-w-0">
+            <h1 class="text-display font-bold text-text break-words min-w-0">
+                All Recipes
+            </h1>
             
         </div>
-    </div>
-
-    <div id="sort-controls" class="hidden items-center gap-2 mb-6">
-        <label for="sort-field" class="text-sm text-muted">Sort by:</label>
-        <select id="sort-field" class="select">
+        <div class="flex flex-wrap items-center gap-2">
+            <div id="sort-controls" class="hidden items-center" title="Sort by:">
+    <label for="sort-field" class="sr-only">Sort by:</label><div class="relative">
+        <select id="sort-field" class="select rounded-r-none appearance-none pl-3 pr-9">
             <option value="name">Name</option>
             <option value="modified">Modified</option>
             <option value="created" id="sort-created-option">Created</option>
         </select>
-        <button id="sort-dir" type="button" class="btn" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+        <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+    <button id="sort-dir" type="button" class="btn rounded-l-none -ml-px px-3" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+</div>
+            <a href="./tags.html" id="all-tags" class="btn" aria-label="Tags">
+                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12V4a1 1 0 011-1h8l9 9-9 9-9-9z"></path>
+                    <circle cx="7.5" cy="7.5" r="1.5" fill="currentColor" stroke="none"></circle>
+                </svg><span class="hidden sm:inline" aria-hidden="true">Tags</span>
+            </a>
+            
+        </div>
     </div>
 
     
@@ -475,6 +477,7 @@
 
     
 <script src="./static/js/recipe-sort.js"></script>
+<script src="./static/js/dropdown.js"></script>
 
 </body>
 </html>

@@ -352,47 +352,52 @@
         </ol>
     </nav>
 
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
-        <div class="flex items-center gap-5 min-w-0">
-            <div class="tag-mosaic tag-cover" data-count="3" aria-hidden="true">
+    <div class="flex items-center gap-5 mb-6">
+        <div class="tag-mosaic tag-cover" data-count="3" aria-hidden="true">
+            
+            <img src="https://i.guim.co.uk/img/media/21e07dbe1169170db64abdb27b28574f395b9cb9/608_524_5716_5712/master/5716.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+            <img src="https://www.nigella.com/assets/uploads/recipes/public-thumbnail/seared-salmon-with-singapore-n-56371e66b27a9.jpg" alt="">
+            
+            <img src="https://i.guim.co.uk/img/static/sys-images/Lifeandhealth/Our_experts/columnists/2013/10/1/1380639501082/Perfect-Singapore-noodles-010.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+        </div>
+        
+        <div class="flex-1 min-w-0"><div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                    <h1 class="text-display font-bold text-text break-words min-w-0">#chinese</h1>
+                    <button id="pick-recipe" type="button" class="icon-btn shrink-0 hidden" aria-label="Random recipe" title="Random recipe">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </button>
+                    
+                </div>
                 
-                <img src="https://i.guim.co.uk/img/media/21e07dbe1169170db64abdb27b28574f395b9cb9/608_524_5716_5712/master/5716.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
-                
-                <img src="https://www.nigella.com/assets/uploads/recipes/public-thumbnail/seared-salmon-with-singapore-n-56371e66b27a9.jpg" alt="">
-                
-                <img src="https://i.guim.co.uk/img/static/sys-images/Lifeandhealth/Our_experts/columnists/2013/10/1/1380639501082/Perfect-Singapore-noodles-010.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+                <div id="sort-controls" class="hidden items-center" title="Sort by:">
+    <label for="sort-field" class="sr-only">Sort by:</label><div class="relative">
+        <select id="sort-field" class="select rounded-r-none appearance-none pl-3 pr-9">
+            <option value="name">Name</option>
+            <option value="modified">Modified</option>
+            <option value="created" id="sort-created-option">Created</option>
+        </select>
+        <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+    <button id="sort-dir" type="button" class="btn rounded-l-none -ml-px px-3" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+</div>
                 
             </div>
             
-            <div class="min-w-0">
-                <h1 class="text-display font-bold text-text break-words">#chinese</h1>
-                
-                <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;]">10 recipes</p>
-                
-            </div>
+            <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;]">10 recipes</p>
+            
         </div>
-        
-        <div class="flex flex-wrap items-center gap-2">
-            <div id="sort-controls" class="hidden items-center gap-2">
-                <label for="sort-field" class="text-sm text-muted">Sort by:</label>
-                <select id="sort-field" class="select">
-                    <option value="name">Name</option>
-                    <option value="modified">Modified</option>
-                    <option value="created" id="sort-created-option">Created</option>
-                </select>
-                <button id="sort-dir" type="button" class="btn" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
-            </div><button id="pick-recipe" type="button" class="icon-btn hidden" aria-label="Random recipe" title="Random recipe">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
-                    <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                </svg>
-            </button>
-        </div>
-        
     </div>
 
     <div id="tag-refine" class="hidden flex-wrap items-center gap-2 mb-6" role="group" aria-label="Narrow down">
@@ -453,8 +458,8 @@
         <a href="../recipe/Savoury/Chinese Clear Stock.html"
    data-type="recipe"
    data-name="Chinese Clear Stock"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|meat|poultry|savoury|ingredient"
    class="recipe-card">
     
@@ -504,8 +509,8 @@
         <a href="../recipe/Savoury/Crispy Duck.html"
    data-type="recipe"
    data-name="Crispy Duck"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|savoury|starter|main-course"
    class="recipe-card">
     
@@ -555,8 +560,8 @@
         <a href="../recipe/Savoury/Hot and Sour Soup.html"
    data-type="recipe"
    data-name="Hot and Sour Soup"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|meat|savoury|poultry|soup|starter"
    class="recipe-card">
     
@@ -610,8 +615,8 @@
         <a href="../recipe/Savoury/Kung Pao Chicken.html"
    data-type="recipe"
    data-name="Kung Pao Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|main-course|poultry|savoury"
    class="recipe-card">
     
@@ -661,8 +666,8 @@
         <a href="../recipe/Savoury/Salt and Pepper Calamari.html"
    data-type="recipe"
    data-name="Salt and Pepper Calamari"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|seafood|starter|savoury"
    class="recipe-card">
     
@@ -712,8 +717,8 @@
         <a href="../recipe/Savoury/Seared Salmon.html"
    data-type="recipe"
    data-name="Seared Salmon"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|savoury|main-course|seafood|cantonese"
    class="recipe-card">
     
@@ -765,8 +770,8 @@
         <a href="../recipe/Savoury/Singapore Noodles v1.html"
    data-type="recipe"
    data-name="Singapore Noodles v1"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|savoury|main-course|seafood|cantonese"
    class="recipe-card">
     
@@ -818,8 +823,8 @@
         <a href="../recipe/Savoury/Singapore Noodles v2.html"
    data-type="recipe"
    data-name="Singapore Noodles v2"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|cantonese|savoury|main-course|meat|seafood"
    class="recipe-card">
     
@@ -873,8 +878,8 @@
         <a href="../recipe/Savoury/Sticky Prawns with Veg-Packed Egg Fried Rice.html"
    data-type="recipe"
    data-name="Sticky Prawns with Veg-Packed Egg Fried Rice"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|seafood|main-course|savoury"
    class="recipe-card">
     
@@ -924,8 +929,8 @@
         <a href="../recipe/Savoury/Sweet and Sour Chicken.html"
    data-type="recipe"
    data-name="Sweet and Sour Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="chinese|poultry|main-course|savoury"
    class="recipe-card">
     

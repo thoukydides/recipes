@@ -352,49 +352,54 @@
         </ol>
     </nav>
 
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
-        <div class="flex items-center gap-5 min-w-0">
-            <div class="tag-mosaic tag-cover" data-count="4" aria-hidden="true">
+    <div class="flex items-center gap-5 mb-6">
+        <div class="tag-mosaic tag-cover" data-count="4" aria-hidden="true">
+            
+            <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2012/11/14/1352892679373/Felicitys-perfect-caulifl-006.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+            <img src="https://images.immediate.co.uk/production/volatile/sites/30/2020/08/fennel-8563d2f.jpg?quality=90&amp;webp=true&amp;resize=440,400" alt="">
+            
+            <img src="https://www.sanjanafeasts.co.uk/wp-content/uploads/2021/11/Restaurant-Style-Peshwari-Naan-recipe-540x720.jpg.webp" alt="">
+            
+            <img src="https://inews.co.uk/wp-content/uploads/2025/12/SEI_277627461-e1765455056497.jpg?w=1200&amp;h=675&amp;crop=1" alt="">
+            
+        </div>
+        
+        <div class="flex-1 min-w-0"><div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                    <h1 class="text-display font-bold text-text break-words min-w-0">#side-dish</h1>
+                    <button id="pick-recipe" type="button" class="icon-btn shrink-0 hidden" aria-label="Random recipe" title="Random recipe">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </button>
+                    
+                </div>
                 
-                <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2012/11/14/1352892679373/Felicitys-perfect-caulifl-006.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
-                
-                <img src="https://images.immediate.co.uk/production/volatile/sites/30/2020/08/fennel-8563d2f.jpg?quality=90&amp;webp=true&amp;resize=440,400" alt="">
-                
-                <img src="https://www.sanjanafeasts.co.uk/wp-content/uploads/2021/11/Restaurant-Style-Peshwari-Naan-recipe-540x720.jpg.webp" alt="">
-                
-                <img src="https://inews.co.uk/wp-content/uploads/2025/12/SEI_277627461-e1765455056497.jpg?w=1200&amp;h=675&amp;crop=1" alt="">
+                <div id="sort-controls" class="hidden items-center" title="Sort by:">
+    <label for="sort-field" class="sr-only">Sort by:</label><div class="relative">
+        <select id="sort-field" class="select rounded-r-none appearance-none pl-3 pr-9">
+            <option value="name">Name</option>
+            <option value="modified">Modified</option>
+            <option value="created" id="sort-created-option">Created</option>
+        </select>
+        <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+    <button id="sort-dir" type="button" class="btn rounded-l-none -ml-px px-3" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+</div>
                 
             </div>
             
-            <div class="min-w-0">
-                <h1 class="text-display font-bold text-text break-words">#side-dish</h1>
-                
-                <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;,&quot;11 recipes&quot;,&quot;12 recipes&quot;,&quot;13 recipes&quot;,&quot;14 recipes&quot;,&quot;15 recipes&quot;,&quot;16 recipes&quot;,&quot;17 recipes&quot;,&quot;18 recipes&quot;,&quot;19 recipes&quot;,&quot;20 recipes&quot;,&quot;21 recipes&quot;,&quot;22 recipes&quot;,&quot;23 recipes&quot;]">23 recipes</p>
-                
-            </div>
+            <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;,&quot;11 recipes&quot;,&quot;12 recipes&quot;,&quot;13 recipes&quot;,&quot;14 recipes&quot;,&quot;15 recipes&quot;,&quot;16 recipes&quot;,&quot;17 recipes&quot;,&quot;18 recipes&quot;,&quot;19 recipes&quot;,&quot;20 recipes&quot;,&quot;21 recipes&quot;,&quot;22 recipes&quot;,&quot;23 recipes&quot;]">23 recipes</p>
+            
         </div>
-        
-        <div class="flex flex-wrap items-center gap-2">
-            <div id="sort-controls" class="hidden items-center gap-2">
-                <label for="sort-field" class="text-sm text-muted">Sort by:</label>
-                <select id="sort-field" class="select">
-                    <option value="name">Name</option>
-                    <option value="modified">Modified</option>
-                    <option value="created" id="sort-created-option">Created</option>
-                </select>
-                <button id="sort-dir" type="button" class="btn" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
-            </div><button id="pick-recipe" type="button" class="icon-btn hidden" aria-label="Random recipe" title="Random recipe">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
-                    <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                </svg>
-            </button>
-        </div>
-        
     </div>
 
     <div id="tag-refine" class="hidden flex-wrap items-center gap-2 mb-6" role="group" aria-label="Narrow down">
@@ -510,8 +515,8 @@
         <a href="../recipe/Savoury/Cauliflower Cheese.html"
    data-type="recipe"
    data-name="Cauliflower Cheese"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|savoury|british|main-course|vegetarian"
    class="recipe-card">
     
@@ -563,8 +568,8 @@
         <a href="../recipe/Savoury/Chapatis.html"
    data-type="recipe"
    data-name="Chapatis"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|bread|indian|vegetarian|savoury"
    class="recipe-card">
     
@@ -614,8 +619,8 @@
         <a href="../recipe/Savoury/Crash Hot Potatoes.html"
    data-type="recipe"
    data-name="Crash Hot Potatoes"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|australian|savoury"
    class="recipe-card">
     
@@ -665,8 +670,8 @@
         <a href="../recipe/Savoury/Fennel Dauphinoise.html"
    data-type="recipe"
    data-name="Fennel Dauphinoise"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury|french"
    class="recipe-card">
     
@@ -716,8 +721,8 @@
         <a href="../recipe/Savoury/Gratin Dauphinoise.html"
    data-type="recipe"
    data-name="Gratin Dauphinoise"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|french|savoury|vegetarian"
    class="recipe-card">
     
@@ -767,8 +772,8 @@
         <a href="../recipe/Savoury/Greek Salad.html"
    data-type="recipe"
    data-name="Greek Salad"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|salad|savoury|greek"
    class="recipe-card">
     
@@ -820,8 +825,8 @@
         <a href="../recipe/Savoury/Guacamole.html"
    data-type="recipe"
    data-name="Guacamole"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|savoury|vegetarian|mexican"
    class="recipe-card">
     
@@ -871,8 +876,8 @@
         <a href="../recipe/Savoury/Hummus.html"
    data-type="recipe"
    data-name="Hummus"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|dip|vegetarian|greek|turkish|egyptian|syrian|savoury"
    class="recipe-card">
     
@@ -928,8 +933,8 @@
         <a href="../recipe/Savoury/Moroccan Pistachio Couscous.html"
    data-type="recipe"
    data-name="Moroccan Pistachio Couscous"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|moroccan|vegetarian|savoury"
    class="recipe-card">
     
@@ -979,8 +984,8 @@
         <a href="../recipe/Savoury/Naan.html"
    data-type="recipe"
    data-name="Naan (Peshwari / Garlic and Coriander)"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|indian|bread|savoury|vegetarian"
    class="recipe-card">
     
@@ -1030,8 +1035,8 @@
         <a href="../recipe/Savoury/Onion Rings.html"
    data-type="recipe"
    data-name="Onion Rings"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|british|savoury"
    class="recipe-card">
     
@@ -1081,8 +1086,8 @@
         <a href="../recipe/Savoury/Parmesan-Baked Parsnips.html"
    data-type="recipe"
    data-name="Parmesan Baked Parsnips"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury|british"
    class="recipe-card">
     
@@ -1132,8 +1137,8 @@
         <a href="../recipe/Savoury/Part-Baked Garlic Bread.html"
    data-type="recipe"
    data-name="Part Baked Garlic Bread"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|italian|bread|vegetarian|technique|savoury"
    class="recipe-card">
     
@@ -1185,8 +1190,8 @@
         <a href="../recipe/Savoury/Pigs in Blankets and White Bean Traybake.html"
    data-type="recipe"
    data-name="Pigs in Blankets and White Bean Traybake"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|british|savoury|meat|main-course"
    class="recipe-card">
     
@@ -1238,8 +1243,8 @@
         <a href="../recipe/Savoury/Pilau Rice.html"
    data-type="recipe"
    data-name="Pilau Rice"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury|indian"
    class="recipe-card">
     
@@ -1289,8 +1294,8 @@
         <a href="../recipe/Savoury/Pink Gin Apple Sauce.html"
    data-type="recipe"
    data-name="Pink Gin Apple Sauce"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury"
    class="recipe-card">
     
@@ -1336,8 +1341,8 @@
         <a href="../recipe/Savoury/Pitta Bread.html"
    data-type="recipe"
    data-name="Pitta Bread"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|bread|savoury|vegetarian|greek"
    class="recipe-card">
     
@@ -1387,8 +1392,8 @@
         <a href="../recipe/Savoury/Polenta Chips.html"
    data-type="recipe"
    data-name="Polenta Chips"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury"
    class="recipe-card">
     
@@ -1434,8 +1439,8 @@
         <a href="../recipe/Savoury/Potato and Onion Grills with Olives.html"
    data-type="recipe"
    data-name="Potato and Onion Grills with Olives"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury"
    class="recipe-card">
     
@@ -1481,8 +1486,8 @@
         <a href="../recipe/Savoury/Roast Pencil Leeks.html"
    data-type="recipe"
    data-name="Roast Pencil Leeks"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|vegetarian|savoury"
    class="recipe-card">
     
@@ -1528,8 +1533,8 @@
         <a href="../recipe/Savoury/Roast Potatoes.html"
    data-type="recipe"
    data-name="Roast Potatoes"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|savoury|british"
    class="recipe-card">
     
@@ -1573,8 +1578,8 @@
         <a href="../recipe/Savoury/Tomato Salad with Walnut and Pomegranate Molasses.html"
    data-type="recipe"
    data-name="Tomato Salad with Walnut and Pomegranate Molasses"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|turkish|savoury|salad|vegetarian"
    class="recipe-card">
     
@@ -1624,8 +1629,8 @@
         <a href="../recipe/Savoury/Tzatziki.html"
    data-type="recipe"
    data-name="Tzatziki"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="side-dish|egyptian|condiment|savoury|vegetarian"
    class="recipe-card">
     

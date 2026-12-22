@@ -352,43 +352,48 @@
         </ol>
     </nav>
 
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
-        <div class="flex items-center gap-5 min-w-0">
-            <div class="tag-mosaic tag-cover" data-count="1" aria-hidden="true">
+    <div class="flex items-center gap-5 mb-6">
+        <div class="tag-mosaic tag-cover" data-count="1" aria-hidden="true">
+            
+            <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/chilliconcarne_67875_16x9.jpg" alt="">
+            
+        </div>
+        
+        <div class="flex-1 min-w-0"><div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                    <h1 class="text-display font-bold text-text break-words min-w-0">#mexican</h1>
+                    <button id="pick-recipe" type="button" class="icon-btn shrink-0 hidden" aria-label="Random recipe" title="Random recipe">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </button>
+                    
+                </div>
                 
-                <img src="https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/chilliconcarne_67875_16x9.jpg" alt="">
+                <div id="sort-controls" class="hidden items-center" title="Sort by:">
+    <label for="sort-field" class="sr-only">Sort by:</label><div class="relative">
+        <select id="sort-field" class="select rounded-r-none appearance-none pl-3 pr-9">
+            <option value="name">Name</option>
+            <option value="modified">Modified</option>
+            <option value="created" id="sort-created-option">Created</option>
+        </select>
+        <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+    <button id="sort-dir" type="button" class="btn rounded-l-none -ml-px px-3" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+</div>
                 
             </div>
             
-            <div class="min-w-0">
-                <h1 class="text-display font-bold text-text break-words">#mexican</h1>
-                
-                <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;]">3 recipes</p>
-                
-            </div>
+            <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;]">3 recipes</p>
+            
         </div>
-        
-        <div class="flex flex-wrap items-center gap-2">
-            <div id="sort-controls" class="hidden items-center gap-2">
-                <label for="sort-field" class="text-sm text-muted">Sort by:</label>
-                <select id="sort-field" class="select">
-                    <option value="name">Name</option>
-                    <option value="modified">Modified</option>
-                    <option value="created" id="sort-created-option">Created</option>
-                </select>
-                <button id="sort-dir" type="button" class="btn" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
-            </div><button id="pick-recipe" type="button" class="icon-btn hidden" aria-label="Random recipe" title="Random recipe">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
-                    <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                </svg>
-            </button>
-        </div>
-        
     </div>
 
     <div id="tag-refine" class="hidden flex-wrap items-center gap-2 mb-6" role="group" aria-label="Narrow down">
@@ -429,8 +434,8 @@
         <a href="../recipe/Savoury/Chilli Con Carne.html"
    data-type="recipe"
    data-name="Chilli Con Carne"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="mexican|savoury|main-course|meat"
    class="recipe-card">
     
@@ -480,8 +485,8 @@
         <a href="../recipe/Savoury/Guacamole.html"
    data-type="recipe"
    data-name="Guacamole"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="mexican|savoury|side-dish|vegetarian"
    class="recipe-card">
     
@@ -531,8 +536,8 @@
         <a href="../recipe/Savoury/Lentil Chilli Non Carne.html"
    data-type="recipe"
    data-name="Lentil Chilli Non Carne"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="mexican|savoury|main-course|vegetarian"
    class="recipe-card">
     

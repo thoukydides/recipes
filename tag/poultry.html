@@ -352,49 +352,54 @@
         </ol>
     </nav>
 
-    <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
-        <div class="flex items-center gap-5 min-w-0">
-            <div class="tag-mosaic tag-cover" data-count="4" aria-hidden="true">
+    <div class="flex items-center gap-5 mb-6">
+        <div class="tag-mosaic tag-cover" data-count="4" aria-hidden="true">
+            
+            <img src="https://i.guim.co.uk/img/media/66177496f33303ee17bc2e967428af85ae4403b8/271_1311_2897_2897/master/2897.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+            <img src="https://asset.jamieoliver.com/images/cq7w2e71/production/193bd17262aedbc8d1014567ddbbe7490315bb92-610x310.jpg" alt="">
+            
+            <img src="https://i.guim.co.uk/img/media/5cf2b3287988a41c194718124632a4f0dbadafe2/1283_1221_3622_3621/master/3622.jpg?width=1020&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+            <img src="https://i.guim.co.uk/img/media/21e07dbe1169170db64abdb27b28574f395b9cb9/608_524_5716_5712/master/5716.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+            
+        </div>
+        
+        <div class="flex-1 min-w-0"><div class="flex flex-wrap items-center justify-between gap-3">
+                <div class="flex items-center gap-2 min-w-0">
+                    <h1 class="text-display font-bold text-text break-words min-w-0">#poultry</h1>
+                    <button id="pick-recipe" type="button" class="icon-btn shrink-0 hidden" aria-label="Random recipe" title="Random recipe">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                            <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
+                        </svg>
+                    </button>
+                    
+                </div>
                 
-                <img src="https://i.guim.co.uk/img/media/66177496f33303ee17bc2e967428af85ae4403b8/271_1311_2897_2897/master/2897.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
-                
-                <img src="https://asset.jamieoliver.com/images/cq7w2e71/production/193bd17262aedbc8d1014567ddbbe7490315bb92-610x310.jpg" alt="">
-                
-                <img src="https://i.guim.co.uk/img/media/5cf2b3287988a41c194718124632a4f0dbadafe2/1283_1221_3622_3621/master/3622.jpg?width=1020&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
-                
-                <img src="https://i.guim.co.uk/img/media/21e07dbe1169170db64abdb27b28574f395b9cb9/608_524_5716_5712/master/5716.jpg?width=620&amp;dpr=1&amp;s=none&amp;crop=none" alt="">
+                <div id="sort-controls" class="hidden items-center" title="Sort by:">
+    <label for="sort-field" class="sr-only">Sort by:</label><div class="relative">
+        <select id="sort-field" class="select rounded-r-none appearance-none pl-3 pr-9">
+            <option value="name">Name</option>
+            <option value="modified">Modified</option>
+            <option value="created" id="sort-created-option">Created</option>
+        </select>
+        <svg class="pointer-events-none absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 text-muted" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+        </svg>
+    </div>
+    <button id="sort-dir" type="button" class="btn rounded-l-none -ml-px px-3" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
+</div>
                 
             </div>
             
-            <div class="min-w-0">
-                <h1 class="text-display font-bold text-text break-words">#poultry</h1>
-                
-                <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;,&quot;11 recipes&quot;,&quot;12 recipes&quot;]">12 recipes</p>
-                
-            </div>
+            <p id="tag-count" class="text-sm text-muted mt-1" aria-live="polite" data-labels="[&quot;0 recipes&quot;,&quot;1 recipe&quot;,&quot;2 recipes&quot;,&quot;3 recipes&quot;,&quot;4 recipes&quot;,&quot;5 recipes&quot;,&quot;6 recipes&quot;,&quot;7 recipes&quot;,&quot;8 recipes&quot;,&quot;9 recipes&quot;,&quot;10 recipes&quot;,&quot;11 recipes&quot;,&quot;12 recipes&quot;]">12 recipes</p>
+            
         </div>
-        
-        <div class="flex flex-wrap items-center gap-2">
-            <div id="sort-controls" class="hidden items-center gap-2">
-                <label for="sort-field" class="text-sm text-muted">Sort by:</label>
-                <select id="sort-field" class="select">
-                    <option value="name">Name</option>
-                    <option value="modified">Modified</option>
-                    <option value="created" id="sort-created-option">Created</option>
-                </select>
-                <button id="sort-dir" type="button" class="btn" aria-label="Toggle sort direction" title="Toggle sort direction">↑</button>
-            </div><button id="pick-recipe" type="button" class="icon-btn hidden" aria-label="Random recipe" title="Random recipe">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                    <rect x="4" y="4" width="16" height="16" rx="3" stroke-width="2"></rect>
-                    <circle cx="8.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="8.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="12" cy="12" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="8.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                    <circle cx="15.5" cy="15.5" r="1.25" fill="currentColor" stroke="none"></circle>
-                </svg>
-            </button>
-        </div>
-        
     </div>
 
     <div id="tag-refine" class="hidden flex-wrap items-center gap-2 mb-6" role="group" aria-label="Narrow down">
@@ -485,8 +490,8 @@
         <a href="../recipe/Savoury/Avgolemono Soup.html"
    data-type="recipe"
    data-name="Avgolemono Soup"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|main-course|soup|savoury|greek"
    class="recipe-card">
     
@@ -538,8 +543,8 @@
         <a href="../recipe/Savoury/Chicken Wings.html"
    data-type="recipe"
    data-name="Chicken Wings"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|main-course|savoury"
    class="recipe-card">
     
@@ -585,8 +590,8 @@
         <a href="../recipe/Savoury/Chinese Clear Stock.html"
    data-type="recipe"
    data-name="Chinese Clear Stock"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|meat|savoury|ingredient|chinese"
    class="recipe-card">
     
@@ -636,8 +641,8 @@
         <a href="../recipe/Savoury/Day-Ahead Stripped Goose.html"
    data-type="recipe"
    data-name="Day Ahead Stripped Goose"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|christmas|savoury|main-course|british"
    class="recipe-card">
     
@@ -689,8 +694,8 @@
         <a href="../recipe/Savoury/Hot and Sour Soup.html"
    data-type="recipe"
    data-name="Hot and Sour Soup"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|meat|savoury|soup|chinese|starter"
    class="recipe-card">
     
@@ -744,8 +749,8 @@
         <a href="../recipe/Savoury/Korean Fried Chicken.html"
    data-type="recipe"
    data-name="Korean Fried Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|korean|savoury|main-course"
    class="recipe-card">
     
@@ -795,8 +800,8 @@
         <a href="../recipe/Savoury/Kung Pao Chicken.html"
    data-type="recipe"
    data-name="Kung Pao Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|chinese|main-course|savoury"
    class="recipe-card">
     
@@ -846,8 +851,8 @@
         <a href="../recipe/Savoury/Paella.html"
    data-type="recipe"
    data-name="Paella"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|spanish|seafood|main-course|savoury"
    class="recipe-card">
     
@@ -899,8 +904,8 @@
         <a href="../recipe/Savoury/Sweet and Sour Chicken.html"
    data-type="recipe"
    data-name="Sweet and Sour Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|main-course|savoury|chinese"
    class="recipe-card">
     
@@ -950,8 +955,8 @@
         <a href="../recipe/Savoury/Tandoori Chicken.html"
    data-type="recipe"
    data-name="Tandoori Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|indian|savoury|main-course"
    class="recipe-card">
     
@@ -1001,8 +1006,8 @@
         <a href="../recipe/Savoury/Teriyaki Chicken.html"
    data-type="recipe"
    data-name="Teriyaki Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|savoury|main-course|japanese"
    class="recipe-card">
     
@@ -1052,8 +1057,8 @@
         <a href="../recipe/Savoury/Yakitori Chicken.html"
    data-type="recipe"
    data-name="Yakitori Chicken"
-   data-modified="1796976725"
-   data-created="1796976725"
+   data-modified="1797923644"
+   data-created="1797923644"
    data-tags="poultry|japanese|savoury|main-course"
    class="recipe-card">
     
