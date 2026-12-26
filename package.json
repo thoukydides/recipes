@@ -41,6 +41,7 @@
     "scripts": {
         "validate": "cook doctor validate",
         "check-metadata": "NODE_NO_WARNINGS=1 tsx bin/check-metadata.ts",
+        "sort-metadata": "tsx bin/sort-metadata.ts",
         "lint": "eslint eslint.config.mjs 'bin/**/*.ts'"
     }
 }
