@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT1H40M","description":"A delicious Greek stew made with lamb and orzo cooked in a tomato sauce","keywords":"greek, main-course, meat, savoury, stew","name":"Youvetsi","prepTime":"PT20M","recipeCategory":"Main","recipeCuisine":"Greek","recipeIngredient":["1 bay leaf","black pepper","2 tins chopped tomatoes","1/2 tsp cinnamon","feta cheese","4 cloves garlic (minced)","0.5 kg lamb neck fillet, shoulder, or leg (cut into 1” chunks)","1/2 tsp nutmeg","3 tbsp olive oil","2 large onions (finely chopped)","1 tsp oregano","250 ml orzo pasta (or other small shapes)","1 tsp paprika","1/2 cup parsley (chopped)","250 ml red wine","salt","250 ml water"],"recipeInstructions":[{"@type":"HowToStep","text":"Season the lamb neck fillet, shoulder, or leg with salt and black pepper."},{"@type":"HowToStep","text":"In a large heavy pan with a lid, heat olive oil over medium-high heat until shimmering but not smoking. Add the lamb and cook for 7 to 10 minutes, tossing regularly, until browned. Transfer the lamb to a large plate."},{"@type":"HowToStep","text":"In the same pan, add the onions and garlic. Season with salt. Cook for 3 to 5 minutes, stirring regularly, until softened."},{"@type":"HowToStep","text":"Return the lamb to the pan. Add the red wine, oregano, paprika, cinnamon, nutmeg, and bay leaf. Cook until the wine has reduced by at least half, then add water and the chopped tomatoes. Bring to a boil, then reduce the heat to low. Cover and let simmer for 45 minutes to 1 hour, or until the lamb is cooked through."},{"@type":"HowToStep","text":"Stir in the orzo pasta (or other small shapes) and cover the pan. Let it cook for another 20 minutes or until the orzo has cooked through and most of the moisture has been absorbed."},{"@type":"HowToStep","text":"Garnish with parsley and crumbled feta cheese."}],"recipeYield":"6"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Youvetsi</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Youvetsi
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -470,13 +471,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -485,7 +489,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">bay leaf</span>
@@ -501,7 +505,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -517,7 +521,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chopped tomatoes</span>
@@ -533,7 +537,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cinnamon</span>
@@ -549,7 +553,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">feta cheese</span>
@@ -565,7 +569,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -582,7 +586,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lamb neck fillet, shoulder, or leg</span>
@@ -599,7 +603,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">nutmeg</span>
@@ -615,7 +619,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -631,7 +635,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onions</span>
@@ -648,7 +652,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">oregano</span>
@@ -664,7 +668,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">orzo pasta (or other small shapes)</span>
@@ -680,7 +684,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">paprika</span>
@@ -696,7 +700,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">parsley</span>
@@ -713,7 +717,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red wine</span>
@@ -729,7 +733,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -745,7 +749,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -795,7 +799,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Season the 
@@ -809,15 +813,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lamb neck fillet, shoulder, or leg: 0.5 kg <span class="italic text-faint break-words" aria-label="preparation: cut into 1” chunks">(cut into 1” chunks)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper
                                         </span>
                                         
@@ -837,7 +841,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         In a 
@@ -851,7 +855,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 3 tbsp
                                         </span>
                                         
@@ -871,7 +875,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         In the same pan, add the 
@@ -887,15 +891,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onions: 2 large <span class="italic text-faint break-words" aria-label="preparation: finely chopped">(finely chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 4 cloves <span class="italic text-faint break-words" aria-label="preparation: minced">(minced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt
                                         </span>
                                         
@@ -915,7 +919,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Return the lamb to the pan. Add the 
@@ -941,35 +945,35 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red wine: 250 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             oregano: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             paprika: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cinnamon: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             nutmeg: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             bay leaf: 1,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: 250 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chopped tomatoes: 2 tins
                                         </span>
                                         
@@ -996,7 +1000,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Stir in the 
@@ -1008,7 +1012,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             orzo pasta (or other small shapes): 250 ml
                                         </span>
                                         
@@ -1028,7 +1032,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Garnish with 
@@ -1040,11 +1044,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             parsley: 1/2 cup <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             feta cheese
                                         </span>
                                         
@@ -1065,7 +1069,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Youvetsi","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"bay leaf","note":null,"optional":false,"quantity":"1","unit":null},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"chopped tomatoes","note":null,"optional":false,"quantity":"2","unit":"tins"},{"name":"cinnamon","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"feta cheese","note":null,"optional":false,"quantity":null,"unit":null},{"name":"garlic","note":"minced","optional":false,"quantity":"4","unit":"cloves"},{"name":"lamb neck fillet, shoulder, or leg","note":"cut into 1” chunks","optional":false,"quantity":"0.5","unit":"kg"},{"name":"nutmeg","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"onions","note":"finely chopped","optional":false,"quantity":"2","unit":"large"},{"name":"oregano","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"orzo pasta (or other small shapes)","note":null,"optional":false,"quantity":"250","unit":"ml"},{"name":"paprika","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"parsley","note":"chopped","optional":false,"quantity":"1/2","unit":"cup"},{"name":"red wine","note":null,"optional":false,"quantity":"250","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"water","note":null,"optional":false,"quantity":"250","unit":"ml"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"lamb neck fillet, shoulder, or leg","note":"cut into 1” chunks","quantity":"0.5","unit":"kg"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"black pepper","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"olive oil","note":null,"quantity":"3","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"onions","note":"finely chopped","quantity":"2","unit":"large"},{"name":"garlic","note":"minced","quantity":"4","unit":"cloves"},{"name":"salt","note":null,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"red wine","note":null,"quantity":"250","unit":"ml"},{"name":"oregano","note":null,"quantity":"1","unit":"tsp"},{"name":"paprika","note":null,"quantity":"1","unit":"tsp"},{"name":"cinnamon","note":null,"quantity":"1/2","unit":"tsp"},{"name":"nutmeg","note":null,"quantity":"1/2","unit":"tsp"},{"name":"bay leaf","note":null,"quantity":"1","unit":null},{"name":"water","note":null,"quantity":"250","unit":"ml"},{"name":"chopped tomatoes","note":null,"quantity":"2","unit":"tins"}],"number":4,"type":"step"},{"text":"Stop at this point if preparing the day before.","type":"note"},{"globalNumber":5,"image":null,"ingredients":[{"name":"orzo pasta (or other small shapes)","note":null,"quantity":"250","unit":"ml"}],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"parsley","note":"chopped","quantity":"1/2","unit":"cup"},{"name":"feta cheese","note":null,"quantity":null,"unit":null}],"number":6,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Youvetsi","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"bay leaf","note":null,"optional":false,"quantity":"1","unit":null},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"chopped tomatoes","note":null,"optional":false,"quantity":"2","unit":"tins"},{"name":"cinnamon","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"feta cheese","note":null,"optional":false,"quantity":null,"unit":null},{"name":"garlic","note":"minced","optional":false,"quantity":"4","unit":"cloves"},{"name":"lamb neck fillet, shoulder, or leg","note":"cut into 1” chunks","optional":false,"quantity":"0.5","unit":"kg"},{"name":"nutmeg","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"onions","note":"finely chopped","optional":false,"quantity":"2","unit":"large"},{"name":"oregano","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"orzo pasta (or other small shapes)","note":null,"optional":false,"quantity":"250","unit":"ml"},{"name":"paprika","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"parsley","note":"chopped","optional":false,"quantity":"1/2","unit":"cup"},{"name":"red wine","note":null,"optional":false,"quantity":"250","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"water","note":null,"optional":false,"quantity":"250","unit":"ml"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"lamb neck fillet, shoulder, or leg","note":"cut into 1” chunks","optional":false,"quantity":"0.5","unit":"kg"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"onions","note":"finely chopped","optional":false,"quantity":"2","unit":"large"},{"name":"garlic","note":"minced","optional":false,"quantity":"4","unit":"cloves"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"red wine","note":null,"optional":false,"quantity":"250","unit":"ml"},{"name":"oregano","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"paprika","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"cinnamon","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"nutmeg","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"bay leaf","note":null,"optional":false,"quantity":"1","unit":null},{"name":"water","note":null,"optional":false,"quantity":"250","unit":"ml"},{"name":"chopped tomatoes","note":null,"optional":false,"quantity":"2","unit":"tins"}],"number":4,"type":"step"},{"text":"Stop at this point if preparing the day before.","type":"note"},{"globalNumber":5,"image":null,"ingredients":[{"name":"orzo pasta (or other small shapes)","note":null,"optional":false,"quantity":"250","unit":"ml"}],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"parsley","note":"chopped","optional":false,"quantity":"1/2","unit":"cup"},{"name":"feta cheese","note":null,"optional":false,"quantity":null,"unit":null}],"number":6,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

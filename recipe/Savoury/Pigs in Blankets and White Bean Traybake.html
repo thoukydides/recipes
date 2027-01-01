@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Ben Ebbrell"},"cookTime":"PT25M","description":"One-tray festive recipe pairing bacon-wrapped sausages with garlicky cannellini beans, shredded Brussel sprouts, and softened dried cranberries","image":"https://inews.co.uk/wp-content/uploads/2025/12/SEI_277627461-e1765455056497.jpg?w=1200&h=675&crop=1","keywords":"british, main-course, meat, savoury, side-dish","name":"Pigs in Blankets and White Bean Traybake","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"British","recipeIngredient":["200 g Brussel sprouts (finely sliced)","2 tins × 400 g cannellini beans (undrained)","1 chicken stock cube","50 g dried cranberries","4 cloves garlic (grated)","4 tbsp olive oil","4 pork sausages","4 rashers streaky bacon"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat the oven to 200°C."},{"@type":"HowToStep","text":"Tip the undrained cannellini beans into a large roasting tray. Add the Brussel sprouts, garlic, and the crumbled chicken stock cube. Drizzle 3 tbsp of olive oil and fold everything together."},{"@type":"HowToStep","text":"Wrap each pork sausages in a rasher of streaky bacon. Lay on top of the beans and drizzle with another 1 tbsp olive oil."},{"@type":"HowToStep","text":"Bake for 20 to 25 minutes, until the sausages are golden and cooked throughout. Meanwhile, soak the dried cranberries in boiling water."},{"@type":"HowToStep","text":"Once the tray bake is ready, drain the cranberries, squeeze out any excess moisture, and scatter them over everything."}],"recipeYield":"2"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Pigs in Blankets and White Bean Traybake</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Pigs in Blankets and White Bean Traybake
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -473,13 +474,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -488,7 +492,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Brussel sprouts</span>
@@ -505,7 +509,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cannellini beans</span>
@@ -522,7 +526,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chicken stock cube</span>
@@ -538,7 +542,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">dried cranberries</span>
@@ -554,7 +558,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -571,7 +575,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -587,7 +591,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pork sausages</span>
@@ -603,7 +607,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">streaky bacon</span>
@@ -639,7 +643,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat the oven to 200°C.
@@ -659,7 +663,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Tip the undrained 
@@ -677,23 +681,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cannellini beans: 2 tins × 400 g <span class="italic text-faint break-words" aria-label="preparation: undrained">(undrained)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Brussel sprouts: 200 g <span class="italic text-faint break-words" aria-label="preparation: finely sliced">(finely sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 4 cloves <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chicken stock cube: 1,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 4 tbsp
                                         </span>
                                         
@@ -713,7 +717,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Wrap each 
@@ -725,11 +729,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pork sausages: 4,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             streaky bacon: 4 rashers
                                         </span>
                                         
@@ -749,7 +753,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Bake for 20 to 
@@ -761,7 +765,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             dried cranberries: 50 g
                                         </span>
                                         
@@ -781,7 +785,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Once the tray bake is ready, drain the cranberries, squeeze out any excess moisture, and scatter them over everything.
@@ -802,7 +806,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://inews.co.uk/wp-content/uploads/2025/12/SEI_277627461-e1765455056497.jpg?w=1200&h=675&crop=1","name":"Pigs in Blankets and White Bean Traybake","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Brussel sprouts","note":"finely sliced","optional":false,"quantity":"200","unit":"g"},{"name":"cannellini beans","note":"undrained","optional":false,"quantity":"2","unit":"tins × 400 g"},{"name":"chicken stock cube","note":null,"optional":false,"quantity":"1","unit":null},{"name":"dried cranberries","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"garlic","note":"grated","optional":false,"quantity":"4","unit":"cloves"},{"name":"olive oil","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"pork sausages","note":null,"optional":false,"quantity":"4","unit":null},{"name":"streaky bacon","note":null,"optional":false,"quantity":"4","unit":"rashers"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"cannellini beans","note":"undrained","quantity":"2","unit":"tins × 400 g"},{"name":"Brussel sprouts","note":"finely sliced","quantity":"200","unit":"g"},{"name":"garlic","note":"grated","quantity":"4","unit":"cloves"},{"name":"chicken stock cube","note":null,"quantity":"1","unit":null},{"name":"olive oil","note":null,"quantity":"4","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"pork sausages","note":null,"quantity":"4","unit":null},{"name":"streaky bacon","note":null,"quantity":"4","unit":"rashers"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"dried cranberries","note":null,"quantity":"50","unit":"g"}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://inews.co.uk/wp-content/uploads/2025/12/SEI_277627461-e1765455056497.jpg?w=1200&h=675&crop=1","name":"Pigs in Blankets and White Bean Traybake","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Brussel sprouts","note":"finely sliced","optional":false,"quantity":"200","unit":"g"},{"name":"cannellini beans","note":"undrained","optional":false,"quantity":"2","unit":"tins × 400 g"},{"name":"chicken stock cube","note":null,"optional":false,"quantity":"1","unit":null},{"name":"dried cranberries","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"garlic","note":"grated","optional":false,"quantity":"4","unit":"cloves"},{"name":"olive oil","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"pork sausages","note":null,"optional":false,"quantity":"4","unit":null},{"name":"streaky bacon","note":null,"optional":false,"quantity":"4","unit":"rashers"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"cannellini beans","note":"undrained","optional":false,"quantity":"2","unit":"tins × 400 g"},{"name":"Brussel sprouts","note":"finely sliced","optional":false,"quantity":"200","unit":"g"},{"name":"garlic","note":"grated","optional":false,"quantity":"4","unit":"cloves"},{"name":"chicken stock cube","note":null,"optional":false,"quantity":"1","unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"pork sausages","note":null,"optional":false,"quantity":"4","unit":null},{"name":"streaky bacon","note":null,"optional":false,"quantity":"4","unit":"rashers"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"dried cranberries","note":null,"optional":false,"quantity":"50","unit":"g"}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

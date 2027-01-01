@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT10M","description":"Thinly sliced grilled steak tossed in a Thai vinaigrette, served in lettuce wraps with peanut sauce","keywords":"main-course, meat, savoury, thai","name":"Thai Steak Salad Lettuce Wraps with Peanut Sauce","prepTime":"PT30M","recipeCategory":"Main","recipeCuisine":"Thai","recipeIngredient":["1 tbsp apple cider vinegar","5 tbsp boiling water","1 large carrot (julienned)","chives or coriander (snipped)","1 tbsp fish sauce","1 tsp honey","1 lettuce (suitable for wraps)","4 tbsp light soy sauce","2 tbsp lime juice","oil","pepper","1 large red pepper (julienned)","salt","700 g sirloin steak (room temperature)","250 g smooth peanut butter","3 spring onions (thinly sliced)","2 tsp sriracha or chilli sauce","2 tbsp sweet chilli sauce","65 g unsalted roast peanuts (chopped)"],"recipeInstructions":[{"@type":"HowToStep","text":"Season the sirloin steak with salt and pepper. In a large frying pan heat some oil over high heat until smoking. Cook the steaks for 2 to 3 minutes on each side, depending on thickness, until medium-rare."},{"@type":"HowToStep","text":"Remove the steaks from the pan and set aside to rest for 10 minutes, then slice thinly."},{"@type":"HowToStep","text":"Put the smooth peanut butter, sriracha or chilli sauce, apple cider vinegar, light soy sauce, and honey into a small bowl. Whisk together until smooth. Thin with boiling water to desired consistency; less water for a thicker dip, more water for a thinner sauce."},{"@type":"HowToStep","text":"Place the dressing ingredients (light soy sauce, fish sauce, lime juice, and sweet chilli sauce) in a screw-top jar and shake well to combine."},{"@type":"HowToStep","text":"Combine the sliced steak and julienned vegetables in a bowl. Pour over the dressing and toss well to combine and coat."},{"@type":"HowToStep","text":"Fill lettuce leaf cups with steak and vegetables (carrot, red pepper, and spring onions) and scatter with unsalted roast peanuts and chives or coriander. Serve with peanut sauce on the side."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Thai Steak Salad Lettuce Wraps with Peanut Sauce</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Thai Steak Salad Lettuce Wraps with Peanut Sauce
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -488,7 +492,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">oil</span>
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pepper</span>
@@ -520,7 +524,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -536,7 +540,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sirloin steak</span>
@@ -562,7 +566,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">apple cider vinegar</span>
@@ -578,7 +582,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">boiling water</span>
@@ -594,7 +598,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">honey</span>
@@ -610,7 +614,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">light soy sauce</span>
@@ -626,7 +630,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">smooth peanut butter</span>
@@ -642,7 +646,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sriracha or chilli sauce</span>
@@ -667,7 +671,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fish sauce</span>
@@ -683,7 +687,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">light soy sauce</span>
@@ -699,7 +703,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lime juice</span>
@@ -715,7 +719,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sweet chilli sauce</span>
@@ -740,7 +744,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">carrot</span>
@@ -757,7 +761,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chives or coriander</span>
@@ -774,7 +778,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lettuce</span>
@@ -791,7 +795,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red pepper</span>
@@ -808,7 +812,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">spring onions</span>
@@ -825,7 +829,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">unsalted roast peanuts</span>
@@ -879,7 +883,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Season the 
@@ -899,19 +903,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sirloin steak: 700 g <span class="italic text-faint break-words" aria-label="preparation: room temperature">(room temperature)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pepper,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             oil
                                         </span>
                                         
@@ -931,7 +935,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Remove the steaks from the pan and set aside to rest for 
@@ -960,7 +964,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -980,27 +984,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             smooth peanut butter: 250 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sriracha or chilli sauce: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             apple cider vinegar: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             light soy sauce: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             honey: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             boiling water: 5 tbsp
                                         </span>
                                         
@@ -1027,7 +1031,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place the dressing ingredients (
@@ -1043,19 +1047,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             light soy sauce: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fish sauce: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lime juice: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sweet chilli sauce: 2 tbsp
                                         </span>
                                         
@@ -1075,7 +1079,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Combine the sliced steak and julienned vegetables in a bowl. Pour over the dressing and toss well to combine and coat.
@@ -1102,7 +1106,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Fill 
@@ -1122,27 +1126,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lettuce: 1 <span class="italic text-faint break-words" aria-label="preparation: suitable for wraps">(suitable for wraps)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             carrot: 1 large <span class="italic text-faint break-words" aria-label="preparation: julienned">(julienned)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red pepper: 1 large <span class="italic text-faint break-words" aria-label="preparation: julienned">(julienned)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             spring onions: 3 <span class="italic text-faint break-words" aria-label="preparation: thinly sliced">(thinly sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             unsalted roast peanuts: 65 g <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chives or coriander <span class="italic text-faint break-words" aria-label="preparation: snipped">(snipped)</span>
                                         </span>
                                         
@@ -1163,7 +1167,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Thai Steak Salad Lettuce Wraps with Peanut Sauce","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sirloin steak","note":"room temperature","optional":false,"quantity":"700","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"sirloin steak","note":"room temperature","quantity":"700","unit":"g"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"pepper","note":null,"quantity":null,"unit":null},{"name":"oil","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Cook Steak","stepOffset":0},{"ingredients":[{"name":"apple cider vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"boiling water","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"honey","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"smooth peanut butter","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"sriracha or chilli sauce","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"smooth peanut butter","note":null,"quantity":"250","unit":"g"},{"name":"sriracha or chilli sauce","note":null,"quantity":"2","unit":"tsp"},{"name":"apple cider vinegar","note":null,"quantity":"1","unit":"tbsp"},{"name":"light soy sauce","note":null,"quantity":"2","unit":"tbsp"},{"name":"honey","note":null,"quantity":"1","unit":"tsp"},{"name":"boiling water","note":null,"quantity":"5","unit":"tbsp"}],"number":1,"type":"step"}],"name":"Peanut Sauce","stepOffset":2},{"ingredients":[{"name":"fish sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"lime juice","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"sweet chilli sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"}],"items":[{"globalNumber":4,"image":null,"ingredients":[{"name":"light soy sauce","note":null,"quantity":"2","unit":"tbsp"},{"name":"fish sauce","note":null,"quantity":"1","unit":"tbsp"},{"name":"lime juice","note":null,"quantity":"2","unit":"tbsp"},{"name":"sweet chilli sauce","note":null,"quantity":"2","unit":"tbsp"}],"number":1,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Steak Dressing","stepOffset":3},{"ingredients":[{"name":"carrot","note":"julienned","optional":false,"quantity":"1","unit":"large"},{"name":"chives or coriander","note":"snipped","optional":false,"quantity":null,"unit":null},{"name":"lettuce","note":"suitable for wraps","optional":false,"quantity":"1","unit":null},{"name":"red pepper","note":"julienned","optional":false,"quantity":"1","unit":"large"},{"name":"spring onions","note":"thinly sliced","optional":false,"quantity":"3","unit":null},{"name":"unsalted roast peanuts","note":"chopped","optional":false,"quantity":"65","unit":"g"}],"items":[{"globalNumber":6,"image":null,"ingredients":[{"name":"lettuce","note":"suitable for wraps","quantity":"1","unit":null},{"name":"carrot","note":"julienned","quantity":"1","unit":"large"},{"name":"red pepper","note":"julienned","quantity":"1","unit":"large"},{"name":"spring onions","note":"thinly sliced","quantity":"3","unit":null},{"name":"unsalted roast peanuts","note":"chopped","quantity":"65","unit":"g"},{"name":"chives or coriander","note":"snipped","quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Serve","stepOffset":5}]}
+{"image":null,"name":"Thai Steak Salad Lettuce Wraps with Peanut Sauce","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sirloin steak","note":"room temperature","optional":false,"quantity":"700","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"sirloin steak","note":"room temperature","optional":false,"quantity":"700","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"oil","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Cook Steak","stepOffset":0},{"ingredients":[{"name":"apple cider vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"boiling water","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"honey","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"smooth peanut butter","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"sriracha or chilli sauce","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"smooth peanut butter","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"sriracha or chilli sauce","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"apple cider vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"honey","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"boiling water","note":null,"optional":false,"quantity":"5","unit":"tbsp"}],"number":1,"type":"step"}],"name":"Peanut Sauce","stepOffset":2},{"ingredients":[{"name":"fish sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"lime juice","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"sweet chilli sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"}],"items":[{"globalNumber":4,"image":null,"ingredients":[{"name":"light soy sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"fish sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"lime juice","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"sweet chilli sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"}],"number":1,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Steak Dressing","stepOffset":3},{"ingredients":[{"name":"carrot","note":"julienned","optional":false,"quantity":"1","unit":"large"},{"name":"chives or coriander","note":"snipped","optional":false,"quantity":null,"unit":null},{"name":"lettuce","note":"suitable for wraps","optional":false,"quantity":"1","unit":null},{"name":"red pepper","note":"julienned","optional":false,"quantity":"1","unit":"large"},{"name":"spring onions","note":"thinly sliced","optional":false,"quantity":"3","unit":null},{"name":"unsalted roast peanuts","note":"chopped","optional":false,"quantity":"65","unit":"g"}],"items":[{"globalNumber":6,"image":null,"ingredients":[{"name":"lettuce","note":"suitable for wraps","optional":false,"quantity":"1","unit":null},{"name":"carrot","note":"julienned","optional":false,"quantity":"1","unit":"large"},{"name":"red pepper","note":"julienned","optional":false,"quantity":"1","unit":"large"},{"name":"spring onions","note":"thinly sliced","optional":false,"quantity":"3","unit":null},{"name":"unsalted roast peanuts","note":"chopped","optional":false,"quantity":"65","unit":"g"},{"name":"chives or coriander","note":"snipped","optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Serve","stepOffset":5}]}
 </script>
 
 

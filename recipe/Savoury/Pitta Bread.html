@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT10M","description":"Round yeast-leavened flatbread from the Mediterranean and Middle East","keywords":"bread, greek, savoury, side-dish, vegetarian","name":"Pitta Bread","prepTime":"PT30M","recipeCategory":"Bread","recipeCuisine":"Greek","recipeIngredient":["7 g fast-acting dried yeast (1 sachet)","1 tbsp olive oil","500 g plain flour","2 tsp salt","300 ml warm water"],"recipeInstructions":[{"@type":"HowToStep","text":"Mix the fast-acting dried yeast with the warm water in a large bowl. Leave to sit for 5 minutes until the yeast is bubbly."},{"@type":"HowToStep","text":"Add the plain flour, salt, and olive oil, to the yeast mixture. Bring the mixture together into a rough soft dough. Tip onto a lightly floured work surface. Knead for 5 to 10 minutes until it is soft, smooth, and elastic. Use the minimum extra flour to prevent the dough from sticking to keep the pittas light and airy. Place in a lightly oiled bowl, cover with a tea towel, and leave to double in size for 1 hour."},{"@type":"HowToStep","text":"Place a pizza stone (or large baking tray) in the middle of the oven and preheat to 230°C."},{"@type":"HowToStep","text":"Divide the dough into eight balls, and flatten each into a disc with the palm of your hand. On a lightly floured surface, roll each disc into a 15×20cm oval 3-5mm thick."},{"@type":"HowToStep","text":"Cook the pittas directly on the pizza stone for 4 to 5 minutes, or until puffed up and a pale golden colour. Wrap each hot pitta in a clean tea towel once it's baked to keep it soft while the others cook."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Pitta Bread</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Pitta Bread
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -467,13 +468,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -482,7 +486,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fast-acting dried yeast</span>
@@ -499,7 +503,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -515,7 +519,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -531,7 +535,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -547,7 +551,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">warm water</span>
@@ -597,7 +601,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Mix the 
@@ -611,11 +615,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fast-acting dried yeast: 7 g <span class="italic text-faint break-words" aria-label="preparation: 1 sachet">(1 sachet)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             warm water: 300 ml
                                         </span>
                                         
@@ -635,7 +639,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -653,15 +657,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour: 500 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 1 tbsp
                                         </span>
                                         
@@ -681,7 +685,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place a 
@@ -703,7 +707,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Divide the dough into eight balls, and flatten each into a disc with the palm of your hand. On a lightly floured surface, roll each disc into a 15×20cm oval 3-5mm thick.
@@ -723,7 +727,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Cook the pittas directly on the pizza stone for 4 to 
@@ -746,7 +750,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Pitta Bread","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"fast-acting dried yeast","note":"1 sachet","optional":false,"quantity":"7","unit":"g"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"plain flour","note":null,"optional":false,"quantity":"500","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"warm water","note":null,"optional":false,"quantity":"300","unit":"ml"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"fast-acting dried yeast","note":"1 sachet","quantity":"7","unit":"g"},{"name":"warm water","note":null,"quantity":"300","unit":"ml"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"plain flour","note":null,"quantity":"500","unit":"g"},{"name":"salt","note":null,"quantity":"2","unit":"tsp"},{"name":"olive oil","note":null,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Pitta Bread","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"fast-acting dried yeast","note":"1 sachet","optional":false,"quantity":"7","unit":"g"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"plain flour","note":null,"optional":false,"quantity":"500","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"warm water","note":null,"optional":false,"quantity":"300","unit":"ml"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"fast-acting dried yeast","note":"1 sachet","optional":false,"quantity":"7","unit":"g"},{"name":"warm water","note":null,"optional":false,"quantity":"300","unit":"ml"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"plain flour","note":null,"optional":false,"quantity":"500","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

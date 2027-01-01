@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Lynnda Cloutier"},"cookTime":"PT30M","description":"Potato slices with extra flavour","image":"https://lh3.googleusercontent.com/O7nBNizie2RZEJdSWV97lWz_EaSCQzyf8hffAZCefcG7dCyntmx6TMFyypKvET1OkZogF0qnM9PayP1LjYCt3QvaeVq_h1U4VRbq0q4","keywords":"canadian, savoury, side-dish, vegetarian","name":"Potato and Onion Grills with Olives","prepTime":"PT20M","recipeCategory":"Side","recipeCuisine":"Canadian","recipeIngredient":["black pepper (freshly ground)","3 tbsp olive oil","1 large onion (thinly sliced)","675 g potatoes (thinly sliced)","salt","16 stoned black olives","3 tbsp thyme leaves or chopped fresh rosemary","1 tbsp white wine vinegar"],"recipeInstructions":[{"@type":"HowToStep","text":"Put the potatoes and onion into a large bowl. Whisk together the olive oil and white wine vinegar, drizzle over the potato mixture and toss well. Add the thyme leaves or chopped fresh rosemary, season with salt and black pepper, then toss again until evenly coated."},{"@type":"HowToStep","text":"Divide the mixture among six large squares of thick foil. Slice the stoned black olives into thin rings and scatter them over the top."},{"@type":"HowToStep","text":"Close the parcels, securing the seams well. Cook over a medium heat for about 30 minutes, turning the parcels occasionally, or until the potatoes are tender."}],"recipeYield":"6"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Potato and Onion Grills with Olives</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Potato and Onion Grills with Olives
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -472,13 +473,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -487,7 +491,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -520,7 +524,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onion</span>
@@ -537,7 +541,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">potatoes</span>
@@ -554,7 +558,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -570,7 +574,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">stoned black olives</span>
@@ -586,7 +590,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">thyme leaves or chopped fresh rosemary</span>
@@ -602,7 +606,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">white wine vinegar</span>
@@ -638,7 +642,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -660,31 +664,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             potatoes: 675 g <span class="italic text-faint break-words" aria-label="preparation: thinly sliced">(thinly sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onion: 1 large <span class="italic text-faint break-words" aria-label="preparation: thinly sliced">(thinly sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 3 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             white wine vinegar: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             thyme leaves or chopped fresh rosemary: 3 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper <span class="italic text-faint break-words" aria-label="preparation: freshly ground">(freshly ground)</span>
                                         </span>
                                         
@@ -704,7 +708,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Divide the mixture among six large squares of thick foil. Slice the 
@@ -714,7 +718,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             stoned black olives: 16
                                         </span>
                                         
@@ -734,7 +738,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Close the parcels, securing the seams well. Cook over a medium heat for about 
@@ -757,7 +761,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://lh3.googleusercontent.com/O7nBNizie2RZEJdSWV97lWz_EaSCQzyf8hffAZCefcG7dCyntmx6TMFyypKvET1OkZogF0qnM9PayP1LjYCt3QvaeVq_h1U4VRbq0q4","name":"Potato and Onion Grills with Olives","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"onion","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"potatoes","note":"thinly sliced","optional":false,"quantity":"675","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"stoned black olives","note":null,"optional":false,"quantity":"16","unit":null},{"name":"thyme leaves or chopped fresh rosemary","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"white wine vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"potatoes","note":"thinly sliced","quantity":"675","unit":"g"},{"name":"onion","note":"thinly sliced","quantity":"1","unit":"large"},{"name":"olive oil","note":null,"quantity":"3","unit":"tbsp"},{"name":"white wine vinegar","note":null,"quantity":"1","unit":"tbsp"},{"name":"thyme leaves or chopped fresh rosemary","note":null,"quantity":"3","unit":"tbsp"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"black pepper","note":"freshly ground","quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"stoned black olives","note":null,"quantity":"16","unit":null}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://lh3.googleusercontent.com/O7nBNizie2RZEJdSWV97lWz_EaSCQzyf8hffAZCefcG7dCyntmx6TMFyypKvET1OkZogF0qnM9PayP1LjYCt3QvaeVq_h1U4VRbq0q4","name":"Potato and Onion Grills with Olives","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"onion","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"potatoes","note":"thinly sliced","optional":false,"quantity":"675","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"stoned black olives","note":null,"optional":false,"quantity":"16","unit":null},{"name":"thyme leaves or chopped fresh rosemary","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"white wine vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"potatoes","note":"thinly sliced","optional":false,"quantity":"675","unit":"g"},{"name":"onion","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"white wine vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"thyme leaves or chopped fresh rosemary","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"stoned black olives","note":null,"optional":false,"quantity":"16","unit":null}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

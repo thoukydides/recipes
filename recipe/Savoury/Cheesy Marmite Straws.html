@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Alvin Caudwell"},"cookTime":"PT20M","description":"Easy to make snacks, perfect for Christmas entertaining","image":"https://i.guim.co.uk/img/media/a4a2d2eede93f9099eef20265bff575b9cda570f/129_696_3584_4601/master/3584.jpg?width=620&dpr=1&s=none&crop=none","keywords":"british, savoury, snack, vegetarian","name":"Cheesy Marmite Straws","prepTime":"PT20M","recipeCategory":"Snack","recipeCuisine":"British","recipeIngredient":["2 tbsp Marmite","black pepper (freshly ground)","250 g cheddar cheese (grated)","1 egg","1 tsp mild chilli flakes","4 tbsp parmesan (grated)","plain flour (for dusting)","1 pack ready-rolled puff pastry (300 g)"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat oven to 180°C."},{"@type":"HowToStep","text":"Sprinkle a clean work surface with plain flour. Lay out the ready-rolled puff pastry sheet, with the longer edge towards you. Lightly spread the pastry sheet with Marmite. Cover the whole pastry sheet with the cheddar cheese. Fold in half from the top down. Coat the rolling pin with some flour (not the pastry), and gently roll out the piece to lengthen it. Don’t roll too thin or the pastry will not puff up."},{"@type":"HowToStep","text":"Line a large baking tray with greaseproof paper. Carefully transfer the pastry to the chopping board and use a sharp knife to cut the pastry into batons about 1.5cm wide. Lay the straws next to each other on the tray. Beat the egg in a cup and, with a pastry brush, coat each baton with egg. Sprinkle with parmesan, mild chilli flakes and black pepper."},{"@type":"HowToStep","text":"Bake for 20 minutes until golden and crisp."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Cheesy Marmite Straws</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Cheesy Marmite Straws
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -483,7 +487,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Marmite</span>
@@ -499,7 +503,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -516,7 +520,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cheddar cheese</span>
@@ -533,7 +537,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg</span>
@@ -549,7 +553,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">mild chilli flakes</span>
@@ -565,7 +569,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">parmesan</span>
@@ -582,7 +586,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -599,7 +603,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ready-rolled puff pastry</span>
@@ -650,7 +654,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat oven to 180°C.
@@ -670,7 +674,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Sprinkle a clean work surface with 
@@ -686,19 +690,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour <span class="italic text-faint break-words" aria-label="preparation: for dusting">(for dusting)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ready-rolled puff pastry: 1 pack <span class="italic text-faint break-words" aria-label="preparation: 300 g">(300 g)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Marmite: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cheddar cheese: 250 g <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>
                                         </span>
                                         
@@ -718,7 +722,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Line a large 
@@ -736,19 +740,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg: 1,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             parmesan: 4 tbsp <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             mild chilli flakes: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper <span class="italic text-faint break-words" aria-label="preparation: freshly ground">(freshly ground)</span>
                                         </span>
                                         
@@ -768,7 +772,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Bake for 
@@ -791,7 +795,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://i.guim.co.uk/img/media/a4a2d2eede93f9099eef20265bff575b9cda570f/129_696_3584_4601/master/3584.jpg?width=620&dpr=1&s=none&crop=none","name":"Cheesy Marmite Straws","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Marmite","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"cheddar cheese","note":"grated","optional":false,"quantity":"250","unit":"g"},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"mild chilli flakes","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"parmesan","note":"grated","optional":false,"quantity":"4","unit":"tbsp"},{"name":"plain flour","note":"for dusting","optional":false,"quantity":null,"unit":null},{"name":"ready-rolled puff pastry","note":"300 g","optional":false,"quantity":"1","unit":"pack"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"plain flour","note":"for dusting","quantity":null,"unit":null},{"name":"ready-rolled puff pastry","note":"300 g","quantity":"1","unit":"pack"},{"name":"Marmite","note":null,"quantity":"2","unit":"tbsp"},{"name":"cheddar cheese","note":"grated","quantity":"250","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"egg","note":null,"quantity":"1","unit":null},{"name":"parmesan","note":"grated","quantity":"4","unit":"tbsp"},{"name":"mild chilli flakes","note":null,"quantity":"1","unit":"tsp"},{"name":"black pepper","note":"freshly ground","quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://i.guim.co.uk/img/media/a4a2d2eede93f9099eef20265bff575b9cda570f/129_696_3584_4601/master/3584.jpg?width=620&dpr=1&s=none&crop=none","name":"Cheesy Marmite Straws","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Marmite","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"cheddar cheese","note":"grated","optional":false,"quantity":"250","unit":"g"},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"mild chilli flakes","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"parmesan","note":"grated","optional":false,"quantity":"4","unit":"tbsp"},{"name":"plain flour","note":"for dusting","optional":false,"quantity":null,"unit":null},{"name":"ready-rolled puff pastry","note":"300 g","optional":false,"quantity":"1","unit":"pack"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"plain flour","note":"for dusting","optional":false,"quantity":null,"unit":null},{"name":"ready-rolled puff pastry","note":"300 g","optional":false,"quantity":"1","unit":"pack"},{"name":"Marmite","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"cheddar cheese","note":"grated","optional":false,"quantity":"250","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"parmesan","note":"grated","optional":false,"quantity":"4","unit":"tbsp"},{"name":"mild chilli flakes","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

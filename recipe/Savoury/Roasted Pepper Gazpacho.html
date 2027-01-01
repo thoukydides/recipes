@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT25M","description":"Chilled Spanish-style soup with a deeper sweeter flavour than classic raw gazpacho","keywords":"savoury, soup, spanish, starter, vegetarian","name":"Roasted Pepper Gazpacho","prepTime":"PT20M","recipeCategory":"Starter","recipeCuisine":"Spanish","recipeIngredient":["few drops Tabasco sauce","3 sprigs basil (including stalks)","1 small bay leaf","black pepper","100 ml double cream","1 clove garlic (crushed)","3 tbsp olive oil","7 plum tomatoes, very ripe (chopped, seeds remaining)","3 red peppers","salt","4 shallots (chopped)","1 sprig thyme","800 ml tomato passata","1 tbsp tomato purée"],"recipeInstructions":[{"@type":"HowToStep","text":"Quarter, deseed and slice the red peppers. Heat the olive oil in a large pan and sauté the shallots, thyme, bay leaf and garlic without colouring until soft. Add the peppers and basil and cook on a high heat for about 5 minutes, until the pepper soften."},{"@type":"HowToStep","text":"Then turn the heat down, cover the pan, and cook slowly for 10 to 15 minutes, stirring occasionally."},{"@type":"HowToStep","text":"Take off the heat and add the plum tomatoes, very ripe, tomato passata, salt and black pepper. Leave to marinate overnight if you can."},{"@type":"HowToStep","text":"Remove all the herbs and blend the soup in a food processor until smooth. Add the double cream, Tabasco sauce and tomato purée and blend again briefly. Pass the soup through a fine sieve and adjust the seasoning. Chill well before serving."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Roasted Pepper Gazpacho</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Roasted Pepper Gazpacho
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -471,13 +472,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -486,7 +490,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Tabasco sauce</span>
@@ -502,7 +506,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">basil</span>
@@ -519,7 +523,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">bay leaf</span>
@@ -535,7 +539,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -551,7 +555,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">double cream</span>
@@ -567,7 +571,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -584,7 +588,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -600,7 +604,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plum tomatoes, very ripe</span>
@@ -617,7 +621,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red peppers</span>
@@ -633,7 +637,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -649,7 +653,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">shallots</span>
@@ -666,7 +670,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">thyme</span>
@@ -682,7 +686,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">tomato passata</span>
@@ -698,7 +702,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">tomato purée</span>
@@ -734,7 +738,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Quarter, deseed and slice the 
@@ -758,31 +762,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red peppers: 3,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 3 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             shallots: 4 <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             thyme: 1 sprig,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             bay leaf: 1 small,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 1 clove <span class="italic text-faint break-words" aria-label="preparation: crushed">(crushed)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             basil: 3 sprigs <span class="italic text-faint break-words" aria-label="preparation: including stalks">(including stalks)</span>
                                         </span>
                                         
@@ -802,7 +806,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Then turn the heat down, cover the pan, and cook slowly for 10 to 
@@ -824,7 +828,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Take off the heat and add the 
@@ -840,19 +844,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plum tomatoes, very ripe: 7 <span class="italic text-faint break-words" aria-label="preparation: chopped, seeds remaining">(chopped, seeds remaining)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             tomato passata: 800 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper
                                         </span>
                                         
@@ -872,7 +876,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Remove all the herbs and blend the soup in a food processor until smooth. Add the 
@@ -886,15 +890,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             double cream: 100 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Tabasco sauce: few drops,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             tomato purée: 1 tbsp
                                         </span>
                                         
@@ -922,7 +926,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Roasted Pepper Gazpacho","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Tabasco sauce","note":null,"optional":false,"quantity":"few drops","unit":null},{"name":"basil","note":"including stalks","optional":false,"quantity":"3","unit":"sprigs"},{"name":"bay leaf","note":null,"optional":false,"quantity":"1","unit":"small"},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"double cream","note":null,"optional":false,"quantity":"100","unit":"ml"},{"name":"garlic","note":"crushed","optional":false,"quantity":"1","unit":"clove"},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"plum tomatoes, very ripe","note":"chopped, seeds remaining","optional":false,"quantity":"7","unit":null},{"name":"red peppers","note":null,"optional":false,"quantity":"3","unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"shallots","note":"chopped","optional":false,"quantity":"4","unit":null},{"name":"thyme","note":null,"optional":false,"quantity":"1","unit":"sprig"},{"name":"tomato passata","note":null,"optional":false,"quantity":"800","unit":"ml"},{"name":"tomato purée","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"red peppers","note":null,"quantity":"3","unit":null},{"name":"olive oil","note":null,"quantity":"3","unit":"tbsp"},{"name":"shallots","note":"chopped","quantity":"4","unit":null},{"name":"thyme","note":null,"quantity":"1","unit":"sprig"},{"name":"bay leaf","note":null,"quantity":"1","unit":"small"},{"name":"garlic","note":"crushed","quantity":"1","unit":"clove"},{"name":"basil","note":"including stalks","quantity":"3","unit":"sprigs"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"plum tomatoes, very ripe","note":"chopped, seeds remaining","quantity":"7","unit":null},{"name":"tomato passata","note":null,"quantity":"800","unit":"ml"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"black pepper","note":null,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"double cream","note":null,"quantity":"100","unit":"ml"},{"name":"Tabasco sauce","note":null,"quantity":"few drops","unit":null},{"name":"tomato purée","note":null,"quantity":"1","unit":"tbsp"}],"number":4,"type":"step"},{"text":"This soup improves with age, so you can eat it over the next couple of days and it will only get better.","type":"note"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Roasted Pepper Gazpacho","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Tabasco sauce","note":null,"optional":false,"quantity":"few drops","unit":null},{"name":"basil","note":"including stalks","optional":false,"quantity":"3","unit":"sprigs"},{"name":"bay leaf","note":null,"optional":false,"quantity":"1","unit":"small"},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"double cream","note":null,"optional":false,"quantity":"100","unit":"ml"},{"name":"garlic","note":"crushed","optional":false,"quantity":"1","unit":"clove"},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"plum tomatoes, very ripe","note":"chopped, seeds remaining","optional":false,"quantity":"7","unit":null},{"name":"red peppers","note":null,"optional":false,"quantity":"3","unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"shallots","note":"chopped","optional":false,"quantity":"4","unit":null},{"name":"thyme","note":null,"optional":false,"quantity":"1","unit":"sprig"},{"name":"tomato passata","note":null,"optional":false,"quantity":"800","unit":"ml"},{"name":"tomato purée","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"red peppers","note":null,"optional":false,"quantity":"3","unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"shallots","note":"chopped","optional":false,"quantity":"4","unit":null},{"name":"thyme","note":null,"optional":false,"quantity":"1","unit":"sprig"},{"name":"bay leaf","note":null,"optional":false,"quantity":"1","unit":"small"},{"name":"garlic","note":"crushed","optional":false,"quantity":"1","unit":"clove"},{"name":"basil","note":"including stalks","optional":false,"quantity":"3","unit":"sprigs"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"plum tomatoes, very ripe","note":"chopped, seeds remaining","optional":false,"quantity":"7","unit":null},{"name":"tomato passata","note":null,"optional":false,"quantity":"800","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"double cream","note":null,"optional":false,"quantity":"100","unit":"ml"},{"name":"Tabasco sauce","note":null,"optional":false,"quantity":"few drops","unit":null},{"name":"tomato purée","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":4,"type":"step"},{"text":"This soup improves with age, so you can eat it over the next couple of days and it will only get better.","type":"note"}],"name":null,"stepOffset":0}]}
 </script>
 
 

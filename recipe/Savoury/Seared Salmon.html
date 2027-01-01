@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Nigella Lawson"},"cookTime":"PT10M","description":"Curried seared salmon, served with Singapore noodles","image":"https://www.nigella.com/assets/uploads/recipes/public-thumbnail/seared-salmon-with-singapore-n-56371e66b27a9.jpg","keywords":"cantonese, chinese, main-course, savoury, seafood","name":"Seared Salmon","prepTime":"PT5M","recipeCategory":"Main","recipeCuisine":"Cantonese","recipeIngredient":["2 tsp Madras curry powder, medium","Singapore Noodles v1","15 ml garlic oil","4 salmon fillets (200 g each)","1/4 tsp salt","1 tsp sugar"],"recipeInstructions":[{"@type":"HowToStep","text":"Mix the Madras curry powder, medium, salt, and sugar in a wide, shallow dish. Dredge the salmon fillets in the rub, turning the pieces all over."},{"@type":"HowToStep","text":"Heat garlic oil in a heavy-based pan and cook the salmon fillets on a high heat for about 2 to 3 minutes a side, searing the sides of the fillets if they are very thick. Serve with Singapore Noodles v1."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Seared Salmon</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Seared Salmon
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -473,13 +474,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -488,7 +492,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Madras curry powder, medium</span>
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Savoury/Singapore Noodles v1.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -525,7 +529,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic oil</span>
@@ -541,7 +545,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salmon fillets</span>
@@ -558,7 +562,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -574,7 +578,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sugar</span>
@@ -610,7 +614,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Mix the 
@@ -626,19 +630,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Madras curry powder, medium: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: 1/4 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sugar: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salmon fillets: 4 <span class="italic text-faint break-words" aria-label="preparation: 200 g each">(200 g each)</span>
                                         </span>
                                         
@@ -658,7 +662,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat 
@@ -672,11 +676,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic oil: 15 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Singapore Noodles v1
                                         </span>
                                         
@@ -697,7 +701,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://www.nigella.com/assets/uploads/recipes/public-thumbnail/seared-salmon-with-singapore-n-56371e66b27a9.jpg","name":"Seared Salmon","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Madras curry powder, medium","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"Singapore Noodles v1","note":null,"optional":false,"quantity":null,"unit":null},{"name":"garlic oil","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"salmon fillets","note":"200 g each","optional":false,"quantity":"4","unit":null},{"name":"salt","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"sugar","note":null,"optional":false,"quantity":"1","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"Madras curry powder, medium","note":null,"quantity":"2","unit":"tsp"},{"name":"salt","note":null,"quantity":"1/4","unit":"tsp"},{"name":"sugar","note":null,"quantity":"1","unit":"tsp"},{"name":"salmon fillets","note":"200 g each","quantity":"4","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"garlic oil","note":null,"quantity":"15","unit":"ml"},{"name":"Singapore Noodles v1","note":null,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://www.nigella.com/assets/uploads/recipes/public-thumbnail/seared-salmon-with-singapore-n-56371e66b27a9.jpg","name":"Seared Salmon","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Madras curry powder, medium","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"Singapore Noodles v1","note":null,"optional":false,"quantity":null,"unit":null},{"name":"garlic oil","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"salmon fillets","note":"200 g each","optional":false,"quantity":"4","unit":null},{"name":"salt","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"sugar","note":null,"optional":false,"quantity":"1","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"Madras curry powder, medium","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"salt","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"sugar","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"salmon fillets","note":"200 g each","optional":false,"quantity":"4","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"garlic oil","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"Singapore Noodles v1","note":null,"optional":false,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

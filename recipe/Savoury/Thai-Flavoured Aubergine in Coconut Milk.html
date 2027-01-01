@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Rose Elliot"},"cookTime":"PT30M","description":"Aubergine rich and full of flavour","keywords":"main-course, savoury, thai, vegetarian","name":"Thai Flavoured Aubergine in Coconut Milk","prepTime":"PT20M","recipeCategory":"Main","recipeCuisine":"Thai","recipeIngredient":["1 large aubergine","black pepper (freshly ground)","1 tbsp coconut milk powder","1 tbsp dark sesame oil","1 packet fresh coriander","1 clove garlic (crushed)","1 green or red chilli","1 onion (peeled and chopped)","salt","1/2 tsp sugar","300 ml water"],"recipeInstructions":[{"@type":"HowToStep","text":"Heat the dark sesame oil in a medium saucepan, add the onion and garlic, then cover and cook gently for 5 minutes, until softened."},{"@type":"HowToStep","text":"Meanwhile, halve, de-seed and chop the green or red chilli. Cut the aubergine into chunky pieces roughly 1 cm square. Add the chilli and aubergine to the pan, then cover and cook for a further 5 minutes."},{"@type":"HowToStep","text":"Put the coconut milk powder into a jug and stir in water, then pour this into the pan and bring to the boil. Cover and leave to simmer for about 20 minutes, or until the aubergine is tender and the liquid has reduced to a shiny sauce. If there is too much liquid at this stage, just turn up the heat and let it boil, uncovered, for a few more minutes."},{"@type":"HowToStep","text":"Season with plenty of salt and black pepper, and some sugar. Then snip in a generous amount of fresh coriander."}],"recipeYield":"2"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Thai-Flavoured Aubergine in Coconut Milk</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Thai Flavoured Aubergine in Coconut Milk
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,13 +470,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -484,7 +488,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">aubergine</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -517,7 +521,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">coconut milk powder</span>
@@ -533,7 +537,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">dark sesame oil</span>
@@ -549,7 +553,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh coriander</span>
@@ -565,7 +569,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -582,7 +586,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">green or red chilli</span>
@@ -598,7 +602,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onion</span>
@@ -615,7 +619,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -631,7 +635,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sugar</span>
@@ -647,7 +651,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -697,7 +701,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -715,15 +719,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             dark sesame oil: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onion: 1 <span class="italic text-faint break-words" aria-label="preparation: peeled and chopped">(peeled and chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 1 clove <span class="italic text-faint break-words" aria-label="preparation: crushed">(crushed)</span>
                                         </span>
                                         
@@ -743,7 +747,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Meanwhile, halve, de-seed and chop the 
@@ -757,11 +761,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             green or red chilli: 1,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             aubergine: 1 large
                                         </span>
                                         
@@ -788,7 +792,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -802,11 +806,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             coconut milk powder: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: 300 ml
                                         </span>
                                         
@@ -826,7 +830,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Season with plenty of 
@@ -842,19 +846,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper <span class="italic text-faint break-words" aria-label="preparation: freshly ground">(freshly ground)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sugar: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh coriander: 1 packet
                                         </span>
                                         
@@ -889,7 +893,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Thai Flavoured Aubergine in Coconut Milk","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"aubergine","note":null,"optional":false,"quantity":"1","unit":"large"},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"coconut milk powder","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"dark sesame oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"fresh coriander","note":null,"optional":false,"quantity":"1","unit":"packet"},{"name":"garlic","note":"crushed","optional":false,"quantity":"1","unit":"clove"},{"name":"green or red chilli","note":null,"optional":false,"quantity":"1","unit":null},{"name":"onion","note":"peeled and chopped","optional":false,"quantity":"1","unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sugar","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"water","note":null,"optional":false,"quantity":"300","unit":"ml"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"dark sesame oil","note":null,"quantity":"1","unit":"tbsp"},{"name":"onion","note":"peeled and chopped","quantity":"1","unit":null},{"name":"garlic","note":"crushed","quantity":"1","unit":"clove"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"green or red chilli","note":null,"quantity":"1","unit":null},{"name":"aubergine","note":null,"quantity":"1","unit":"large"}],"number":2,"type":"step"},{"text":"There will not be enough oil for the aubergine to soak up, but that is all right.","type":"note"},{"globalNumber":3,"image":null,"ingredients":[{"name":"coconut milk powder","note":null,"quantity":"1","unit":"tbsp"},{"name":"water","note":null,"quantity":"300","unit":"ml"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"black pepper","note":"freshly ground","quantity":null,"unit":null},{"name":"sugar","note":null,"quantity":"1/2","unit":"tsp"},{"name":"fresh coriander","note":null,"quantity":"1","unit":"packet"}],"number":4,"type":"step"},{"text":"Serve with plain boiled basmati rice.","type":"note"},{"text":"The aubergine will not spoil if it is cooked ahead of time and reheated; in fact this gives the flavours a chance to develop. Also good eaten at room temperature.","type":"note"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Thai Flavoured Aubergine in Coconut Milk","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"aubergine","note":null,"optional":false,"quantity":"1","unit":"large"},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"coconut milk powder","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"dark sesame oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"fresh coriander","note":null,"optional":false,"quantity":"1","unit":"packet"},{"name":"garlic","note":"crushed","optional":false,"quantity":"1","unit":"clove"},{"name":"green or red chilli","note":null,"optional":false,"quantity":"1","unit":null},{"name":"onion","note":"peeled and chopped","optional":false,"quantity":"1","unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sugar","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"water","note":null,"optional":false,"quantity":"300","unit":"ml"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"dark sesame oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"onion","note":"peeled and chopped","optional":false,"quantity":"1","unit":null},{"name":"garlic","note":"crushed","optional":false,"quantity":"1","unit":"clove"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"green or red chilli","note":null,"optional":false,"quantity":"1","unit":null},{"name":"aubergine","note":null,"optional":false,"quantity":"1","unit":"large"}],"number":2,"type":"step"},{"text":"There will not be enough oil for the aubergine to soak up, but that is all right.","type":"note"},{"globalNumber":3,"image":null,"ingredients":[{"name":"coconut milk powder","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"water","note":null,"optional":false,"quantity":"300","unit":"ml"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"black pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"sugar","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"fresh coriander","note":null,"optional":false,"quantity":"1","unit":"packet"}],"number":4,"type":"step"},{"text":"Serve with plain boiled basmati rice.","type":"note"},{"text":"The aubergine will not spoil if it is cooked ahead of time and reheated; in fact this gives the flavours a chance to develop. Also good eaten at room temperature.","type":"note"}],"name":null,"stepOffset":0}]}
 </script>
 
 

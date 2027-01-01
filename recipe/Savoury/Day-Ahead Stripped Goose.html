@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Jamie Oliver"},"cookTime":"PT4H","description":"A roast Christmas goose prepared in advance and stripped under its own fat","image":"https://asset.jamieoliver.com/images/cq7w2e71/production/193bd17262aedbc8d1014567ddbbe7490315bb92-610x310.jpg","keywords":"british, christmas, main-course, poultry, savoury","name":"Day Ahead Stripped Goose","prepTime":"PT1H","recipeCategory":"Main","recipeCuisine":"British","recipeIngredient":["Old English Christmas Rub","3 carrots (chunked)","a few stalks celery (chunked)","1 stick cinnamon","4 clementines (halved)","4 sprigs fresh rosemary","small bunch fresh sage leaves","5.5 kg goose","2 tbsp plain flour","1 pomegranate (seeded)","200 ml port or red wine","3 red onions (quartered)","1 litre water or chicken stock"],"recipeInstructions":[{"@type":"HowToStep","text":"Remove the giblets etc from the goose cavity. Rub the Old English Christmas Rub all over the goose, both inside and out, and leave in the fridge overnight."},{"@type":"HowToStep","text":"Place a baking tray on the bottom shelf of the oven to catch the fat, and a rack on the next shelf up. Preheat the oven to 160°C. Stuff the goose with the fresh rosemary, clementines, and cinnamon. Wrap the legs in tinfoil to stop them from burning. Using a fork or the tip of a sharp knife, prick the fatty lump above the goose's cavity to help the fat melt out."},{"@type":"HowToStep","text":"Place the goose, breast-side up, on to the bars of the shelf in the oven. Roast for about 2 hours."},{"@type":"HowToStep","text":"Add the carrots, red onions, and celery to the tray; this will become the base for a gravy. Cook for another 1 hour, then take the goose out of the oven and transfer it to a large board. Cover loosely with foil and leave to rest while making the gravy."},{"@type":"HowToStep","text":"Remove the tray of vegetables and fat from the oven and sieve it, keeping back the roasted vegetables for the gravy."},{"@type":"HowToStep","text":"Put the vegetables back into the tray they cooked in and place on the hob over a medium heat. Sprinkle over plain flour and give everything a good stir, scraping any sticky goodness from the bottom of the tray. Cook for 2 minutes, then mash up all the vegetables. Add the port or red wine, and about half the water or chicken stock. Let everything simmer until the consistency is right, then sieve the gravy, pushing all the goodness of the vegetables through the sieve. It can be made thinner with a little extra stock later if required. Let it cool, then keep in the fridge until needed."},{"@type":"HowToStep","text":"Start stripping the goose. It is easiest to slice the breast off with a knife, then pull the remaining meat off using a pair of forks. Transfer the meat to a deep earthenware dish or bowl, then cover the with the strained goose fat. Scatter some fresh sage leaves over the top for added flavour and press them down so they are just covered in the fat. Place in the fridge."},{"@type":"HowToStep","text":"About half an hour before serving, pop the goose meat into a low oven for about 25 minutes. Once it is all hot, carefully drain away any excess fat and reheat the gravy. Fry the sage leaves in a splash of olive oil, until nice and crispy, then scatter over the goose with the pomegranate."}],"recipeYield":"8"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Day-Ahead Stripped Goose</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Day Ahead Stripped Goose
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -474,13 +475,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -489,7 +493,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Savoury/Old English Christmas Rub.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -510,7 +514,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">carrots</span>
@@ -527,7 +531,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">celery</span>
@@ -544,7 +548,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cinnamon</span>
@@ -560,7 +564,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">clementines</span>
@@ -577,7 +581,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh rosemary</span>
@@ -593,7 +597,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh sage leaves</span>
@@ -609,7 +613,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">goose</span>
@@ -625,7 +629,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -641,7 +645,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pomegranate</span>
@@ -658,7 +662,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">port or red wine</span>
@@ -674,7 +678,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red onions</span>
@@ -691,7 +695,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water or chicken stock</span>
@@ -727,7 +731,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Remove the giblets etc from the 
@@ -739,11 +743,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             goose: 5.5 kg,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Old English Christmas Rub
                                         </span>
                                         
@@ -763,7 +767,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place a baking tray on the bottom shelf of the oven to catch the fat, and a rack on the next shelf up. Preheat the oven to 160°C. Stuff the goose with the 
@@ -777,15 +781,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh rosemary: 4 sprigs,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             clementines: 4 <span class="italic text-faint break-words" aria-label="preparation: halved">(halved)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cinnamon: 1 stick
                                         </span>
                                         
@@ -805,7 +809,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place the goose, breast-side up, on to the bars of the shelf in the oven. Roast for about 
@@ -827,7 +831,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -843,15 +847,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             carrots: 3 <span class="italic text-faint break-words" aria-label="preparation: chunked">(chunked)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red onions: 3 <span class="italic text-faint break-words" aria-label="preparation: quartered">(quartered)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             celery: a few stalks <span class="italic text-faint break-words" aria-label="preparation: chunked">(chunked)</span>
                                         </span>
                                         
@@ -871,7 +875,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Remove the tray of vegetables and fat from the oven and sieve it, keeping back the roasted vegetables for the gravy.
@@ -891,7 +895,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the vegetables back into the tray they cooked in and place on the hob over a medium heat. Sprinkle over 
@@ -907,15 +911,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             port or red wine: 200 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water or chicken stock: 1 litre
                                         </span>
                                         
@@ -935,7 +939,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Start stripping the goose. It is easiest to slice the breast off with a knife, then pull the remaining meat off using a pair of forks. Transfer the meat to a deep earthenware dish or bowl, then cover the with the strained goose fat. Scatter some 
@@ -945,7 +949,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh sage leaves: small bunch
                                         </span>
                                         
@@ -965,7 +969,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">8</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         About half an hour before serving, pop the goose meat into a low oven for about 
@@ -977,7 +981,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pomegranate: 1 <span class="italic text-faint break-words" aria-label="preparation: seeded">(seeded)</span>
                                         </span>
                                         
@@ -998,7 +1002,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://asset.jamieoliver.com/images/cq7w2e71/production/193bd17262aedbc8d1014567ddbbe7490315bb92-610x310.jpg","name":"Day Ahead Stripped Goose","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Old English Christmas Rub","note":null,"optional":false,"quantity":null,"unit":null},{"name":"carrots","note":"chunked","optional":false,"quantity":"3","unit":null},{"name":"celery","note":"chunked","optional":false,"quantity":"a few stalks","unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":"1","unit":"stick"},{"name":"clementines","note":"halved","optional":false,"quantity":"4","unit":null},{"name":"fresh rosemary","note":null,"optional":false,"quantity":"4","unit":"sprigs"},{"name":"fresh sage leaves","note":null,"optional":false,"quantity":"small bunch","unit":null},{"name":"goose","note":null,"optional":false,"quantity":"5.5","unit":"kg"},{"name":"plain flour","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"pomegranate","note":"seeded","optional":false,"quantity":"1","unit":null},{"name":"port or red wine","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"red onions","note":"quartered","optional":false,"quantity":"3","unit":null},{"name":"water or chicken stock","note":null,"optional":false,"quantity":"1","unit":"litre"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"goose","note":null,"quantity":"5.5","unit":"kg"},{"name":"Old English Christmas Rub","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"fresh rosemary","note":null,"quantity":"4","unit":"sprigs"},{"name":"clementines","note":"halved","quantity":"4","unit":null},{"name":"cinnamon","note":null,"quantity":"1","unit":"stick"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"carrots","note":"chunked","quantity":"3","unit":null},{"name":"red onions","note":"quartered","quantity":"3","unit":null},{"name":"celery","note":"chunked","quantity":"a few stalks","unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"plain flour","note":null,"quantity":"2","unit":"tbsp"},{"name":"port or red wine","note":null,"quantity":"200","unit":"ml"},{"name":"water or chicken stock","note":null,"quantity":"1","unit":"litre"}],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[{"name":"fresh sage leaves","note":null,"quantity":"small bunch","unit":null}],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[{"name":"pomegranate","note":"seeded","quantity":"1","unit":null}],"number":8,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://asset.jamieoliver.com/images/cq7w2e71/production/193bd17262aedbc8d1014567ddbbe7490315bb92-610x310.jpg","name":"Day Ahead Stripped Goose","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Old English Christmas Rub","note":null,"optional":false,"quantity":null,"unit":null},{"name":"carrots","note":"chunked","optional":false,"quantity":"3","unit":null},{"name":"celery","note":"chunked","optional":false,"quantity":"a few stalks","unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":"1","unit":"stick"},{"name":"clementines","note":"halved","optional":false,"quantity":"4","unit":null},{"name":"fresh rosemary","note":null,"optional":false,"quantity":"4","unit":"sprigs"},{"name":"fresh sage leaves","note":null,"optional":false,"quantity":"small bunch","unit":null},{"name":"goose","note":null,"optional":false,"quantity":"5.5","unit":"kg"},{"name":"plain flour","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"pomegranate","note":"seeded","optional":false,"quantity":"1","unit":null},{"name":"port or red wine","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"red onions","note":"quartered","optional":false,"quantity":"3","unit":null},{"name":"water or chicken stock","note":null,"optional":false,"quantity":"1","unit":"litre"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"goose","note":null,"optional":false,"quantity":"5.5","unit":"kg"},{"name":"Old English Christmas Rub","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"fresh rosemary","note":null,"optional":false,"quantity":"4","unit":"sprigs"},{"name":"clementines","note":"halved","optional":false,"quantity":"4","unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":"1","unit":"stick"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"carrots","note":"chunked","optional":false,"quantity":"3","unit":null},{"name":"red onions","note":"quartered","optional":false,"quantity":"3","unit":null},{"name":"celery","note":"chunked","optional":false,"quantity":"a few stalks","unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"plain flour","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"port or red wine","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"water or chicken stock","note":null,"optional":false,"quantity":"1","unit":"litre"}],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[{"name":"fresh sage leaves","note":null,"optional":false,"quantity":"small bunch","unit":null}],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[{"name":"pomegranate","note":"seeded","optional":false,"quantity":"1","unit":null}],"number":8,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Nicky Corbishley"},"cookTime":"PT3H20M","description":"Melt-in-the-mouth beef, slow-cooked in a rich, spicy sauce","image":"https://www.kitchensanctuary.com/wp-content/uploads/2023/10/Slow-Cooked-Beef-Madras-tall-FS.jpg","keywords":"curry, indian, main-course, meat, savoury","name":"Beef Madras","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"Indian","recipeIngredient":["6 tbsp Madras hot curry powder","basmati rice","4 bay leaves","1 l beef stock","1 tsp black pepper","1 kg braising beef (cut into bite size chunks)","fresh coriander","6 cloves garlic (peeled)","5 tbsp ghee (or oil)","2 thumb-sized ginger (roughly chopped)","1 tsp ground cinnamon","1/2 tsp ground fenugreek (or mustard powder)","naan bread","2 large onions (roughly chopped)","840 ml passata","red onion (sliced)","1 tsp salt","1 tsp tamarind paste","4 tbsp tomato purée"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat the oven to 160°C."},{"@type":"HowToStep","text":"Place the onions, garlic, and ginger into a food processor and blend to a smooth paste."},{"@type":"HowToStep","text":"Heat the ghee (or oil) in a large oven-proof casserole pan over a medium-high heat. Add the braising beef and cook, stirring a couple of times, until browned, 7 to 8 minutes."},{"@type":"HowToStep","text":"Remove the beef from the pan with a slotted spoon and place in a bowl."},{"@type":"HowToStep","text":"Add ghee (or oil) to the pan, then add in the onion paste mixture and bay leaves. Cook for 5 to 6 minutes, stirring occasionally, until the onion starts to brown slightly at the edges of the pan."},{"@type":"HowToStep","text":"Add in the tomato purée, ground cinnamon, Madras hot curry powder, ground fenugreek (or mustard powder), tamarind paste, salt, and black pepper. Stir together and cook for 2 to 3 minutes, until the spices start to release their fragrance."},{"@type":"HowToStep","text":"Add in the beef stock and passata, stir and bring to the boil, then add the beef back to the pan."},{"@type":"HowToStep","text":"Place a lid on the pan and place it in the oven for 3 hours, until the beef is tender. Check the beef a couple of times during the last hour of cooking and top up with a splash of boiling water if it is starting to look dry."},{"@type":"HowToStep","text":"Once cooked, serve the madras with basmati rice and/or naan bread, and top with fresh coriander and red onion."}],"recipeYield":"8"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Beef Madras</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Beef Madras
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -473,13 +474,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -495,7 +499,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -512,7 +516,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ginger</span>
@@ -529,7 +533,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onions</span>
@@ -555,7 +559,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">braising beef</span>
@@ -572,7 +576,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ghee (or oil)</span>
@@ -597,7 +601,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Madras hot curry powder</span>
@@ -613,7 +617,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">bay leaves</span>
@@ -629,7 +633,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">beef stock</span>
@@ -645,7 +649,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -661,7 +665,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ghee (or oil)</span>
@@ -677,7 +681,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground cinnamon</span>
@@ -693,7 +697,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground fenugreek (or mustard powder)</span>
@@ -709,7 +713,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">passata</span>
@@ -725,7 +729,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -741,7 +745,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">tamarind paste</span>
@@ -757,7 +761,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">tomato purée</span>
@@ -782,7 +786,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">basmati rice</span>
@@ -798,7 +802,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh coriander</span>
@@ -814,7 +818,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">naan bread</span>
@@ -830,7 +834,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red onion</span>
@@ -892,7 +896,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat the oven to 160°C.
@@ -919,7 +923,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place the 
@@ -935,15 +939,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onions: 2 large <span class="italic text-faint break-words" aria-label="preparation: roughly chopped">(roughly chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 6 cloves <span class="italic text-faint break-words" aria-label="preparation: peeled">(peeled)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ginger: 2 thumb-sized <span class="italic text-faint break-words" aria-label="preparation: roughly chopped">(roughly chopped)</span>
                                         </span>
                                         
@@ -970,7 +974,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -986,11 +990,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ghee (or oil): 4 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             braising beef: 1 kg <span class="italic text-faint break-words" aria-label="preparation: cut into bite size chunks">(cut into bite size chunks)</span>
                                         </span>
                                         
@@ -1010,7 +1014,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Remove the beef from the pan with a slotted spoon and place in a bowl.
@@ -1037,7 +1041,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add 
@@ -1051,11 +1055,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ghee (or oil): 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             bay leaves: 4
                                         </span>
                                         
@@ -1075,7 +1079,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add in the 
@@ -1099,31 +1103,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             tomato purée: 4 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground cinnamon: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Madras hot curry powder: 6 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground fenugreek (or mustard powder): 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             tamarind paste: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper: 1 tsp
                                         </span>
                                         
@@ -1143,7 +1147,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add in the 
@@ -1155,11 +1159,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             beef stock: 1 l,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             passata: 840 ml
                                         </span>
                                         
@@ -1179,7 +1183,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place a lid on the pan and place it in the oven for 
@@ -1208,7 +1212,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Once cooked, serve the madras with 
@@ -1224,19 +1228,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             basmati rice,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             naan bread,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh coriander,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red onion <span class="italic text-faint break-words" aria-label="preparation: sliced">(sliced)</span>
                                         </span>
                                         
@@ -1257,7 +1261,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://www.kitchensanctuary.com/wp-content/uploads/2023/10/Slow-Cooked-Beef-Madras-tall-FS.jpg","name":"Beef Madras","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"}],"name":null,"stepOffset":0},{"ingredients":[{"name":"garlic","note":"peeled","optional":false,"quantity":"6","unit":"cloves"},{"name":"ginger","note":"roughly chopped","optional":false,"quantity":"2","unit":"thumb-sized"},{"name":"onions","note":"roughly chopped","optional":false,"quantity":"2","unit":"large"}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"onions","note":"roughly chopped","quantity":"2","unit":"large"},{"name":"garlic","note":"peeled","quantity":"6","unit":"cloves"},{"name":"ginger","note":"roughly chopped","quantity":"2","unit":"thumb-sized"}],"number":1,"type":"step"}],"name":"Onion Paste","stepOffset":1},{"ingredients":[{"name":"braising beef","note":"cut into bite size chunks","optional":false,"quantity":"1","unit":"kg"},{"name":"ghee (or oil)","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"ghee (or oil)","note":null,"quantity":"4","unit":"tbsp"},{"name":"braising beef","note":"cut into bite size chunks","quantity":"1","unit":"kg"}],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Beef","stepOffset":2},{"ingredients":[{"name":"Madras hot curry powder","note":null,"optional":false,"quantity":"6","unit":"tbsp"},{"name":"bay leaves","note":null,"optional":false,"quantity":"4","unit":null},{"name":"beef stock","note":null,"optional":false,"quantity":"1","unit":"l"},{"name":"black pepper","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"ghee (or oil)","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"ground cinnamon","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"ground fenugreek (or mustard powder)","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"passata","note":null,"optional":false,"quantity":"840","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"tamarind paste","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"tomato purée","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"items":[{"globalNumber":5,"image":null,"ingredients":[{"name":"ghee (or oil)","note":null,"quantity":"1","unit":"tbsp"},{"name":"bay leaves","note":null,"quantity":"4","unit":null}],"number":1,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"tomato purée","note":null,"quantity":"4","unit":"tbsp"},{"name":"ground cinnamon","note":null,"quantity":"1","unit":"tsp"},{"name":"Madras hot curry powder","note":null,"quantity":"6","unit":"tbsp"},{"name":"ground fenugreek (or mustard powder)","note":null,"quantity":"1/2","unit":"tsp"},{"name":"tamarind paste","note":null,"quantity":"1","unit":"tsp"},{"name":"salt","note":null,"quantity":"1","unit":"tsp"},{"name":"black pepper","note":null,"quantity":"1","unit":"tsp"}],"number":2,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[{"name":"beef stock","note":null,"quantity":"1","unit":"l"},{"name":"passata","note":null,"quantity":"840","unit":"ml"}],"number":3,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":"Sauce","stepOffset":4},{"ingredients":[{"name":"basmati rice","note":null,"optional":false,"quantity":null,"unit":null},{"name":"fresh coriander","note":null,"optional":false,"quantity":null,"unit":null},{"name":"naan bread","note":null,"optional":false,"quantity":null,"unit":null},{"name":"red onion","note":"sliced","optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":9,"image":null,"ingredients":[{"name":"basmati rice","note":null,"quantity":null,"unit":null},{"name":"naan bread","note":null,"quantity":null,"unit":null},{"name":"fresh coriander","note":null,"quantity":null,"unit":null},{"name":"red onion","note":"sliced","quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Serve","stepOffset":8}]}
+{"image":"https://www.kitchensanctuary.com/wp-content/uploads/2023/10/Slow-Cooked-Beef-Madras-tall-FS.jpg","name":"Beef Madras","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"}],"name":null,"stepOffset":0},{"ingredients":[{"name":"garlic","note":"peeled","optional":false,"quantity":"6","unit":"cloves"},{"name":"ginger","note":"roughly chopped","optional":false,"quantity":"2","unit":"thumb-sized"},{"name":"onions","note":"roughly chopped","optional":false,"quantity":"2","unit":"large"}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"onions","note":"roughly chopped","optional":false,"quantity":"2","unit":"large"},{"name":"garlic","note":"peeled","optional":false,"quantity":"6","unit":"cloves"},{"name":"ginger","note":"roughly chopped","optional":false,"quantity":"2","unit":"thumb-sized"}],"number":1,"type":"step"}],"name":"Onion Paste","stepOffset":1},{"ingredients":[{"name":"braising beef","note":"cut into bite size chunks","optional":false,"quantity":"1","unit":"kg"},{"name":"ghee (or oil)","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"ghee (or oil)","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"braising beef","note":"cut into bite size chunks","optional":false,"quantity":"1","unit":"kg"}],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Beef","stepOffset":2},{"ingredients":[{"name":"Madras hot curry powder","note":null,"optional":false,"quantity":"6","unit":"tbsp"},{"name":"bay leaves","note":null,"optional":false,"quantity":"4","unit":null},{"name":"beef stock","note":null,"optional":false,"quantity":"1","unit":"l"},{"name":"black pepper","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"ghee (or oil)","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"ground cinnamon","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"ground fenugreek (or mustard powder)","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"passata","note":null,"optional":false,"quantity":"840","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"tamarind paste","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"tomato purée","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"items":[{"globalNumber":5,"image":null,"ingredients":[{"name":"ghee (or oil)","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"bay leaves","note":null,"optional":false,"quantity":"4","unit":null}],"number":1,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"tomato purée","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"ground cinnamon","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"Madras hot curry powder","note":null,"optional":false,"quantity":"6","unit":"tbsp"},{"name":"ground fenugreek (or mustard powder)","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"tamarind paste","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"salt","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"black pepper","note":null,"optional":false,"quantity":"1","unit":"tsp"}],"number":2,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[{"name":"beef stock","note":null,"optional":false,"quantity":"1","unit":"l"},{"name":"passata","note":null,"optional":false,"quantity":"840","unit":"ml"}],"number":3,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":"Sauce","stepOffset":4},{"ingredients":[{"name":"basmati rice","note":null,"optional":false,"quantity":null,"unit":null},{"name":"fresh coriander","note":null,"optional":false,"quantity":null,"unit":null},{"name":"naan bread","note":null,"optional":false,"quantity":null,"unit":null},{"name":"red onion","note":"sliced","optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":9,"image":null,"ingredients":[{"name":"basmati rice","note":null,"optional":false,"quantity":null,"unit":null},{"name":"naan bread","note":null,"optional":false,"quantity":null,"unit":null},{"name":"fresh coriander","note":null,"optional":false,"quantity":null,"unit":null},{"name":"red onion","note":"sliced","optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Serve","stepOffset":8}]}
 </script>
 
 

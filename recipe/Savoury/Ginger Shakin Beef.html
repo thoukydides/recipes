@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Jamie Oliver"},"cookTime":"PT15M","description":"Highly-flavoured beef and pak choi","keywords":"chinese, main-course, meat, savoury","name":"Ginger Shakin' Beef","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"Chinese","recipeIngredient":["4 cm ginger (peeled and matchsticked)","1 tbsp miso paste","2 pak choi (250 g)","1 tbsp red wine vinegar","2 tsp runny honey","300 g sirloin steak, 1.5 cm thick"],"recipeInstructions":[{"@type":"HowToStep","text":"Remove and finely slice the sirloin steak, 1.5 cm thick's fat. Place it in a cold frying pan over a medium-high heat to crisp up. Add the ginger to crisp up too."},{"@type":"HowToStep","text":"Dice the steak into 3 cm chunks and toss with the miso paste until well coated."},{"@type":"HowToStep","text":"Scoop the crispy fat and ginger out and set aside. Add the steak chunks to the pan. Cook for 4 minutes, tossing regularly. Drizzle in the runny honey and red wine vinegar. Toss for 1 minute more until shiny and sticky."},{"@type":"HowToStep","text":"Meanwhile, halve the pak choi, cook in a pan of boiling water for just 1 minute so they retain a bit of crunch, then drain well and plate up."},{"@type":"HowToStep","text":"Spoon over the steak and sticky juices from the pan, and finish with the reserved crispy bits."}],"recipeYield":"2"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Ginger Shakin Beef</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Ginger Shakin&#x27; Beef
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -483,7 +487,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ginger</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">miso paste</span>
@@ -516,7 +520,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pak choi</span>
@@ -533,7 +537,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red wine vinegar</span>
@@ -549,7 +553,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">runny honey</span>
@@ -565,7 +569,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sirloin steak, 1.5 cm thick</span>
@@ -601,7 +605,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Remove and finely slice the 
@@ -613,11 +617,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sirloin steak, 1.5 cm thick: 300 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ginger: 4 cm <span class="italic text-faint break-words" aria-label="preparation: peeled and matchsticked">(peeled and matchsticked)</span>
                                         </span>
                                         
@@ -637,7 +641,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Dice the steak into 3 cm chunks and toss with the 
@@ -647,7 +651,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             miso paste: 1 tbsp
                                         </span>
                                         
@@ -667,7 +671,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Scoop the crispy fat and ginger out and set aside. Add the steak chunks to the pan. Cook for 
@@ -683,11 +687,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             runny honey: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red wine vinegar: 1 tbsp
                                         </span>
                                         
@@ -707,7 +711,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Meanwhile, halve the 
@@ -719,7 +723,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pak choi: 2 <span class="italic text-faint break-words" aria-label="preparation: 250 g">(250 g)</span>
                                         </span>
                                         
@@ -739,7 +743,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Spoon over the steak and sticky juices from the pan, and finish with the reserved crispy bits.
@@ -760,7 +764,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Ginger Shakin' Beef","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"ginger","note":"peeled and matchsticked","optional":false,"quantity":"4","unit":"cm"},{"name":"miso paste","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"pak choi","note":"250 g","optional":false,"quantity":"2","unit":null},{"name":"red wine vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"runny honey","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"sirloin steak, 1.5 cm thick","note":null,"optional":false,"quantity":"300","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"sirloin steak, 1.5 cm thick","note":null,"quantity":"300","unit":"g"},{"name":"ginger","note":"peeled and matchsticked","quantity":"4","unit":"cm"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"miso paste","note":null,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"runny honey","note":null,"quantity":"2","unit":"tsp"},{"name":"red wine vinegar","note":null,"quantity":"1","unit":"tbsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"pak choi","note":"250 g","quantity":"2","unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Ginger Shakin' Beef","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"ginger","note":"peeled and matchsticked","optional":false,"quantity":"4","unit":"cm"},{"name":"miso paste","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"pak choi","note":"250 g","optional":false,"quantity":"2","unit":null},{"name":"red wine vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"runny honey","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"sirloin steak, 1.5 cm thick","note":null,"optional":false,"quantity":"300","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"sirloin steak, 1.5 cm thick","note":null,"optional":false,"quantity":"300","unit":"g"},{"name":"ginger","note":"peeled and matchsticked","optional":false,"quantity":"4","unit":"cm"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"miso paste","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"runny honey","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"red wine vinegar","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"pak choi","note":"250 g","optional":false,"quantity":"2","unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

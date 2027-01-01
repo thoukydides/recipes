@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Tom Kerridge"},"description":"Yoghurt and cucumber sauce","image":"https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/baked_falafel_with_09084_16x9.jpg","keywords":"condiment, egyptian, savoury, side-dish, vegetarian","name":"Tzatziki","prepTime":"PT10M","recipeCategory":"Side","recipeCuisine":"Egyptian","recipeIngredient":["200 ml 0% fat plain yoghurt","Baked Falafel","140 g cucumber piece (grated)","1 clove garlic (finely grated)","2 tbsp mint leaves (finely chopped)","pinch sea salt","pinch sweetener"],"recipeInstructions":[{"@type":"HowToStep","text":"Put the 0% fat plain yoghurt into a small bowl. Squeeze the cucumber piece to remove excess liquid, then add to the yoghurt with the garlic, mint leaves, sea salt, and sweetener. Mix well. Serve with Baked Falafel."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Tzatziki</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Tzatziki
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,13 +470,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -484,7 +488,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">0% fat plain yoghurt</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Savoury/Baked Falafel.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -521,7 +525,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cucumber piece</span>
@@ -538,7 +542,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -555,7 +559,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">mint leaves</span>
@@ -572,7 +576,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sea salt</span>
@@ -588,7 +592,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sweetener</span>
@@ -626,7 +630,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -648,31 +652,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             0% fat plain yoghurt: 200 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cucumber piece: 140 g <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 1 clove <span class="italic text-faint break-words" aria-label="preparation: finely grated">(finely grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             mint leaves: 2 tbsp <span class="italic text-faint break-words" aria-label="preparation: finely chopped">(finely chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sea salt: pinch,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
-                                            sweetener: pinch,
+                                        <span class="inline-block max-w-full mr-3">
+                                            sweetener: pinch <span class="italic text-faint break-words">(optional)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Baked Falafel
                                         </span>
                                         
@@ -693,7 +697,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/baked_falafel_with_09084_16x9.jpg","name":"Tzatziki","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"0% fat plain yoghurt","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"Baked Falafel","note":null,"optional":false,"quantity":null,"unit":null},{"name":"cucumber piece","note":"grated","optional":false,"quantity":"140","unit":"g"},{"name":"garlic","note":"finely grated","optional":false,"quantity":"1","unit":"clove"},{"name":"mint leaves","note":"finely chopped","optional":false,"quantity":"2","unit":"tbsp"},{"name":"sea salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"sweetener","note":null,"optional":true,"quantity":"pinch","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"0% fat plain yoghurt","note":null,"quantity":"200","unit":"ml"},{"name":"cucumber piece","note":"grated","quantity":"140","unit":"g"},{"name":"garlic","note":"finely grated","quantity":"1","unit":"clove"},{"name":"mint leaves","note":"finely chopped","quantity":"2","unit":"tbsp"},{"name":"sea salt","note":null,"quantity":"pinch","unit":null},{"name":"sweetener","note":null,"quantity":"pinch","unit":null},{"name":"Baked Falafel","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/baked_falafel_with_09084_16x9.jpg","name":"Tzatziki","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"0% fat plain yoghurt","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"Baked Falafel","note":null,"optional":false,"quantity":null,"unit":null},{"name":"cucumber piece","note":"grated","optional":false,"quantity":"140","unit":"g"},{"name":"garlic","note":"finely grated","optional":false,"quantity":"1","unit":"clove"},{"name":"mint leaves","note":"finely chopped","optional":false,"quantity":"2","unit":"tbsp"},{"name":"sea salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"sweetener","note":null,"optional":true,"quantity":"pinch","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"0% fat plain yoghurt","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"cucumber piece","note":"grated","optional":false,"quantity":"140","unit":"g"},{"name":"garlic","note":"finely grated","optional":false,"quantity":"1","unit":"clove"},{"name":"mint leaves","note":"finely chopped","optional":false,"quantity":"2","unit":"tbsp"},{"name":"sea salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"sweetener","note":null,"optional":true,"quantity":"pinch","unit":null},{"name":"Baked Falafel","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

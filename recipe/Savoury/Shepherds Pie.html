@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Felicity Cloake"},"cookTime":"PT2H","description":"Classic comfort food","image":"https://i.guim.co.uk/img/media/2b51a27b62088b43d809fccaabf2a14db7da223c/1483_936_5262_5262/master/5262.jpg?width=620&dpr=1&s=none&crop=none","keywords":"british, main-course, meat, savoury","name":"Shepherd's Pie","prepTime":"PT20M","recipeCategory":"Main","recipeCuisine":"British","recipeIngredient":["2 tbsp Worcestershire sauce","2 tbsp beef (or lamb) dripping","100 g butter","2 large carrots (peeled and diced)","3 sticks celery (diced)","1 tbsp flour","1.5 kg floury potatoes","300 ml lamb (or beef) stock","800 g minced lamb (or goat/hogget/mutton, not too lean)","nutmeg (to grate)","1 large onion (thinly sliced)","pepper","2 sprigs rosemary (leaves picked and roughly chopped)","salt","2 sprigs thyme (leaves picked and roughly chopped)","1 tbsp tomato purée","1 tbsp whole milk"],"recipeInstructions":[{"@type":"HowToStep","text":"Heat the beef (or lamb) dripping in a large frying pan over a medium-high heat. Fry the minced lamb in batches until crisp and well browned all over (not just beige). Transfer the browned meat into a bowl and repeat with the rest."},{"@type":"HowToStep","text":"Turn down the heat, add the onion to the pan, and cook until it begins to soften. Add the carrots, celery, rosemary and thyme, and cook until tender but not soft. Sprinkle over the flour and stir well to distribute. Add the lamb (or beef) stock, Worcestershire sauce, and tomato purée. Scrape the bottom of the pan to dislodge any stuck bits."},{"@type":"HowToStep","text":"Return the lamb to the pan and bring everything to a simmer. Cover, turn down the heat, and simmer for 45 minutes. Remove the lid and simmer uncovered for a further 15 minutes. Set aside to cool."},{"@type":"HowToStep","text":"While the meat is cooking, peel the floury potatoes, and cut them into evenly sized chunks. Boil in well-salted water until tender. Drain well and return to the hot pan to steam dry. Mash with the butter and whole milk. Season with salt, pepper, and nutmeg."},{"@type":"HowToStep","text":"Heat the oven to 180°C."},{"@type":"HowToStep","text":"Spoon the meat mix into a 30cm × 20cm ovenproof dish, then cover with the mash. Smooth out the top, then use a fork to make furrows over the top. Bake for about 30 minutes, until lightly golden on top. Serve with greens."}],"recipeYield":"6"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Shepherds Pie</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Shepherd&#x27;s Pie
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -471,13 +472,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -486,7 +490,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Worcestershire sauce</span>
@@ -502,7 +506,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">beef (or lamb) dripping</span>
@@ -518,7 +522,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -534,7 +538,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">carrots</span>
@@ -551,7 +555,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">celery</span>
@@ -568,7 +572,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">flour</span>
@@ -584,7 +588,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">floury potatoes</span>
@@ -600,7 +604,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lamb (or beef) stock</span>
@@ -616,7 +620,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">minced lamb</span>
@@ -633,7 +637,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">nutmeg</span>
@@ -650,7 +654,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onion</span>
@@ -667,7 +671,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pepper</span>
@@ -683,7 +687,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">rosemary</span>
@@ -700,7 +704,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -716,7 +720,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">thyme</span>
@@ -733,7 +737,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">tomato purée</span>
@@ -749,7 +753,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">whole milk</span>
@@ -808,7 +812,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -822,11 +826,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             beef (or lamb) dripping: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             minced lamb: 800 g <span class="italic text-faint break-words" aria-label="preparation: or goat/hogget/mutton, not too lean">(or goat/hogget/mutton, not too lean)</span>
                                         </span>
                                         
@@ -853,7 +857,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Turn down the heat, add the 
@@ -879,39 +883,39 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onion: 1 large <span class="italic text-faint break-words" aria-label="preparation: thinly sliced">(thinly sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             carrots: 2 large <span class="italic text-faint break-words" aria-label="preparation: peeled and diced">(peeled and diced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             celery: 3 sticks <span class="italic text-faint break-words" aria-label="preparation: diced">(diced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             rosemary: 2 sprigs <span class="italic text-faint break-words" aria-label="preparation: leaves picked and roughly chopped">(leaves picked and roughly chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             thyme: 2 sprigs <span class="italic text-faint break-words" aria-label="preparation: leaves picked and roughly chopped">(leaves picked and roughly chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             flour: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lamb (or beef) stock: 300 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Worcestershire sauce: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             tomato purée: 1 tbsp
                                         </span>
                                         
@@ -931,7 +935,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Return the lamb to the pan and bring everything to a simmer. Cover, turn down the heat, and simmer for 
@@ -955,7 +959,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         While the meat is cooking, peel the 
@@ -975,27 +979,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             floury potatoes: 1.5 kg,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 100 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             whole milk: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pepper,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             nutmeg <span class="italic text-faint break-words" aria-label="preparation: to grate">(to grate)</span>
                                         </span>
                                         
@@ -1015,7 +1019,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the oven to 180°C.
@@ -1035,7 +1039,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Spoon the meat mix into a 
@@ -1060,7 +1064,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://i.guim.co.uk/img/media/2b51a27b62088b43d809fccaabf2a14db7da223c/1483_936_5262_5262/master/5262.jpg?width=620&dpr=1&s=none&crop=none","name":"Shepherd's Pie","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"beef (or lamb) dripping","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"butter","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"carrots","note":"peeled and diced","optional":false,"quantity":"2","unit":"large"},{"name":"celery","note":"diced","optional":false,"quantity":"3","unit":"sticks"},{"name":"flour","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"floury potatoes","note":null,"optional":false,"quantity":"1.5","unit":"kg"},{"name":"lamb (or beef) stock","note":null,"optional":false,"quantity":"300","unit":"ml"},{"name":"minced lamb","note":"or goat/hogget/mutton, not too lean","optional":false,"quantity":"800","unit":"g"},{"name":"nutmeg","note":"to grate","optional":false,"quantity":null,"unit":null},{"name":"onion","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"rosemary","note":"leaves picked and roughly chopped","optional":false,"quantity":"2","unit":"sprigs"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"thyme","note":"leaves picked and roughly chopped","optional":false,"quantity":"2","unit":"sprigs"},{"name":"tomato purée","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"whole milk","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"beef (or lamb) dripping","note":null,"quantity":"2","unit":"tbsp"},{"name":"minced lamb","note":"or goat/hogget/mutton, not too lean","quantity":"800","unit":"g"}],"number":1,"type":"step"},{"text":"This is likely to create a mess!","type":"note"},{"globalNumber":2,"image":null,"ingredients":[{"name":"onion","note":"thinly sliced","quantity":"1","unit":"large"},{"name":"carrots","note":"peeled and diced","quantity":"2","unit":"large"},{"name":"celery","note":"diced","quantity":"3","unit":"sticks"},{"name":"rosemary","note":"leaves picked and roughly chopped","quantity":"2","unit":"sprigs"},{"name":"thyme","note":"leaves picked and roughly chopped","quantity":"2","unit":"sprigs"},{"name":"flour","note":null,"quantity":"1","unit":"tbsp"},{"name":"lamb (or beef) stock","note":null,"quantity":"300","unit":"ml"},{"name":"Worcestershire sauce","note":null,"quantity":"2","unit":"tbsp"},{"name":"tomato purée","note":null,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"floury potatoes","note":null,"quantity":"1.5","unit":"kg"},{"name":"butter","note":null,"quantity":"100","unit":"g"},{"name":"whole milk","note":null,"quantity":"1","unit":"tbsp"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"pepper","note":null,"quantity":null,"unit":null},{"name":"nutmeg","note":"to grate","quantity":null,"unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://i.guim.co.uk/img/media/2b51a27b62088b43d809fccaabf2a14db7da223c/1483_936_5262_5262/master/5262.jpg?width=620&dpr=1&s=none&crop=none","name":"Shepherd's Pie","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"beef (or lamb) dripping","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"butter","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"carrots","note":"peeled and diced","optional":false,"quantity":"2","unit":"large"},{"name":"celery","note":"diced","optional":false,"quantity":"3","unit":"sticks"},{"name":"flour","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"floury potatoes","note":null,"optional":false,"quantity":"1.5","unit":"kg"},{"name":"lamb (or beef) stock","note":null,"optional":false,"quantity":"300","unit":"ml"},{"name":"minced lamb","note":"or goat/hogget/mutton, not too lean","optional":false,"quantity":"800","unit":"g"},{"name":"nutmeg","note":"to grate","optional":false,"quantity":null,"unit":null},{"name":"onion","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"rosemary","note":"leaves picked and roughly chopped","optional":false,"quantity":"2","unit":"sprigs"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"thyme","note":"leaves picked and roughly chopped","optional":false,"quantity":"2","unit":"sprigs"},{"name":"tomato purée","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"whole milk","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"beef (or lamb) dripping","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"minced lamb","note":"or goat/hogget/mutton, not too lean","optional":false,"quantity":"800","unit":"g"}],"number":1,"type":"step"},{"text":"This is likely to create a mess!","type":"note"},{"globalNumber":2,"image":null,"ingredients":[{"name":"onion","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"carrots","note":"peeled and diced","optional":false,"quantity":"2","unit":"large"},{"name":"celery","note":"diced","optional":false,"quantity":"3","unit":"sticks"},{"name":"rosemary","note":"leaves picked and roughly chopped","optional":false,"quantity":"2","unit":"sprigs"},{"name":"thyme","note":"leaves picked and roughly chopped","optional":false,"quantity":"2","unit":"sprigs"},{"name":"flour","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"lamb (or beef) stock","note":null,"optional":false,"quantity":"300","unit":"ml"},{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"tomato purée","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"floury potatoes","note":null,"optional":false,"quantity":"1.5","unit":"kg"},{"name":"butter","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"whole milk","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"nutmeg","note":"to grate","optional":false,"quantity":null,"unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

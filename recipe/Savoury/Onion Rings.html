@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT15M","description":"Deep-fried onion rings in a light, crisp batter","keywords":"british, savoury, side-dish, vegetarian","name":"Onion Rings","prepTime":"PT10M","recipeCategory":"Side","recipeCuisine":"British","recipeIngredient":["2 large Spanish onions","1 egg white","2 egg yolks","150 ml milk","1 tbsp oil","100 g plain flour","pinch salt"],"recipeInstructions":[{"@type":"HowToStep","text":"Sift the plain flour into a bowl with salt and make a well in the centre. Drop in the egg yolks and the oil. Mix to a smooth batter with the milk and beat well. Cover and stand in a cool place for 30 minutes."},{"@type":"HowToStep","text":"Meanwhile, slice the Spanish onions into rings about 1cm wide. Heat the deep fat fryer to 190°C. Whisk the egg white until stiff and fold into the batter. Then dip the onion rings into the batter in batches and fry until golden brown; this should take 3 to 4 minutes. Serve immediately."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Onion Rings</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Onion Rings
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,13 +470,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -484,7 +488,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Spanish onions</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg white</span>
@@ -516,7 +520,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg yolks</span>
@@ -532,7 +536,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">milk</span>
@@ -548,7 +552,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">oil</span>
@@ -564,7 +568,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -580,7 +584,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -630,7 +634,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Sift the 
@@ -650,23 +654,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour: 100 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: pinch,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg yolks: 2,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             oil: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             milk: 150 ml
                                         </span>
                                         
@@ -686,7 +690,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Meanwhile, slice the 
@@ -702,11 +706,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Spanish onions: 2 large,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg white: 1
                                         </span>
                                         
@@ -727,7 +731,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Onion Rings","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Spanish onions","note":null,"optional":false,"quantity":"2","unit":"large"},{"name":"egg white","note":null,"optional":false,"quantity":"1","unit":null},{"name":"egg yolks","note":null,"optional":false,"quantity":"2","unit":null},{"name":"milk","note":null,"optional":false,"quantity":"150","unit":"ml"},{"name":"oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"plain flour","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"plain flour","note":null,"quantity":"100","unit":"g"},{"name":"salt","note":null,"quantity":"pinch","unit":null},{"name":"egg yolks","note":null,"quantity":"2","unit":null},{"name":"oil","note":null,"quantity":"1","unit":"tbsp"},{"name":"milk","note":null,"quantity":"150","unit":"ml"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"Spanish onions","note":null,"quantity":"2","unit":"large"},{"name":"egg white","note":null,"quantity":"1","unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Onion Rings","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Spanish onions","note":null,"optional":false,"quantity":"2","unit":"large"},{"name":"egg white","note":null,"optional":false,"quantity":"1","unit":null},{"name":"egg yolks","note":null,"optional":false,"quantity":"2","unit":null},{"name":"milk","note":null,"optional":false,"quantity":"150","unit":"ml"},{"name":"oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"plain flour","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"plain flour","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"egg yolks","note":null,"optional":false,"quantity":"2","unit":null},{"name":"oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"milk","note":null,"optional":false,"quantity":"150","unit":"ml"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"Spanish onions","note":null,"optional":false,"quantity":"2","unit":"large"},{"name":"egg white","note":null,"optional":false,"quantity":"1","unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

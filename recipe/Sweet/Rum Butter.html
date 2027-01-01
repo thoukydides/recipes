@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"The Hairy Bikers"},"description":"A rich and creamy butter infused with rum and spices, perfect for spreading on mince pies","image":"https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/frangipane_mince_pies_32594_16x9.jpg","keywords":"british, christmas, dessert, ingredient, sweet, vegetarian","name":"Cumberland Rum Butter","prepTime":"PT10M","recipeCategory":"Dessert","recipeCuisine":"British","recipeIngredient":["Frangipane Mince Pies","250 g butter","to taste nutmeg or mixed spice","10 tbsp rum (or brandy)","200 g soft dark brown sugar"],"recipeInstructions":[{"@type":"HowToStep","text":"Cream together butter, soft dark brown sugar, rum, and nutmeg or mixed spice until light and fluffy."},{"@type":"HowToStep","text":"Serve with Frangipane Mince Pies."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Sweet.html" class="hover:text-text">Sweet</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Rum Butter</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Cumberland Rum Butter
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -471,13 +472,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -486,7 +490,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Sweet/Frangipane Mince Pies.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -507,7 +511,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -523,7 +527,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">nutmeg or mixed spice</span>
@@ -539,7 +543,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">rum</span>
@@ -556,7 +560,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">soft dark brown sugar</span>
@@ -592,7 +596,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Cream together 
@@ -608,19 +612,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 250 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             soft dark brown sugar: 200 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             rum: 10 tbsp <span class="italic text-faint break-words" aria-label="preparation: or brandy">(or brandy)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             nutmeg or mixed spice: to taste
                                         </span>
                                         
@@ -640,7 +644,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Serve with 
@@ -650,7 +654,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Frangipane Mince Pies
                                         </span>
                                         
@@ -671,7 +675,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/frangipane_mince_pies_32594_16x9.jpg","name":"Cumberland Rum Butter","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Frangipane Mince Pies","note":null,"optional":false,"quantity":null,"unit":null},{"name":"butter","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"nutmeg or mixed spice","note":null,"optional":false,"quantity":"to taste","unit":null},{"name":"rum","note":"or brandy","optional":false,"quantity":"10","unit":"tbsp"},{"name":"soft dark brown sugar","note":null,"optional":false,"quantity":"200","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"butter","note":null,"quantity":"250","unit":"g"},{"name":"soft dark brown sugar","note":null,"quantity":"200","unit":"g"},{"name":"rum","note":"or brandy","quantity":"10","unit":"tbsp"},{"name":"nutmeg or mixed spice","note":null,"quantity":"to taste","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"Frangipane Mince Pies","note":null,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":"https://ichef.bbci.co.uk/food/ic/food_16x9_1600/recipes/frangipane_mince_pies_32594_16x9.jpg","name":"Cumberland Rum Butter","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Frangipane Mince Pies","note":null,"optional":false,"quantity":null,"unit":null},{"name":"butter","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"nutmeg or mixed spice","note":null,"optional":false,"quantity":"to taste","unit":null},{"name":"rum","note":"or brandy","optional":false,"quantity":"10","unit":"tbsp"},{"name":"soft dark brown sugar","note":null,"optional":false,"quantity":"200","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"butter","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"soft dark brown sugar","note":null,"optional":false,"quantity":"200","unit":"g"},{"name":"rum","note":"or brandy","optional":false,"quantity":"10","unit":"tbsp"},{"name":"nutmeg or mixed spice","note":null,"optional":false,"quantity":"to taste","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"Frangipane Mince Pies","note":null,"optional":false,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

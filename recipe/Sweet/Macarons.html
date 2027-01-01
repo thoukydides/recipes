@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT15M","description":"A delicate French dessert made with almond flour","keywords":"dessert, french, sweet, vegetarian","name":"Macarons (French Style)","prepTime":"PT1H","recipeCategory":"Dessert","recipeCuisine":"French","recipeIngredient":["75 g almond flour (or ground almonds)","2 per sandwich blueberries","75 g butter (room temperature, room temperature)","clotted cream","1/8 tsp cream of tartar","330 g dark chocolate (finely chopped, finely chopped)","360 g, 100 ml double cream (whipped)","2 egg whites (preferably aged)","1/4 tsp food colouring powder","50 g granulated sugar","90 g icing sugar","100 ml lemon curd","1/2 tsp peppermint extract","75 g raspberry jam","vinegar"],"recipeInstructions":[{"@type":"HowToStep","text":"Fit a piping bag with a round piping tip, twist just above the tip, and place in a pint glass."},{"@type":"HowToStep","text":"Pulse the icing sugar, granulated sugar, and almond flour (or ground almonds) in a food processor about 15 times until fully combined. Sieve the mixture into a large bowl, discarding any particles that stay in the sieve."},{"@type":"HowToStep","text":"Wipe the mixer bowl and whisk with vinegar to remove grease residue. Whisk the egg whites on 4 for 3 to 4 minutes until they start to form soft peaks. Add the cream of tartar, food colouring powder, and icing sugar. Whisk on maximum speed until stiff peaks form, but do not over whisk."},{"@type":"HowToStep","text":"Using a spatula gently mix one third of the meringue into the dry ingredients, by wiping around the edge of the bowl and then cutting through the mixture, until fully combined. Repeat with the next third. Add the final third and gently fold into the mixture. Stop when it is possible to drop a continuous figure eight from the spatula, but before the mixture becomes too runny."},{"@type":"HowToStep","text":"Transfer the mixture to a piping bag. Pipe onto silicone mats with macaron templates. Hold the piping tip vertically about 1/4\" above the mat and squeeze gently until the batter fills the inner circle. Move the tip in a small circle whilst lifting the bag vertically to avoid forming a tail on the macaron."},{"@type":"HowToStep","text":"Bang the tray hard several times against the worktop or floor to knock out any air bubbles. Any visible bubbles can be popped with a toothpick."},{"@type":"HowToStep","text":"Leave to dry in front of a fan until they form a skin. This will take about 15 to 20 minutes, or significantly longer on rainy/humid days. Do not rush this step or the macarons will not rise or form feet."},{"@type":"HowToStep","text":"Preheat oven to 145°C. Bake for 12 to 14 minutes until the top of the shell does not wobble."},{"@type":"HowToStep","text":"Allow the shells to cool completely, e.g. by sliding the mat onto a cold worktop, before peeling off the macarons."},{"@type":"HowToStep","text":"Pair shells of similar sizes and fill."},{"@type":"HowToStep","text":"Bring the double cream to the boil in a small saucepan. Pour over the dark chocolate and leave to stand for a few minutes. Stir to combine. Add the butter and stir until smooth, then leave to set until thickened. Use a piping bag with a small nozzle to pipe around the edge of one shell. Fill the centre with raspberry jam."},{"@type":"HowToStep","text":"Bring the double cream and peppermint extract to the boil in a small saucepan. Pour over the dark chocolate and leave to stand for a few minutes. Stir to combine. Add the butter, and stir until smooth, then leave to set until thickened. Use a piping bag with a small nozzle to pipe around the edge of one shell."},{"@type":"HowToStep","text":"Fill with double cream and add two blueberries to each sandwich."},{"@type":"HowToStep","text":"Fill each sandwich with lemon curd and clotted cream."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Sweet.html" class="hover:text-text">Sweet</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Macarons</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Macarons (French Style)
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -465,13 +466,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -485,7 +489,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">almond flour (or ground almonds)</span>
@@ -501,7 +505,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cream of tartar</span>
@@ -519,7 +523,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg whites</span>
@@ -536,7 +540,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">food colouring powder</span>
@@ -552,7 +556,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">granulated sugar</span>
@@ -568,7 +572,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">icing sugar</span>
@@ -584,7 +588,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">vinegar</span>
@@ -609,7 +613,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -626,7 +630,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">dark chocolate</span>
@@ -643,7 +647,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">double cream</span>
@@ -659,7 +663,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">raspberry jam</span>
@@ -684,7 +688,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -701,7 +705,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">dark chocolate</span>
@@ -718,7 +722,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">double cream</span>
@@ -734,7 +738,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">peppermint extract</span>
@@ -759,7 +763,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">blueberries</span>
@@ -775,7 +779,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">double cream</span>
@@ -801,7 +805,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">clotted cream</span>
@@ -819,7 +823,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lemon curd</span>
@@ -881,7 +885,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Fit a 
@@ -903,7 +907,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Pulse the 
@@ -917,15 +921,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             icing sugar: 90 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             granulated sugar: 50 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             almond flour (or ground almonds): 75 g
                                         </span>
                                         
@@ -945,7 +949,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Wipe the mixer bowl and whisk with 
@@ -963,19 +967,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             vinegar,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg whites: 2 <span class="italic text-faint break-words" aria-label="preparation: preferably aged">(preferably aged)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
-                                            cream of tartar: 1/8 tsp,
+                                        <span class="inline-block max-w-full mr-3">
+                                            cream of tartar: 1/8 tsp <span class="italic text-faint break-words">(optional)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             food colouring powder: 1/4 tsp
                                         </span>
                                         
@@ -995,7 +999,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Using a spatula gently mix one third of the meringue into the dry ingredients, by wiping around the edge of the bowl and then cutting through the mixture, until fully combined. Repeat with the next third. Add the final third and gently fold into the mixture. Stop when it is possible to drop a continuous figure eight from the spatula, but before the mixture becomes too runny.
@@ -1015,7 +1019,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Transfer the mixture to a piping bag. Pipe onto 
@@ -1037,7 +1041,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Bang the tray hard several times against the worktop or floor to knock out any air bubbles. Any visible bubbles can be popped with a toothpick.
@@ -1057,7 +1061,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Leave to dry in front of a fan until they form a skin. This will take about 15 to 
@@ -1079,7 +1083,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">8</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat oven to 145°C. Bake for 12 to 
@@ -1101,7 +1105,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">9</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Allow the shells to cool completely, e.g. by sliding the mat onto a cold worktop, before peeling off the macarons.
@@ -1121,7 +1125,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">10</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Pair shells of similar sizes and fill.
@@ -1155,7 +1159,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Bring the 
@@ -1171,19 +1175,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             double cream: 120 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             dark chocolate: 110 g <span class="italic text-faint break-words" aria-label="preparation: finely chopped">(finely chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 25 g <span class="italic text-faint break-words" aria-label="preparation: room temperature">(room temperature)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             raspberry jam: 75 g
                                         </span>
                                         
@@ -1210,7 +1214,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Bring the 
@@ -1226,19 +1230,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             double cream: 240 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             peppermint extract: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             dark chocolate: 220 g <span class="italic text-faint break-words" aria-label="preparation: finely chopped">(finely chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 50 g <span class="italic text-faint break-words" aria-label="preparation: room temperature">(room temperature)</span>
                                         </span>
                                         
@@ -1265,7 +1269,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Fill with 
@@ -1277,11 +1281,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             double cream: 100 ml <span class="italic text-faint break-words" aria-label="preparation: whipped">(whipped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             blueberries: 2 per sandwich
                                         </span>
                                         
@@ -1308,7 +1312,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Fill each sandwich with 
@@ -1320,12 +1324,12 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lemon curd: 100 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
-                                            clotted cream
+                                        <span class="inline-block max-w-full mr-3">
+                                            clotted cream <span class="italic text-faint break-words">(optional)</span>
                                         </span>
                                         
                                     </div>
@@ -1345,7 +1349,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Macarons (French Style)","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"almond flour (or ground almonds)","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"cream of tartar","note":null,"optional":true,"quantity":"1/8","unit":"tsp"},{"name":"egg whites","note":"preferably aged","optional":false,"quantity":"2","unit":null},{"name":"food colouring powder","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"granulated sugar","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"icing sugar","note":null,"optional":false,"quantity":"90","unit":"g"},{"name":"vinegar","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"icing sugar","note":null,"quantity":"90","unit":"g"},{"name":"granulated sugar","note":null,"quantity":"50","unit":"g"},{"name":"almond flour (or ground almonds)","note":null,"quantity":"75","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"vinegar","note":null,"quantity":null,"unit":null},{"name":"egg whites","note":"preferably aged","quantity":"2","unit":null},{"name":"cream of tartar","note":null,"quantity":"1/8","unit":"tsp"},{"name":"food colouring powder","note":null,"quantity":"1/4","unit":"tsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[],"number":8,"type":"step"},{"globalNumber":9,"image":null,"ingredients":[],"number":9,"type":"step"},{"globalNumber":10,"image":null,"ingredients":[],"number":10,"type":"step"},{"text":"Place in the fridge for at least 24 hours to mature. Warm at room temperature before serving.","type":"note"}],"name":"Macaron Shells","stepOffset":0},{"ingredients":[{"name":"butter","note":"room temperature","optional":false,"quantity":"25","unit":"g"},{"name":"dark chocolate","note":"finely chopped","optional":false,"quantity":"110","unit":"g"},{"name":"double cream","note":null,"optional":false,"quantity":"120","unit":"g"},{"name":"raspberry jam","note":null,"optional":false,"quantity":"75","unit":"g"}],"items":[{"globalNumber":11,"image":null,"ingredients":[{"name":"double cream","note":null,"quantity":"120","unit":"g"},{"name":"dark chocolate","note":"finely chopped","quantity":"110","unit":"g"},{"name":"butter","note":"room temperature","quantity":"25","unit":"g"},{"name":"raspberry jam","note":null,"quantity":"75","unit":"g"}],"number":1,"type":"step"}],"name":"Filling: Chocolate and Raspberry","stepOffset":10},{"ingredients":[{"name":"butter","note":"room temperature","optional":false,"quantity":"50","unit":"g"},{"name":"dark chocolate","note":"finely chopped","optional":false,"quantity":"220","unit":"g"},{"name":"double cream","note":null,"optional":false,"quantity":"240","unit":"g"},{"name":"peppermint extract","note":null,"optional":false,"quantity":"1/2","unit":"tsp"}],"items":[{"globalNumber":12,"image":null,"ingredients":[{"name":"double cream","note":null,"quantity":"240","unit":"g"},{"name":"peppermint extract","note":null,"quantity":"1/2","unit":"tsp"},{"name":"dark chocolate","note":"finely chopped","quantity":"220","unit":"g"},{"name":"butter","note":"room temperature","quantity":"50","unit":"g"}],"number":1,"type":"step"}],"name":"Filling: Mint Chocolate","stepOffset":11},{"ingredients":[{"name":"blueberries","note":null,"optional":false,"quantity":"2 per sandwich","unit":null},{"name":"double cream","note":"whipped","optional":false,"quantity":"100","unit":"ml"}],"items":[{"globalNumber":13,"image":null,"ingredients":[{"name":"double cream","note":"whipped","quantity":"100","unit":"ml"},{"name":"blueberries","note":null,"quantity":"2 per sandwich","unit":null}],"number":1,"type":"step"}],"name":"Filling: Blueberry","stepOffset":12},{"ingredients":[{"name":"clotted cream","note":null,"optional":true,"quantity":null,"unit":null},{"name":"lemon curd","note":null,"optional":false,"quantity":"100","unit":"ml"}],"items":[{"globalNumber":14,"image":null,"ingredients":[{"name":"lemon curd","note":null,"quantity":"100","unit":"ml"},{"name":"clotted cream","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Filling: Lemon","stepOffset":13}]}
+{"image":null,"name":"Macarons (French Style)","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"almond flour (or ground almonds)","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"cream of tartar","note":null,"optional":true,"quantity":"1/8","unit":"tsp"},{"name":"egg whites","note":"preferably aged","optional":false,"quantity":"2","unit":null},{"name":"food colouring powder","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"granulated sugar","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"icing sugar","note":null,"optional":false,"quantity":"90","unit":"g"},{"name":"vinegar","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"icing sugar","note":null,"optional":false,"quantity":"90","unit":"g"},{"name":"granulated sugar","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"almond flour (or ground almonds)","note":null,"optional":false,"quantity":"75","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"vinegar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"egg whites","note":"preferably aged","optional":false,"quantity":"2","unit":null},{"name":"cream of tartar","note":null,"optional":true,"quantity":"1/8","unit":"tsp"},{"name":"food colouring powder","note":null,"optional":false,"quantity":"1/4","unit":"tsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[],"number":8,"type":"step"},{"globalNumber":9,"image":null,"ingredients":[],"number":9,"type":"step"},{"globalNumber":10,"image":null,"ingredients":[],"number":10,"type":"step"},{"text":"Place in the fridge for at least 24 hours to mature. Warm at room temperature before serving.","type":"note"}],"name":"Macaron Shells","stepOffset":0},{"ingredients":[{"name":"butter","note":"room temperature","optional":false,"quantity":"25","unit":"g"},{"name":"dark chocolate","note":"finely chopped","optional":false,"quantity":"110","unit":"g"},{"name":"double cream","note":null,"optional":false,"quantity":"120","unit":"g"},{"name":"raspberry jam","note":null,"optional":false,"quantity":"75","unit":"g"}],"items":[{"globalNumber":11,"image":null,"ingredients":[{"name":"double cream","note":null,"optional":false,"quantity":"120","unit":"g"},{"name":"dark chocolate","note":"finely chopped","optional":false,"quantity":"110","unit":"g"},{"name":"butter","note":"room temperature","optional":false,"quantity":"25","unit":"g"},{"name":"raspberry jam","note":null,"optional":false,"quantity":"75","unit":"g"}],"number":1,"type":"step"}],"name":"Filling: Chocolate and Raspberry","stepOffset":10},{"ingredients":[{"name":"butter","note":"room temperature","optional":false,"quantity":"50","unit":"g"},{"name":"dark chocolate","note":"finely chopped","optional":false,"quantity":"220","unit":"g"},{"name":"double cream","note":null,"optional":false,"quantity":"240","unit":"g"},{"name":"peppermint extract","note":null,"optional":false,"quantity":"1/2","unit":"tsp"}],"items":[{"globalNumber":12,"image":null,"ingredients":[{"name":"double cream","note":null,"optional":false,"quantity":"240","unit":"g"},{"name":"peppermint extract","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"dark chocolate","note":"finely chopped","optional":false,"quantity":"220","unit":"g"},{"name":"butter","note":"room temperature","optional":false,"quantity":"50","unit":"g"}],"number":1,"type":"step"}],"name":"Filling: Mint Chocolate","stepOffset":11},{"ingredients":[{"name":"blueberries","note":null,"optional":false,"quantity":"2 per sandwich","unit":null},{"name":"double cream","note":"whipped","optional":false,"quantity":"100","unit":"ml"}],"items":[{"globalNumber":13,"image":null,"ingredients":[{"name":"double cream","note":"whipped","optional":false,"quantity":"100","unit":"ml"},{"name":"blueberries","note":null,"optional":false,"quantity":"2 per sandwich","unit":null}],"number":1,"type":"step"}],"name":"Filling: Blueberry","stepOffset":12},{"ingredients":[{"name":"clotted cream","note":null,"optional":true,"quantity":null,"unit":null},{"name":"lemon curd","note":null,"optional":false,"quantity":"100","unit":"ml"}],"items":[{"globalNumber":14,"image":null,"ingredients":[{"name":"lemon curd","note":null,"optional":false,"quantity":"100","unit":"ml"},{"name":"clotted cream","note":null,"optional":true,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Filling: Lemon","stepOffset":13}]}
 </script>
 
 

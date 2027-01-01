@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Lorna Walker & Joyce Hughes"},"cookTime":"PT25M","description":"Jewish plaited egg bread, typically eaten on ceremonial occasions such as Shabbat and major Jewish holidays","keywords":"bread, jewish, savoury, vegetarian","name":"Challah Bread","prepTime":"PT30M","recipeCategory":"Bread","recipeCuisine":"Jewish","recipeIngredient":["50 g caster sugar","2 egg","30 g fresh yeast","600 g plain flour","poppy seeds","1 tsp salt","60 ml vegetable oil","300 ml warm water (hand-hot)","a little water"],"recipeInstructions":[{"@type":"HowToStep","text":"In a large mixing bowl dissolve the fresh yeast in 120 ml of the warm water. Add the caster sugar, vegetable oil, salt, and egg, and mix together well. Then add the remaining water."},{"@type":"HowToStep","text":"Slowly stir in the plain flour and mix into a soft dough. Turn out onto a floured board and knead well for 5 minutes. Shape into a very large bowl (with lots of room for expansion), cover with a clean cloth, and leave in a warm place for 2 hours."},{"@type":"HowToStep","text":"Divide the dough into two balls. Put one aside and cover with a clean cloth until you are ready to work with it and divide the other into four smaller balls. Shape each ball into long strands. It is easiest to make the strands in stages - first taking each ball to 6 inch, then 9 inch, and then to the full 12 inch length."},{"@type":"HowToStep","text":"To plait the four strands, pinch them all together at one end, then spread them out to form a double V-shape. Now thread the strands right-over-left for the pair on the right, and right-over-left for the pair on the left. Then for the pair in the middle take the left strand over the right one. Repeat this sequence until the end of the strands, then pinch them all together and tuck the join neatly under the end of the loaf."},{"@type":"HowToStep","text":"Lightly beat the second egg with water and glaze both loaves. Sprinkle poppy seeds on top."},{"@type":"HowToStep","text":"Place in a cold oven and then heat the oven to 160°C. Bake for 25 minutes, checking from time to time. The loaves are done when they are nicely browned on top and give off a hollow sound when tapped on the bottom. Leave to cool on a wire rack."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Challah Bread</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Challah Bread
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -465,13 +466,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -480,7 +484,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">caster sugar</span>
@@ -496,7 +500,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg</span>
@@ -512,7 +516,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh yeast</span>
@@ -528,7 +532,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -544,7 +548,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">poppy seeds</span>
@@ -560,7 +564,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -576,7 +580,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">vegetable oil</span>
@@ -592,7 +596,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">warm water</span>
@@ -609,7 +613,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -668,7 +672,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         In a large mixing bowl dissolve the 
@@ -688,27 +692,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh yeast: 30 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             warm water: 300 ml <span class="italic text-faint break-words" aria-label="preparation: hand-hot">(hand-hot)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             caster sugar: 50 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             vegetable oil: 60 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg: 1
                                         </span>
                                         
@@ -728,7 +732,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Slowly stir in the 
@@ -744,7 +748,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour: 600 g
                                         </span>
                                         
@@ -764,7 +768,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Divide the dough into two balls. Put one aside and cover with a clean cloth until you are ready to work with it and divide the other into four smaller balls. Shape each ball into long strands. It is easiest to make the strands in stages - first taking each ball to 6 inch, then 9 inch, and then to the full 12 inch length.
@@ -784,7 +788,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         To plait the four strands, pinch them all together at one end, then spread them out to form a double V-shape. Now thread the strands right-over-left for the pair on the right, and right-over-left for the pair on the left. Then for the pair in the middle take the left strand over the right one. Repeat this sequence until the end of the strands, then pinch them all together and tuck the join neatly under the end of the loaf.
@@ -804,7 +808,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Lightly beat the second 
@@ -818,15 +822,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg: 1,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: a little,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             poppy seeds
                                         </span>
                                         
@@ -846,7 +850,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place in a cold oven and then heat the oven to 160°C. Bake for 
@@ -869,7 +873,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Challah Bread","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"fresh yeast","note":null,"optional":false,"quantity":"30","unit":"g"},{"name":"plain flour","note":null,"optional":false,"quantity":"600","unit":"g"},{"name":"poppy seeds","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"vegetable oil","note":null,"optional":false,"quantity":"60","unit":"ml"},{"name":"warm water","note":"hand-hot","optional":false,"quantity":"300","unit":"ml"},{"name":"water","note":null,"optional":false,"quantity":"a little","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"fresh yeast","note":null,"quantity":"30","unit":"g"},{"name":"warm water","note":"hand-hot","quantity":"300","unit":"ml"},{"name":"caster sugar","note":null,"quantity":"50","unit":"g"},{"name":"vegetable oil","note":null,"quantity":"60","unit":"ml"},{"name":"salt","note":null,"quantity":"1","unit":"tsp"},{"name":"egg","note":null,"quantity":"1","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"plain flour","note":null,"quantity":"600","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"egg","note":null,"quantity":"1","unit":null},{"name":"water","note":null,"quantity":"a little","unit":null},{"name":"poppy seeds","note":null,"quantity":null,"unit":null}],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Challah Bread","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"fresh yeast","note":null,"optional":false,"quantity":"30","unit":"g"},{"name":"plain flour","note":null,"optional":false,"quantity":"600","unit":"g"},{"name":"poppy seeds","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"vegetable oil","note":null,"optional":false,"quantity":"60","unit":"ml"},{"name":"warm water","note":"hand-hot","optional":false,"quantity":"300","unit":"ml"},{"name":"water","note":null,"optional":false,"quantity":"a little","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"fresh yeast","note":null,"optional":false,"quantity":"30","unit":"g"},{"name":"warm water","note":"hand-hot","optional":false,"quantity":"300","unit":"ml"},{"name":"caster sugar","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"vegetable oil","note":null,"optional":false,"quantity":"60","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"plain flour","note":null,"optional":false,"quantity":"600","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"egg","note":null,"optional":false,"quantity":"1","unit":null},{"name":"water","note":null,"optional":false,"quantity":"a little","unit":null},{"name":"poppy seeds","note":null,"optional":false,"quantity":null,"unit":null}],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

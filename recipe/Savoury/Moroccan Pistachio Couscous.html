@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Family Circle"},"cookTime":"PT10M","description":"A quick fragrant side dish with crunchy pistachios","keywords":"moroccan, savoury, side-dish, vegetarian","name":"Moroccan Pistachio Couscous","prepTime":"PT20M","recipeCategory":"Side","recipeCuisine":"Moroccan","recipeIngredient":["250 g couscous","75 g currants","3 tbsp fresh mint (chopped)","2 cloves garlic (crushed)","375 ml hot chicken stock","1 lemon rind (grated)","1 tbsp olive oil","1 orange rind (grated)","100 g pistachio nuts (shelled)","1 red chilli (seeded and chopped)","1 red onion (chopped)","pinch saffron"],"recipeInstructions":[{"@type":"HowToStep","text":"Add the saffron to the hot chicken stock and pour over the couscous. Set aside for 10 minutes, then stir to remove lumps."},{"@type":"HowToStep","text":"Heat the olive oil in a frying pan, add the red onion, red chilli and garlic and cook for 3 minutes. Add the currants and pistachio nuts and cook for 5 minutes. Stir in the lemon rind and orange rind and the fresh mint. Stir through the couscous."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Moroccan Pistachio Couscous</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Moroccan Pistachio Couscous
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,13 +470,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -484,7 +488,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">couscous</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">currants</span>
@@ -516,7 +520,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh mint</span>
@@ -533,7 +537,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -550,7 +554,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">hot chicken stock</span>
@@ -566,7 +570,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lemon rind</span>
@@ -583,7 +587,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -599,7 +603,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">orange rind</span>
@@ -616,7 +620,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pistachio nuts</span>
@@ -633,7 +637,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red chilli</span>
@@ -650,7 +654,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red onion</span>
@@ -667,7 +671,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">saffron</span>
@@ -703,7 +707,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -719,15 +723,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             saffron: pinch,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             hot chicken stock: 375 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             couscous: 250 g
                                         </span>
                                         
@@ -747,7 +751,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -777,39 +781,39 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red onion: 1 <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red chilli: 1 <span class="italic text-faint break-words" aria-label="preparation: seeded and chopped">(seeded and chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 2 cloves <span class="italic text-faint break-words" aria-label="preparation: crushed">(crushed)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             currants: 75 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pistachio nuts: 100 g <span class="italic text-faint break-words" aria-label="preparation: shelled">(shelled)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lemon rind: 1 <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             orange rind: 1 <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh mint: 3 tbsp <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>
                                         </span>
                                         
@@ -830,7 +834,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Moroccan Pistachio Couscous","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"couscous","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"currants","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"fresh mint","note":"chopped","optional":false,"quantity":"3","unit":"tbsp"},{"name":"garlic","note":"crushed","optional":false,"quantity":"2","unit":"cloves"},{"name":"hot chicken stock","note":null,"optional":false,"quantity":"375","unit":"ml"},{"name":"lemon rind","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"orange rind","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"pistachio nuts","note":"shelled","optional":false,"quantity":"100","unit":"g"},{"name":"red chilli","note":"seeded and chopped","optional":false,"quantity":"1","unit":null},{"name":"red onion","note":"chopped","optional":false,"quantity":"1","unit":null},{"name":"saffron","note":null,"optional":false,"quantity":"pinch","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"saffron","note":null,"quantity":"pinch","unit":null},{"name":"hot chicken stock","note":null,"quantity":"375","unit":"ml"},{"name":"couscous","note":null,"quantity":"250","unit":"g"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"olive oil","note":null,"quantity":"1","unit":"tbsp"},{"name":"red onion","note":"chopped","quantity":"1","unit":null},{"name":"red chilli","note":"seeded and chopped","quantity":"1","unit":null},{"name":"garlic","note":"crushed","quantity":"2","unit":"cloves"},{"name":"currants","note":null,"quantity":"75","unit":"g"},{"name":"pistachio nuts","note":"shelled","quantity":"100","unit":"g"},{"name":"lemon rind","note":"grated","quantity":"1","unit":null},{"name":"orange rind","note":"grated","quantity":"1","unit":null},{"name":"fresh mint","note":"chopped","quantity":"3","unit":"tbsp"}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Moroccan Pistachio Couscous","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"couscous","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"currants","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"fresh mint","note":"chopped","optional":false,"quantity":"3","unit":"tbsp"},{"name":"garlic","note":"crushed","optional":false,"quantity":"2","unit":"cloves"},{"name":"hot chicken stock","note":null,"optional":false,"quantity":"375","unit":"ml"},{"name":"lemon rind","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"orange rind","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"pistachio nuts","note":"shelled","optional":false,"quantity":"100","unit":"g"},{"name":"red chilli","note":"seeded and chopped","optional":false,"quantity":"1","unit":null},{"name":"red onion","note":"chopped","optional":false,"quantity":"1","unit":null},{"name":"saffron","note":null,"optional":false,"quantity":"pinch","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"saffron","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"hot chicken stock","note":null,"optional":false,"quantity":"375","unit":"ml"},{"name":"couscous","note":null,"optional":false,"quantity":"250","unit":"g"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"red onion","note":"chopped","optional":false,"quantity":"1","unit":null},{"name":"red chilli","note":"seeded and chopped","optional":false,"quantity":"1","unit":null},{"name":"garlic","note":"crushed","optional":false,"quantity":"2","unit":"cloves"},{"name":"currants","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"pistachio nuts","note":"shelled","optional":false,"quantity":"100","unit":"g"},{"name":"lemon rind","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"orange rind","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"fresh mint","note":"chopped","optional":false,"quantity":"3","unit":"tbsp"}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

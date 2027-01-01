@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT55M","description":"Traditional accompaniment to a roast dinner","keywords":"british, savoury, side-dish","name":"Roast Potatoes","prepTime":"PT20M","recipeCategory":"Side","recipeCuisine":"British","recipeIngredient":["1 kg Maris Piper or Kind Edward potatoes (peeled and chopped)","100 g duck or goose fat (or olive oil)","2 tsp flour"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat oven to 180°C."},{"@type":"HowToStep","text":"Place the Maris Piper or Kind Edward potatoes in a saucepan and barely cover with water. Bring to the boil and then simmer reasonably vigorously for 2 minutes."},{"@type":"HowToStep","text":"Heat the duck or goose fat in a roasting tin large enough to spread the potatoes into a single layer."},{"@type":"HowToStep","text":"Drain the potatoes in a colander and shake to fluff up the outsides. Sprinkle with the flour and shake until evenly and thinly coated."},{"@type":"HowToStep","text":"Carefully put the potatoes in the hot fat. Turn until coated all over, and spread into a single layer."},{"@type":"HowToStep","text":"Roast for 15 minutes, then turn the potatoes over."},{"@type":"HowToStep","text":"Roast for a further 15 minutes, then turn the potatoes over again."},{"@type":"HowToStep","text":"Roast for a final 10 to 20 minutes until golden and crisp."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Roast Potatoes</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Roast Potatoes
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -461,13 +462,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -476,7 +480,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Maris Piper or Kind Edward potatoes</span>
@@ -493,7 +497,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">duck or goose fat</span>
@@ -510,7 +514,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">flour</span>
@@ -546,7 +550,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat oven to 180°C.
@@ -566,7 +570,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place the 
@@ -578,7 +582,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Maris Piper or Kind Edward potatoes: 1 kg <span class="italic text-faint break-words" aria-label="preparation: peeled and chopped">(peeled and chopped)</span>
                                         </span>
                                         
@@ -598,7 +602,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -608,7 +612,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             duck or goose fat: 100 g <span class="italic text-faint break-words" aria-label="preparation: or olive oil">(or olive oil)</span>
                                         </span>
                                         
@@ -628,7 +632,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Drain the potatoes in a colander and shake to fluff up the outsides. Sprinkle with the 
@@ -638,7 +642,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             flour: 2 tsp
                                         </span>
                                         
@@ -658,7 +662,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Carefully put the potatoes in the hot fat. Turn until coated all over, and spread into a single layer.
@@ -678,7 +682,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Roast for 
@@ -700,7 +704,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Roast for a further 
@@ -722,7 +726,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">8</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Roast for a final 10 to 
@@ -745,7 +749,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Roast Potatoes","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Maris Piper or Kind Edward potatoes","note":"peeled and chopped","optional":false,"quantity":"1","unit":"kg"},{"name":"duck or goose fat","note":"or olive oil","optional":false,"quantity":"100","unit":"g"},{"name":"flour","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"Maris Piper or Kind Edward potatoes","note":"peeled and chopped","quantity":"1","unit":"kg"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"duck or goose fat","note":"or olive oil","quantity":"100","unit":"g"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"flour","note":null,"quantity":"2","unit":"tsp"}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[],"number":8,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Roast Potatoes","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Maris Piper or Kind Edward potatoes","note":"peeled and chopped","optional":false,"quantity":"1","unit":"kg"},{"name":"duck or goose fat","note":"or olive oil","optional":false,"quantity":"100","unit":"g"},{"name":"flour","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"Maris Piper or Kind Edward potatoes","note":"peeled and chopped","optional":false,"quantity":"1","unit":"kg"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"duck or goose fat","note":"or olive oil","optional":false,"quantity":"100","unit":"g"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"flour","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[],"number":8,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

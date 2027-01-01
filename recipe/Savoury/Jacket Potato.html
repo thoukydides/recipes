@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT1H30M","description":"Baked potato with crispy skin","keywords":"british, main-course, savoury, technique, vegetarian","name":"Jacket Potato","recipeCategory":"Main","recipeCuisine":"British","recipeIngredient":["floury potatoes (e.g. Maris Piper, King Edward, or Marfona)","olive oil","sea salt"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat oven to 180°C."},{"@type":"HowToStep","text":"Wash and dry the floury potatoes. Cut a large cross in the top of the potato. Rub with olive oil and sprinkle with sea salt."},{"@type":"HowToStep","text":"Place directly on oven shelf and bake for 1.25 to 1.5 hours."},{"@type":"HowToStep","text":"Near the end of the cooking time cut the cross open and push down the corners to separate. Optionally increase the oven temperature."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Jacket Potato</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Jacket Potato
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -466,13 +467,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -481,7 +485,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">floury potatoes</span>
@@ -498,7 +502,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -514,7 +518,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sea salt</span>
@@ -550,7 +554,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat oven to 180°C.
@@ -570,7 +574,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Wash and dry the 
@@ -584,15 +588,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             floury potatoes <span class="italic text-faint break-words" aria-label="preparation: e.g. Maris Piper, King Edward, or Marfona">(e.g. Maris Piper, King Edward, or Marfona)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sea salt
                                         </span>
                                         
@@ -612,7 +616,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place directly on oven shelf and bake for 1.25 to 
@@ -634,7 +638,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Near the end of the cooking time cut the cross open and push down the corners to separate. Optionally increase the oven temperature.
@@ -655,7 +659,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Jacket Potato","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"floury potatoes","note":"e.g. Maris Piper, King Edward, or Marfona","optional":false,"quantity":null,"unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sea salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"floury potatoes","note":"e.g. Maris Piper, King Edward, or Marfona","quantity":null,"unit":null},{"name":"olive oil","note":null,"quantity":null,"unit":null},{"name":"sea salt","note":null,"quantity":null,"unit":null}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Jacket Potato","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"floury potatoes","note":"e.g. Maris Piper, King Edward, or Marfona","optional":false,"quantity":null,"unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sea salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"floury potatoes","note":"e.g. Maris Piper, King Edward, or Marfona","optional":false,"quantity":null,"unit":null},{"name":"olive oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"sea salt","note":null,"optional":false,"quantity":null,"unit":null}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

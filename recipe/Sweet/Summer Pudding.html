@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Laurent Duchene & Bridget Jones"},"cookTime":"PT10M","description":"Classic British dessert","keywords":"british, dessert, pudding, sweet, vegetarian","name":"Summer Pudding","prepTime":"PT1H","recipeCategory":"Dessert","recipeCuisine":"British","recipeIngredient":["250 g blackcurrants and redcurrants","bread, crusts removed","250 g mixed berries (such as strawberries, raspberries, mulberries and blueberries)","150 g sugar","2 tbsp water"],"recipeInstructions":[{"@type":"HowToStep","text":"Line a deep 1.25 litre pudding basin with the bread, crusts removed. Begin with a circle of bread cut to the right size for the base, then overlap slices evenly around the side."},{"@type":"HowToStep","text":"Place the blackcurrants and redcurrants in a pan with the sugar. Add water and cook gently, stirring occasionally until the sugar has dissolved and the juice runs from the fruit. Simmer for 5 minutes then remove from the heat."},{"@type":"HowToStep","text":"Cut any large strawberries into halves or quarters, then add them to the currants with the other mixed berries."},{"@type":"HowToStep","text":"Spoon some of the juice from the mixture into the basin lined with bread, then fill it with the fruit, pressing the filling down well."},{"@type":"HowToStep","text":"Fold down the bread lining the sides and top with an even layer of bread. If there is any juice remaining, spoon this over the top layer of bread."},{"@type":"HowToStep","text":"Stand the basin in a dish to catch any overspill of juice, cover with a saucer and place a heavy weight on top. Chill overnight."},{"@type":"HowToStep","text":"Invert on to a flat platter and remove the basin just before serving. If there is any juice pooled on the dish, spoon it over the pudding, particularly over any bread which has not soaked up the juice. Decorate with fresh berries."}],"recipeYield":"12"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Sweet.html" class="hover:text-text">Sweet</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Summer Pudding</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Summer Pudding
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -471,13 +472,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -486,7 +490,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">blackcurrants and redcurrants</span>
@@ -502,7 +506,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">bread, crusts removed</span>
@@ -518,7 +522,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">mixed berries</span>
@@ -535,7 +539,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sugar</span>
@@ -551,7 +555,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -601,7 +605,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Line a 
@@ -613,7 +617,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             bread, crusts removed
                                         </span>
                                         
@@ -633,7 +637,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place the 
@@ -649,15 +653,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             blackcurrants and redcurrants: 250 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sugar: 150 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: 2 tbsp
                                         </span>
                                         
@@ -677,7 +681,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Cut any large strawberries into halves or quarters, then add them to the currants with the other 
@@ -687,7 +691,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             mixed berries: 250 g <span class="italic text-faint break-words" aria-label="preparation: such as strawberries, raspberries, mulberries and blueberries">(such as strawberries, raspberries, mulberries and blueberries)</span>
                                         </span>
                                         
@@ -707,7 +711,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Spoon some of the juice from the mixture into the basin lined with bread, then fill it with the fruit, pressing the filling down well.
@@ -727,7 +731,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Fold down the bread lining the sides and top with an even layer of bread. If there is any juice remaining, spoon this over the top layer of bread.
@@ -747,7 +751,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Stand the basin in a dish to catch any overspill of juice, cover with a saucer and place a heavy weight on top. Chill overnight.
@@ -767,7 +771,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Invert on to a flat platter and remove the basin just before serving. If there is any juice pooled on the dish, spoon it over the pudding, particularly over any bread which has not soaked up the juice. Decorate with fresh berries.
@@ -788,7 +792,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Summer Pudding","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"blackcurrants and redcurrants","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"bread, crusts removed","note":null,"optional":false,"quantity":null,"unit":null},{"name":"mixed berries","note":"such as strawberries, raspberries, mulberries and blueberries","optional":false,"quantity":"250","unit":"g"},{"name":"sugar","note":null,"optional":false,"quantity":"150","unit":"g"},{"name":"water","note":null,"optional":false,"quantity":"2","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"bread, crusts removed","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"blackcurrants and redcurrants","note":null,"quantity":"250","unit":"g"},{"name":"sugar","note":null,"quantity":"150","unit":"g"},{"name":"water","note":null,"quantity":"2","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"mixed berries","note":"such as strawberries, raspberries, mulberries and blueberries","quantity":"250","unit":"g"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Summer Pudding","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"blackcurrants and redcurrants","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"bread, crusts removed","note":null,"optional":false,"quantity":null,"unit":null},{"name":"mixed berries","note":"such as strawberries, raspberries, mulberries and blueberries","optional":false,"quantity":"250","unit":"g"},{"name":"sugar","note":null,"optional":false,"quantity":"150","unit":"g"},{"name":"water","note":null,"optional":false,"quantity":"2","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"bread, crusts removed","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"blackcurrants and redcurrants","note":null,"optional":false,"quantity":"250","unit":"g"},{"name":"sugar","note":null,"optional":false,"quantity":"150","unit":"g"},{"name":"water","note":null,"optional":false,"quantity":"2","unit":"tbsp"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"mixed berries","note":"such as strawberries, raspberries, mulberries and blueberries","optional":false,"quantity":"250","unit":"g"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

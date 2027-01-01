@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT15M","description":"Western-style stir-fry with a rich flavour","keywords":"british, main-course, meat, savoury, seafood","name":"Scallops, Asparagus, and Bacon Stir Fry","prepTime":"PT20M","recipeCategory":"Main","recipeCuisine":"British","recipeIngredient":["apple cider vinegar","1 bunch asparagus (cut into 5 cm lengths)","80 g bacon (cut into lardons)","black pepper","25 g butter","1/2 onion (finely sliced)","salt","8 large scallops"],"recipeInstructions":[{"@type":"HowToStep","text":"Heat a large frying pan or wok over a high heat and add a little of the butter. Sear the scallops for 1 to 2 minutes on each side until just barely cooked through. Remove to a plate."},{"@type":"HowToStep","text":"Add the bacon to the pan and fry until lightly browned, then remove and add to the scallops."},{"@type":"HowToStep","text":"Add the onion and remaining butter. Toss the onion for 1 minute until softened, then add the asparagus and toss for about 2 minutes until the asparagus is just cooked. Add the apple cider vinegar and season generously with black pepper and a touch of salt, if needed."},{"@type":"HowToStep","text":"Return the bacon and scallops to the pan and toss to combine, then remove to a plate and serve with bread to mop up the buttery juices."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Scallops, Asparagus, and Bacon Stir Fry</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Scallops, Asparagus, and Bacon Stir Fry
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -470,13 +471,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -485,7 +489,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">apple cider vinegar</span>
@@ -501,7 +505,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">asparagus</span>
@@ -518,7 +522,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">bacon</span>
@@ -535,7 +539,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -551,7 +555,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -567,7 +571,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onion</span>
@@ -584,7 +588,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -600,7 +604,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">scallops</span>
@@ -650,7 +654,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat a 
@@ -666,11 +670,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 25 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             scallops: 8 large
                                         </span>
                                         
@@ -690,7 +694,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -700,7 +704,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             bacon: 80 g <span class="italic text-faint break-words" aria-label="preparation: cut into lardons">(cut into lardons)</span>
                                         </span>
                                         
@@ -720,7 +724,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -742,23 +746,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onion: 1/2 <span class="italic text-faint break-words" aria-label="preparation: finely sliced">(finely sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             asparagus: 1 bunch <span class="italic text-faint break-words" aria-label="preparation: cut into 5 cm lengths">(cut into 5 cm lengths)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             apple cider vinegar,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt
                                         </span>
                                         
@@ -778,7 +782,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Return the bacon and scallops to the pan and toss to combine, then remove to a plate and serve with bread to mop up the buttery juices.
@@ -799,7 +803,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Scallops, Asparagus, and Bacon Stir Fry","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"apple cider vinegar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"asparagus","note":"cut into 5 cm lengths","optional":false,"quantity":"1","unit":"bunch"},{"name":"bacon","note":"cut into lardons","optional":false,"quantity":"80","unit":"g"},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"butter","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"onion","note":"finely sliced","optional":false,"quantity":"1/2","unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"scallops","note":null,"optional":false,"quantity":"8","unit":"large"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"butter","note":null,"quantity":"25","unit":"g"},{"name":"scallops","note":null,"quantity":"8","unit":"large"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"bacon","note":"cut into lardons","quantity":"80","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"onion","note":"finely sliced","quantity":"1/2","unit":null},{"name":"asparagus","note":"cut into 5 cm lengths","quantity":"1","unit":"bunch"},{"name":"apple cider vinegar","note":null,"quantity":null,"unit":null},{"name":"black pepper","note":null,"quantity":null,"unit":null},{"name":"salt","note":null,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Scallops, Asparagus, and Bacon Stir Fry","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"apple cider vinegar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"asparagus","note":"cut into 5 cm lengths","optional":false,"quantity":"1","unit":"bunch"},{"name":"bacon","note":"cut into lardons","optional":false,"quantity":"80","unit":"g"},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"butter","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"onion","note":"finely sliced","optional":false,"quantity":"1/2","unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"scallops","note":null,"optional":false,"quantity":"8","unit":"large"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"butter","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"scallops","note":null,"optional":false,"quantity":"8","unit":"large"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"bacon","note":"cut into lardons","optional":false,"quantity":"80","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"onion","note":"finely sliced","optional":false,"quantity":"1/2","unit":null},{"name":"asparagus","note":"cut into 5 cm lengths","optional":false,"quantity":"1","unit":"bunch"},{"name":"apple cider vinegar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"black pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

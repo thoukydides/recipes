@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT55M","description":"A warming vegetarian chilli with puy lentils and kidney beans in a tomato sauce","keywords":"main-course, mexican, savoury, vegetarian","name":"Lentil Chilli Non Carne","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"Mexican","recipeIngredient":["15 ml balsamic vinegar","1 carrot (grated)","1 tin × 400 g chopped tomatoes","handful coriander leaves (roughly chopped)","2 cloves garlic (crushed)","1/2 tsp ground coriander","1/2 tsp ground cumin","1 onion (chopped)","1 parsnip (peeled and grated)","100 g puy or green lentils","1 red chilli (deseeded and finely chopped, or 2 tsp dried chilli flakes)","200 g red kidney beans (rinsed and drained)","15 ml sunflower oil","15 ml tomato purée","1 vegetable stock cube"],"recipeInstructions":[{"@type":"HowToStep","text":"Put the puy or green lentils in a pan of cold water and bring to the boil. Simmer for 20 minutes, not allowing them to boil dry. They should be almost cooked after this time."},{"@type":"HowToStep","text":"Heat the sunflower oil in a deep frying pan and sauté the onion, garlic, carrot and parsnip for 10 minutes."},{"@type":"HowToStep","text":"Add the red chilli, ground coriander and ground cumin. Cook for 2 minutes."},{"@type":"HowToStep","text":"Add the chopped tomatoes to the frying pan with the tomato purée, balsamic vinegar and vegetable stock cube. Mix well."},{"@type":"HowToStep","text":"Add the lentils and stir well. Cover and simmer on a low heat for 15 minutes."},{"@type":"HowToStep","text":"Add the red kidney beans and heat through. Finally add the coriander leaves."},{"@type":"HowToStep","text":"Serve with brown rice and a garnish of natural yoghurt."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Lentil Chilli Non Carne</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Lentil Chilli Non Carne
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,13 +470,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -484,7 +488,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">balsamic vinegar</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">carrot</span>
@@ -517,7 +521,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chopped tomatoes</span>
@@ -533,7 +537,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">coriander leaves</span>
@@ -550,7 +554,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -567,7 +571,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground coriander</span>
@@ -583,7 +587,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground cumin</span>
@@ -599,7 +603,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onion</span>
@@ -616,7 +620,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">parsnip</span>
@@ -633,7 +637,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">puy or green lentils</span>
@@ -649,7 +653,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red chilli</span>
@@ -666,7 +670,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red kidney beans</span>
@@ -683,7 +687,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sunflower oil</span>
@@ -699,7 +703,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">tomato purée</span>
@@ -715,7 +719,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">vegetable stock cube</span>
@@ -765,7 +769,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -777,7 +781,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             puy or green lentils: 100 g
                                         </span>
                                         
@@ -797,7 +801,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -819,23 +823,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sunflower oil: 15 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onion: 1 <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 2 cloves <span class="italic text-faint break-words" aria-label="preparation: crushed">(crushed)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             carrot: 1 <span class="italic text-faint break-words" aria-label="preparation: grated">(grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             parsnip: 1 <span class="italic text-faint break-words" aria-label="preparation: peeled and grated">(peeled and grated)</span>
                                         </span>
                                         
@@ -855,7 +859,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -871,15 +875,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red chilli: 1 <span class="italic text-faint break-words" aria-label="preparation: deseeded and finely chopped, or 2 tsp dried chilli flakes">(deseeded and finely chopped, or 2 tsp dried chilli flakes)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground coriander: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground cumin: 1/2 tsp
                                         </span>
                                         
@@ -899,7 +903,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -915,19 +919,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chopped tomatoes: 1 tin × 400 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             tomato purée: 15 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             balsamic vinegar: 15 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             vegetable stock cube: 1
                                         </span>
                                         
@@ -947,7 +951,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the lentils and stir well. Cover and simmer on a low heat for 
@@ -969,7 +973,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -981,11 +985,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red kidney beans: 200 g <span class="italic text-faint break-words" aria-label="preparation: rinsed and drained">(rinsed and drained)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             coriander leaves: handful <span class="italic text-faint break-words" aria-label="preparation: roughly chopped">(roughly chopped)</span>
                                         </span>
                                         
@@ -1005,7 +1009,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Serve with brown rice and a garnish of natural yoghurt.
@@ -1026,7 +1030,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Lentil Chilli Non Carne","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"balsamic vinegar","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"carrot","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"chopped tomatoes","note":null,"optional":false,"quantity":"1","unit":"tin × 400 g"},{"name":"coriander leaves","note":"roughly chopped","optional":false,"quantity":"handful","unit":null},{"name":"garlic","note":"crushed","optional":false,"quantity":"2","unit":"cloves"},{"name":"ground coriander","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"ground cumin","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"onion","note":"chopped","optional":false,"quantity":"1","unit":null},{"name":"parsnip","note":"peeled and grated","optional":false,"quantity":"1","unit":null},{"name":"puy or green lentils","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"red chilli","note":"deseeded and finely chopped, or 2 tsp dried chilli flakes","optional":false,"quantity":"1","unit":null},{"name":"red kidney beans","note":"rinsed and drained","optional":false,"quantity":"200","unit":"g"},{"name":"sunflower oil","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"tomato purée","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"vegetable stock cube","note":null,"optional":false,"quantity":"1","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"puy or green lentils","note":null,"quantity":"100","unit":"g"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"sunflower oil","note":null,"quantity":"15","unit":"ml"},{"name":"onion","note":"chopped","quantity":"1","unit":null},{"name":"garlic","note":"crushed","quantity":"2","unit":"cloves"},{"name":"carrot","note":"grated","quantity":"1","unit":null},{"name":"parsnip","note":"peeled and grated","quantity":"1","unit":null}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"red chilli","note":"deseeded and finely chopped, or 2 tsp dried chilli flakes","quantity":"1","unit":null},{"name":"ground coriander","note":null,"quantity":"1/2","unit":"tsp"},{"name":"ground cumin","note":null,"quantity":"1/2","unit":"tsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"chopped tomatoes","note":null,"quantity":"1","unit":"tin × 400 g"},{"name":"tomato purée","note":null,"quantity":"15","unit":"ml"},{"name":"balsamic vinegar","note":null,"quantity":"15","unit":"ml"},{"name":"vegetable stock cube","note":null,"quantity":"1","unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"red kidney beans","note":"rinsed and drained","quantity":"200","unit":"g"},{"name":"coriander leaves","note":"roughly chopped","quantity":"handful","unit":null}],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Lentil Chilli Non Carne","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"balsamic vinegar","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"carrot","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"chopped tomatoes","note":null,"optional":false,"quantity":"1","unit":"tin × 400 g"},{"name":"coriander leaves","note":"roughly chopped","optional":false,"quantity":"handful","unit":null},{"name":"garlic","note":"crushed","optional":false,"quantity":"2","unit":"cloves"},{"name":"ground coriander","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"ground cumin","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"onion","note":"chopped","optional":false,"quantity":"1","unit":null},{"name":"parsnip","note":"peeled and grated","optional":false,"quantity":"1","unit":null},{"name":"puy or green lentils","note":null,"optional":false,"quantity":"100","unit":"g"},{"name":"red chilli","note":"deseeded and finely chopped, or 2 tsp dried chilli flakes","optional":false,"quantity":"1","unit":null},{"name":"red kidney beans","note":"rinsed and drained","optional":false,"quantity":"200","unit":"g"},{"name":"sunflower oil","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"tomato purée","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"vegetable stock cube","note":null,"optional":false,"quantity":"1","unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"puy or green lentils","note":null,"optional":false,"quantity":"100","unit":"g"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"sunflower oil","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"onion","note":"chopped","optional":false,"quantity":"1","unit":null},{"name":"garlic","note":"crushed","optional":false,"quantity":"2","unit":"cloves"},{"name":"carrot","note":"grated","optional":false,"quantity":"1","unit":null},{"name":"parsnip","note":"peeled and grated","optional":false,"quantity":"1","unit":null}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"red chilli","note":"deseeded and finely chopped, or 2 tsp dried chilli flakes","optional":false,"quantity":"1","unit":null},{"name":"ground coriander","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"ground cumin","note":null,"optional":false,"quantity":"1/2","unit":"tsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"chopped tomatoes","note":null,"optional":false,"quantity":"1","unit":"tin × 400 g"},{"name":"tomato purée","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"balsamic vinegar","note":null,"optional":false,"quantity":"15","unit":"ml"},{"name":"vegetable stock cube","note":null,"optional":false,"quantity":"1","unit":null}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"red kidney beans","note":"rinsed and drained","optional":false,"quantity":"200","unit":"g"},{"name":"coriander leaves","note":"roughly chopped","optional":false,"quantity":"handful","unit":null}],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":7,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

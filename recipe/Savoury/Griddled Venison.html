@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Nigella Lawson"},"cookTime":"PT15M","description":"Gin-marinated venison loin sliced off a hot griddle","keywords":"british, main-course, meat, savoury","name":"Griddled Venison with Pink Gin Apple Sauce and Roast Pencil Leeks","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"British","recipeIngredient":["Pink Gin Apple Sauce","Roast Pencil Leeks","2 tsp Worcestershire sauce","2 tsp black peppercorns","2 garlic cloves (bruised)","125 ml gin","60 ml olive oil","1 onion (quartered)","2 star anise","750 g venison loin"],"recipeInstructions":[{"@type":"HowToStep","text":"Put the venison loin into a large freezer bag and add the remaining ingredients (gin, Worcestershire sauce, olive oil, black peppercorns, onion, star anise, and garlic cloves). Leave out for at least 20 minutes, or if you can afford the time up to 2 hours, or even overnight in the fridge."},{"@type":"HowToStep","text":"Heat a large griddle until almost smoking hot. Take the venison out of the marinade (discard the marinade), shaking it well, then slap down onto the hot griddle and cook for about 15 minutes, turning frequently to give even scorch marks."},{"@type":"HowToStep","text":"When the venison is ready, remove to a carving board to rest, loosely tented with foil, before slicing thinly. Serve with Pink Gin Apple Sauce and Roast Pencil Leeks."}],"recipeYield":"6"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Griddled Venison</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Griddled Venison with Pink Gin Apple Sauce and Roast Pencil Leeks
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -483,7 +487,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Savoury/Pink Gin Apple Sauce.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Savoury/Roast Pencil Leeks.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -525,7 +529,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Worcestershire sauce</span>
@@ -541,7 +545,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black peppercorns</span>
@@ -557,7 +561,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic cloves</span>
@@ -574,7 +578,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">gin</span>
@@ -590,7 +594,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -606,7 +610,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">onion</span>
@@ -623,7 +627,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">star anise</span>
@@ -639,7 +643,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">venison loin</span>
@@ -689,7 +693,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -717,35 +721,35 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             venison loin: 750 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             gin: 125 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Worcestershire sauce: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 60 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black peppercorns: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             onion: 1 <span class="italic text-faint break-words" aria-label="preparation: quartered">(quartered)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             star anise: 2,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic cloves: 2 <span class="italic text-faint break-words" aria-label="preparation: bruised">(bruised)</span>
                                         </span>
                                         
@@ -765,7 +769,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat a 
@@ -789,7 +793,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         When the venison is ready, remove to a carving board to rest, loosely tented with foil, before slicing thinly. Serve with 
@@ -801,11 +805,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Pink Gin Apple Sauce,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Roast Pencil Leeks
                                         </span>
                                         
@@ -826,7 +830,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Griddled Venison with Pink Gin Apple Sauce and Roast Pencil Leeks","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Pink Gin Apple Sauce","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Roast Pencil Leeks","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"black peppercorns","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"garlic cloves","note":"bruised","optional":false,"quantity":"2","unit":null},{"name":"gin","note":null,"optional":false,"quantity":"125","unit":"ml"},{"name":"olive oil","note":null,"optional":false,"quantity":"60","unit":"ml"},{"name":"onion","note":"quartered","optional":false,"quantity":"1","unit":null},{"name":"star anise","note":null,"optional":false,"quantity":"2","unit":null},{"name":"venison loin","note":null,"optional":false,"quantity":"750","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"venison loin","note":null,"quantity":"750","unit":"g"},{"name":"gin","note":null,"quantity":"125","unit":"ml"},{"name":"Worcestershire sauce","note":null,"quantity":"2","unit":"tsp"},{"name":"olive oil","note":null,"quantity":"60","unit":"ml"},{"name":"black peppercorns","note":null,"quantity":"2","unit":"tsp"},{"name":"onion","note":"quartered","quantity":"1","unit":null},{"name":"star anise","note":null,"quantity":"2","unit":null},{"name":"garlic cloves","note":"bruised","quantity":"2","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"Pink Gin Apple Sauce","note":null,"quantity":null,"unit":null},{"name":"Roast Pencil Leeks","note":null,"quantity":null,"unit":null}],"number":3,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Griddled Venison with Pink Gin Apple Sauce and Roast Pencil Leeks","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Pink Gin Apple Sauce","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Roast Pencil Leeks","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"black peppercorns","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"garlic cloves","note":"bruised","optional":false,"quantity":"2","unit":null},{"name":"gin","note":null,"optional":false,"quantity":"125","unit":"ml"},{"name":"olive oil","note":null,"optional":false,"quantity":"60","unit":"ml"},{"name":"onion","note":"quartered","optional":false,"quantity":"1","unit":null},{"name":"star anise","note":null,"optional":false,"quantity":"2","unit":null},{"name":"venison loin","note":null,"optional":false,"quantity":"750","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"venison loin","note":null,"optional":false,"quantity":"750","unit":"g"},{"name":"gin","note":null,"optional":false,"quantity":"125","unit":"ml"},{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"60","unit":"ml"},{"name":"black peppercorns","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"onion","note":"quartered","optional":false,"quantity":"1","unit":null},{"name":"star anise","note":null,"optional":false,"quantity":"2","unit":null},{"name":"garlic cloves","note":"bruised","optional":false,"quantity":"2","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"Pink Gin Apple Sauce","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Roast Pencil Leeks","note":null,"optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

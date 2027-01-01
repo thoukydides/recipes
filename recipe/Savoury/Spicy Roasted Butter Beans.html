@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Nadia's Healthy Kitchen"},"cookTime":"PT40M","description":"A simple tasty and healthy snack","image":"https://nadiashealthykitchen.com/wp-content/uploads/2023/06/spicy-roasted-butter-beans_6-min.jpg","keywords":"british, savoury, snack, vegetarian","name":"Spicy Roasted Butter Beans","prepTime":"PT5M","recipeCategory":"Snack","recipeCuisine":"British","recipeIngredient":["1/4 tsp black pepper","1 tin butter beans, chickpeas, cannellini beans, or similar","1/4 tsp chilli powder","1/2 tsp garlic powder","1 tbsp olive oil","1/2 tsp paprika","1/2 tsp salt"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat oven to 160°C."},{"@type":"HowToStep","text":"Drain and rinse the butter beans, chickpeas, cannellini beans, or similar, then spread on a kitchen towel and gently pat them dry. Make sure they are completely dry so that they will crisp up in the oven."},{"@type":"HowToStep","text":"Add the olive oil to a bowl and mix in the spices (salt, garlic powder, paprika, chilli powder, and black pepper). Fold in the beans until evenly coated."},{"@type":"HowToStep","text":"Transfer onto a baking sheet lined with baking paper and spread out evenly. Roast for 35 to 40 minutes until crunchy."}],"recipeYield":"2"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Spicy Roasted Butter Beans</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Spicy Roasted Butter Beans
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -472,13 +473,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -487,7 +491,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -503,7 +507,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter beans, chickpeas, cannellini beans, or similar</span>
@@ -519,7 +523,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chilli powder</span>
@@ -535,7 +539,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic powder</span>
@@ -551,7 +555,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -567,7 +571,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">paprika</span>
@@ -583,7 +587,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -619,7 +623,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat oven to 160°C.
@@ -639,7 +643,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Drain and rinse the 
@@ -649,7 +653,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter beans, chickpeas, cannellini beans, or similar: 1 tin
                                         </span>
                                         
@@ -669,7 +673,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -689,27 +693,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic powder: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             paprika: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chilli powder: 1/4 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper: 1/4 tsp
                                         </span>
                                         
@@ -729,7 +733,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Transfer onto a baking sheet lined with baking paper and spread out evenly. Roast for 35 to 
@@ -759,7 +763,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://nadiashealthykitchen.com/wp-content/uploads/2023/06/spicy-roasted-butter-beans_6-min.jpg","name":"Spicy Roasted Butter Beans","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"black pepper","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"butter beans, chickpeas, cannellini beans, or similar","note":null,"optional":false,"quantity":"1","unit":"tin"},{"name":"chilli powder","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"garlic powder","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"paprika","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"salt","note":null,"optional":false,"quantity":"1/2","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"butter beans, chickpeas, cannellini beans, or similar","note":null,"quantity":"1","unit":"tin"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"olive oil","note":null,"quantity":"1","unit":"tbsp"},{"name":"salt","note":null,"quantity":"1/2","unit":"tsp"},{"name":"garlic powder","note":null,"quantity":"1/2","unit":"tsp"},{"name":"paprika","note":null,"quantity":"1/2","unit":"tsp"},{"name":"chilli powder","note":null,"quantity":"1/4","unit":"tsp"},{"name":"black pepper","note":null,"quantity":"1/4","unit":"tsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"text":"Best enjoyed as soon as they cool down. They can be stored for up to 24 hours in an air-tight container at room temperature.","type":"note"}],"name":null,"stepOffset":0}]}
+{"image":"https://nadiashealthykitchen.com/wp-content/uploads/2023/06/spicy-roasted-butter-beans_6-min.jpg","name":"Spicy Roasted Butter Beans","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"black pepper","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"butter beans, chickpeas, cannellini beans, or similar","note":null,"optional":false,"quantity":"1","unit":"tin"},{"name":"chilli powder","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"garlic powder","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"paprika","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"salt","note":null,"optional":false,"quantity":"1/2","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"butter beans, chickpeas, cannellini beans, or similar","note":null,"optional":false,"quantity":"1","unit":"tin"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"salt","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"garlic powder","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"paprika","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"chilli powder","note":null,"optional":false,"quantity":"1/4","unit":"tsp"},{"name":"black pepper","note":null,"optional":false,"quantity":"1/4","unit":"tsp"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"text":"Best enjoyed as soon as they cool down. They can be stored for up to 24 hours in an air-tight container at room temperature.","type":"note"}],"name":null,"stepOffset":0}]}
 </script>
 
 

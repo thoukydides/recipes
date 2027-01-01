@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT10M","description":"Quick self-raising dough balls deep-fried until golden and tossed in cinnamon sugar","keywords":"american, dessert, doughnuts, sweet, vegetarian","name":"Cinnamon Doughnuts","prepTime":"PT20M","recipeCategory":"Dessert","recipeCuisine":"American","recipeIngredient":["25 g butter or margarine","25 g caster sugar","5 tsp cinnamon","1 large egg (beaten)","milk","pinch salt","225 g self-raising flour"],"recipeInstructions":[{"@type":"HowToStep","text":"Sift together the self-raising flour, salt and cinnamon. Rub in the butter or margarine and stir in the caster sugar. Add the egg and sufficient milk to mix to a soft dough."},{"@type":"HowToStep","text":"Form into balls about 5 cm (2 inch) and place in a preheated deep-fat fryer (without basket). Turn a few times and fish out when golden brown (after about 3 minutes)."},{"@type":"HowToStep","text":"Drain and toss in caster sugar mixed with cinnamon."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Sweet.html" class="hover:text-text">Sweet</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Cinnamon Doughnuts</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Cinnamon Doughnuts
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -488,7 +492,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter or margarine</span>
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">caster sugar</span>
@@ -520,7 +524,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cinnamon</span>
@@ -536,7 +540,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg</span>
@@ -553,7 +557,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">milk</span>
@@ -569,7 +573,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -585,7 +589,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">self-raising flour</span>
@@ -610,7 +614,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">caster sugar</span>
@@ -626,7 +630,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cinnamon</span>
@@ -680,7 +684,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Sift together the 
@@ -702,31 +706,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             self-raising flour: 225 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: pinch,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cinnamon: 5 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter or margarine: 25 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             caster sugar: 25 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg: 1 large <span class="italic text-faint break-words" aria-label="preparation: beaten">(beaten)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             milk
                                         </span>
                                         
@@ -746,7 +750,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Form into balls about 5 cm (2 inch) and place in a preheated 
@@ -777,7 +781,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Drain and toss in 
@@ -789,11 +793,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             caster sugar,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cinnamon
                                         </span>
                                         
@@ -814,7 +818,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Cinnamon Doughnuts","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"butter or margarine","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"caster sugar","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"cinnamon","note":null,"optional":false,"quantity":"5","unit":"tsp"},{"name":"egg","note":"beaten","optional":false,"quantity":"1","unit":"large"},{"name":"milk","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"self-raising flour","note":null,"optional":false,"quantity":"225","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"self-raising flour","note":null,"quantity":"225","unit":"g"},{"name":"salt","note":null,"quantity":"pinch","unit":null},{"name":"cinnamon","note":null,"quantity":"5","unit":"tsp"},{"name":"butter or margarine","note":null,"quantity":"25","unit":"g"},{"name":"caster sugar","note":null,"quantity":"25","unit":"g"},{"name":"egg","note":"beaten","quantity":"1","unit":"large"},{"name":"milk","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Doughnuts","stepOffset":0},{"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"caster sugar","note":null,"quantity":null,"unit":null},{"name":"cinnamon","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Serve","stepOffset":2}]}
+{"image":null,"name":"Cinnamon Doughnuts","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"butter or margarine","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"caster sugar","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"cinnamon","note":null,"optional":false,"quantity":"5","unit":"tsp"},{"name":"egg","note":"beaten","optional":false,"quantity":"1","unit":"large"},{"name":"milk","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"self-raising flour","note":null,"optional":false,"quantity":"225","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"self-raising flour","note":null,"optional":false,"quantity":"225","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":"5","unit":"tsp"},{"name":"butter or margarine","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"caster sugar","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"egg","note":"beaten","optional":false,"quantity":"1","unit":"large"},{"name":"milk","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[],"number":2,"type":"step"}],"name":"Doughnuts","stepOffset":0},{"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":null,"unit":null},{"name":"cinnamon","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Serve","stepOffset":2}]}
 </script>
 
 

@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","description":"Chickpea and sesame purée","keywords":"dip, egyptian, greek, savoury, side-dish, syrian, turkish, vegetarian","name":"Hummus","prepTime":"PT10M","recipeCategory":"Side","recipeCuisine":"Greek","recipeIngredient":["1 tin chick peas (425 g)","1 clove garlic (peeled)","2 tbsp lemon juice","2 tbsp light tahini","5 tbsp olive oil","paprika","pepper","salt"],"recipeInstructions":[{"@type":"HowToStep","text":"Drain the chick peas, keeping the liquid. Put the chick peas in a food processor with the garlic and whizz to a thick purée, scraping down the sides as necessary. Add the light tahini, olive oil, a tablespoonful of the lemon juice and a little of the reserved chick pea liquid, and whizz again. Keep on adding the reserved liquid until a smooth creamy consistency, like lightly whipped cream, is obtained. Taste the mixture and add more lemon juice if necessary then season with salt and pepper."},{"@type":"HowToStep","text":"To serve, spoon the hummus into a bowl, swirl a little olive oil on top and sprinkle with paprika."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Hummus</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Hummus
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -472,13 +473,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -487,7 +491,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chick peas</span>
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -521,7 +525,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lemon juice</span>
@@ -537,7 +541,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">light tahini</span>
@@ -553,7 +557,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -569,7 +573,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">paprika</span>
@@ -585,7 +589,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pepper</span>
@@ -601,7 +605,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -637,7 +641,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Drain the 
@@ -659,31 +663,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chick peas: 1 tin <span class="italic text-faint break-words" aria-label="preparation: 425 g">(425 g)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 1 clove <span class="italic text-faint break-words" aria-label="preparation: peeled">(peeled)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             light tahini: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 5 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lemon juice: 2 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pepper
                                         </span>
                                         
@@ -703,7 +707,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         To serve, spoon the hummus into a bowl, swirl a little olive oil on top and sprinkle with 
@@ -713,7 +717,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             paprika
                                         </span>
                                         
@@ -734,7 +738,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Hummus","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"chick peas","note":"425 g","optional":false,"quantity":"1 tin","unit":null},{"name":"garlic","note":"peeled","optional":false,"quantity":"1","unit":"clove"},{"name":"lemon juice","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"light tahini","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"paprika","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"chick peas","note":"425 g","quantity":"1 tin","unit":null},{"name":"garlic","note":"peeled","quantity":"1","unit":"clove"},{"name":"light tahini","note":null,"quantity":"2","unit":"tbsp"},{"name":"olive oil","note":null,"quantity":"5","unit":"tbsp"},{"name":"lemon juice","note":null,"quantity":"2","unit":"tbsp"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"pepper","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"paprika","note":null,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Hummus","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"chick peas","note":"425 g","optional":false,"quantity":"1 tin","unit":null},{"name":"garlic","note":"peeled","optional":false,"quantity":"1","unit":"clove"},{"name":"lemon juice","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"light tahini","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"paprika","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"chick peas","note":"425 g","optional":false,"quantity":"1 tin","unit":null},{"name":"garlic","note":"peeled","optional":false,"quantity":"1","unit":"clove"},{"name":"light tahini","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"lemon juice","note":null,"optional":false,"quantity":"2","unit":"tbsp"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"paprika","note":null,"optional":false,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT20M","description":"Grilled chicken and spring onion skewers dipped in a sake and soy glaze","keywords":"japanese, main-course, poultry, savoury","name":"Yakitori Chicken","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"Japanese","recipeIngredient":["1 tbsp caster sugar","8 chicken thighs (boned, cut into 1” cubes)","lemon (cut into wedges)","1 tbsp mirin (rice wine)","4 tbsp sake","5 tbsp soy sauce","8 spring onions (cut into 1” sticks)"],"recipeInstructions":[{"@type":"HowToStep","text":"Mix the sake, soy sauce, mirin (rice wine), and caster sugar in a small saucepan. Bring to the boil, then reduce the heat and simmer for 10 minutes until the sauce has thickened."},{"@type":"HowToStep","text":"Grill the chicken thighs pieces until the juices drip. Dip into the sauce and grill on each side for 30 seconds. Repeat the dipping process twice more."},{"@type":"HowToStep","text":"Set the chicken aside and keep warm. Gently grill the spring onions until soft and slightly brown. (Do no dip the spring onions in the sauce.)"},{"@type":"HowToStep","text":"Assemble chicken and spring onions onto skewers. Serve with lemon."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Yakitori Chicken</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Yakitori Chicken
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -488,7 +492,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">caster sugar</span>
@@ -504,7 +508,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">mirin (rice wine)</span>
@@ -520,7 +524,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sake</span>
@@ -536,7 +540,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">soy sauce</span>
@@ -561,7 +565,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chicken thighs</span>
@@ -578,7 +582,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lemon</span>
@@ -595,7 +599,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">spring onions</span>
@@ -649,7 +653,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Mix the 
@@ -669,19 +673,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sake: 4 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             soy sauce: 5 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             mirin (rice wine): 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             caster sugar: 1 tbsp
                                         </span>
                                         
@@ -708,7 +712,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Grill the 
@@ -720,7 +724,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chicken thighs: 8 <span class="italic text-faint break-words" aria-label="preparation: boned, cut into 1” cubes">(boned, cut into 1” cubes)</span>
                                         </span>
                                         
@@ -740,7 +744,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Set the chicken aside and keep warm. Gently grill the 
@@ -750,7 +754,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             spring onions: 8 <span class="italic text-faint break-words" aria-label="preparation: cut into 1” sticks">(cut into 1” sticks)</span>
                                         </span>
                                         
@@ -770,7 +774,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Assemble chicken and spring onions onto skewers. Serve with 
@@ -780,7 +784,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lemon <span class="italic text-faint break-words" aria-label="preparation: cut into wedges">(cut into wedges)</span>
                                         </span>
                                         
@@ -801,7 +805,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Yakitori Chicken","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"mirin (rice wine)","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"sake","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"soy sauce","note":null,"optional":false,"quantity":"5","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"sake","note":null,"quantity":"4","unit":"tbsp"},{"name":"soy sauce","note":null,"quantity":"5","unit":"tbsp"},{"name":"mirin (rice wine)","note":null,"quantity":"1","unit":"tbsp"},{"name":"caster sugar","note":null,"quantity":"1","unit":"tbsp"}],"number":1,"type":"step"}],"name":"Yakitori Sauce","stepOffset":0},{"ingredients":[{"name":"chicken thighs","note":"boned, cut into 1” cubes","optional":false,"quantity":"8","unit":null},{"name":"lemon","note":"cut into wedges","optional":false,"quantity":null,"unit":null},{"name":"spring onions","note":"cut into 1” sticks","optional":false,"quantity":"8","unit":null}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"chicken thighs","note":"boned, cut into 1” cubes","quantity":"8","unit":null}],"number":1,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"spring onions","note":"cut into 1” sticks","quantity":"8","unit":null}],"number":2,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"lemon","note":"cut into wedges","quantity":null,"unit":null}],"number":3,"type":"step"}],"name":"Chicken","stepOffset":1}]}
+{"image":null,"name":"Yakitori Chicken","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"caster sugar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"mirin (rice wine)","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"sake","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"soy sauce","note":null,"optional":false,"quantity":"5","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"sake","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"soy sauce","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"mirin (rice wine)","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"caster sugar","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":1,"type":"step"}],"name":"Yakitori Sauce","stepOffset":0},{"ingredients":[{"name":"chicken thighs","note":"boned, cut into 1” cubes","optional":false,"quantity":"8","unit":null},{"name":"lemon","note":"cut into wedges","optional":false,"quantity":null,"unit":null},{"name":"spring onions","note":"cut into 1” sticks","optional":false,"quantity":"8","unit":null}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"chicken thighs","note":"boned, cut into 1” cubes","optional":false,"quantity":"8","unit":null}],"number":1,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"spring onions","note":"cut into 1” sticks","optional":false,"quantity":"8","unit":null}],"number":2,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"lemon","note":"cut into wedges","optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"}],"name":"Chicken","stepOffset":1}]}
 </script>
 
 

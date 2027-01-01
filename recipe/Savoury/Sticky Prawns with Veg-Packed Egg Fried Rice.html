@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT1H","description":"Egg fried rice loaded with stir-fried vegetables, topped with sriracha-glazed prawns","keywords":"chinese, main-course, savoury, seafood","name":"Sticky Prawns with Veg-Packed Egg Fried Rice","prepTime":"PT20M","recipeCategory":"Main","recipeCuisine":"Chinese","recipeIngredient":["4 eggs (beaten)","3 cloves garlic (finely grated)","25 g ginger (peeled and finely chopped)","1 tsp honey","330 g mixed stir fry vegetables","330 g raw king prawns","250 g rice (jasmine or long grain)","pinch salt","5 tbsp sesame oil","sesame seeds","3 tbsp soy sauce","6 spring onions","3 tbsp sriracha (or other hot sauce)"],"recipeInstructions":[{"@type":"HowToStep","text":"Rinse and cook the rice. When cooked rinse thoroughly under cold water to remove any starch. Set aside to cool."},{"@type":"HowToStep","text":"Heat 1 tablespoon of sesame oil in a large wok. Fry the raw king prawns on a medium-high heat for 1 or 2 minutes on each side, until just turned pink. Transfer to a plate or bowl and set aside for later."},{"@type":"HowToStep","text":"Return the wok to a high heat and add 2 tablespoons of sesame oil. Fry the white parts of the spring onions and the mixed stir fry vegetables for 2 minutes to soften."},{"@type":"HowToStep","text":"Add the rice and 2 tablespoons of soy sauce. Cook this mixture for 2 minutes, stirring often to coat the rice with the soy sauce."},{"@type":"HowToStep","text":"Move the rice and vegetables to the sides of the wok. Add a drizzle of oil and pour in the eggs. Leave for a 1 minute before beating again, then stir vigorously through the rice so that the egg breaks up among the grains."},{"@type":"HowToStep","text":"Add salt and most of the green sliced spring onions (reserving a handful for garnish) to the pan, then turn the heat down very low."},{"@type":"HowToStep","text":"In a clean frying pan, heat another tablespoon of oil over a medium-high heat. Add the garlic and ginger. Cook for 2 minutes, stirring so it does not burn, until just beginning to colour."},{"@type":"HowToStep","text":"Add the sriracha, honey, and remaining soy sauce. Let it all sizzle for a few minutes, stirring occasionally, until looking sticky."},{"@type":"HowToStep","text":"Add the prawns to the sauce and gently shake the pan to coat. Once coated, turn down the heat."},{"@type":"HowToStep","text":"Divide the egg fried rice between 4 bowls and top each one with the sticky glazed prawns, a sprinkling of sesame seeds, a splash of soy sauce and sriracha, then the remaining green spring onion slices."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Sticky Prawns with Veg-Packed Egg Fried Rice</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Sticky Prawns with Veg-Packed Egg Fried Rice
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -483,7 +487,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">eggs</span>
@@ -500,7 +504,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -517,7 +521,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ginger</span>
@@ -534,7 +538,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">honey</span>
@@ -550,7 +554,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">mixed stir fry vegetables</span>
@@ -566,7 +570,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">raw king prawns</span>
@@ -582,7 +586,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">rice</span>
@@ -599,7 +603,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -615,7 +619,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sesame oil</span>
@@ -631,7 +635,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sesame seeds</span>
@@ -647,7 +651,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">soy sauce</span>
@@ -663,7 +667,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">spring onions</span>
@@ -679,7 +683,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sriracha</span>
@@ -739,7 +743,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Rinse and cook the 
@@ -749,7 +753,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             rice: 250 g <span class="italic text-faint break-words" aria-label="preparation: jasmine or long grain">(jasmine or long grain)</span>
                                         </span>
                                         
@@ -769,7 +773,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat 1 tablespoon of 
@@ -785,11 +789,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sesame oil: 5 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             raw king prawns: 330 g
                                         </span>
                                         
@@ -809,7 +813,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Return the wok to a high heat and add 2 tablespoons of sesame oil. Fry the white parts of the 
@@ -823,11 +827,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             spring onions: 6,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             mixed stir fry vegetables: 330 g
                                         </span>
                                         
@@ -847,7 +851,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the rice and 2 tablespoons of 
@@ -859,7 +863,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             soy sauce: 3 tbsp
                                         </span>
                                         
@@ -879,7 +883,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Move the rice and vegetables to the sides of the wok. Add a drizzle of oil and pour in the 
@@ -891,7 +895,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             eggs: 4 <span class="italic text-faint break-words" aria-label="preparation: beaten">(beaten)</span>
                                         </span>
                                         
@@ -911,7 +915,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add 
@@ -921,7 +925,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: pinch
                                         </span>
                                         
@@ -941,7 +945,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         In a clean 
@@ -957,11 +961,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 3 cloves <span class="italic text-faint break-words" aria-label="preparation: finely grated">(finely grated)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ginger: 25 g <span class="italic text-faint break-words" aria-label="preparation: peeled and finely chopped">(peeled and finely chopped)</span>
                                         </span>
                                         
@@ -981,7 +985,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">8</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the 
@@ -993,11 +997,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sriracha: 3 tbsp <span class="italic text-faint break-words" aria-label="preparation: or other hot sauce">(or other hot sauce)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             honey: 1 tsp
                                         </span>
                                         
@@ -1017,7 +1021,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">9</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add the prawns to the sauce and gently shake the pan to coat. Once coated, turn down the heat.
@@ -1037,7 +1041,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">10</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Divide the egg fried rice between 4 bowls and top each one with the sticky glazed prawns, a sprinkling of 
@@ -1047,7 +1051,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sesame seeds
                                         </span>
                                         
@@ -1068,7 +1072,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Sticky Prawns with Veg-Packed Egg Fried Rice","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"eggs","note":"beaten","optional":false,"quantity":"4","unit":null},{"name":"garlic","note":"finely grated","optional":false,"quantity":"3","unit":"cloves"},{"name":"ginger","note":"peeled and finely chopped","optional":false,"quantity":"25","unit":"g"},{"name":"honey","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"mixed stir fry vegetables","note":null,"optional":false,"quantity":"330","unit":"g"},{"name":"raw king prawns","note":null,"optional":false,"quantity":"330","unit":"g"},{"name":"rice","note":"jasmine or long grain","optional":false,"quantity":"250","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"sesame oil","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"sesame seeds","note":null,"optional":false,"quantity":null,"unit":null},{"name":"soy sauce","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"spring onions","note":null,"optional":false,"quantity":"6","unit":null},{"name":"sriracha","note":"or other hot sauce","optional":false,"quantity":"3","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"rice","note":"jasmine or long grain","quantity":"250","unit":"g"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"sesame oil","note":null,"quantity":"5","unit":"tbsp"},{"name":"raw king prawns","note":null,"quantity":"330","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"spring onions","note":null,"quantity":"6","unit":null},{"name":"mixed stir fry vegetables","note":null,"quantity":"330","unit":"g"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"soy sauce","note":null,"quantity":"3","unit":"tbsp"}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"eggs","note":"beaten","quantity":"4","unit":null}],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"salt","note":null,"quantity":"pinch","unit":null}],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[{"name":"garlic","note":"finely grated","quantity":"3","unit":"cloves"},{"name":"ginger","note":"peeled and finely chopped","quantity":"25","unit":"g"}],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[{"name":"sriracha","note":"or other hot sauce","quantity":"3","unit":"tbsp"},{"name":"honey","note":null,"quantity":"1","unit":"tsp"}],"number":8,"type":"step"},{"globalNumber":9,"image":null,"ingredients":[],"number":9,"type":"step"},{"globalNumber":10,"image":null,"ingredients":[{"name":"sesame seeds","note":null,"quantity":null,"unit":null}],"number":10,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Sticky Prawns with Veg-Packed Egg Fried Rice","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"eggs","note":"beaten","optional":false,"quantity":"4","unit":null},{"name":"garlic","note":"finely grated","optional":false,"quantity":"3","unit":"cloves"},{"name":"ginger","note":"peeled and finely chopped","optional":false,"quantity":"25","unit":"g"},{"name":"honey","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"mixed stir fry vegetables","note":null,"optional":false,"quantity":"330","unit":"g"},{"name":"raw king prawns","note":null,"optional":false,"quantity":"330","unit":"g"},{"name":"rice","note":"jasmine or long grain","optional":false,"quantity":"250","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"sesame oil","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"sesame seeds","note":null,"optional":false,"quantity":null,"unit":null},{"name":"soy sauce","note":null,"optional":false,"quantity":"3","unit":"tbsp"},{"name":"spring onions","note":null,"optional":false,"quantity":"6","unit":null},{"name":"sriracha","note":"or other hot sauce","optional":false,"quantity":"3","unit":"tbsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"rice","note":"jasmine or long grain","optional":false,"quantity":"250","unit":"g"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"sesame oil","note":null,"optional":false,"quantity":"5","unit":"tbsp"},{"name":"raw king prawns","note":null,"optional":false,"quantity":"330","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[{"name":"spring onions","note":null,"optional":false,"quantity":"6","unit":null},{"name":"mixed stir fry vegetables","note":null,"optional":false,"quantity":"330","unit":"g"}],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"soy sauce","note":null,"optional":false,"quantity":"3","unit":"tbsp"}],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"eggs","note":"beaten","optional":false,"quantity":"4","unit":null}],"number":5,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null}],"number":6,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[{"name":"garlic","note":"finely grated","optional":false,"quantity":"3","unit":"cloves"},{"name":"ginger","note":"peeled and finely chopped","optional":false,"quantity":"25","unit":"g"}],"number":7,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[{"name":"sriracha","note":"or other hot sauce","optional":false,"quantity":"3","unit":"tbsp"},{"name":"honey","note":null,"optional":false,"quantity":"1","unit":"tsp"}],"number":8,"type":"step"},{"globalNumber":9,"image":null,"ingredients":[],"number":9,"type":"step"},{"globalNumber":10,"image":null,"ingredients":[{"name":"sesame seeds","note":null,"optional":false,"quantity":null,"unit":null}],"number":10,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

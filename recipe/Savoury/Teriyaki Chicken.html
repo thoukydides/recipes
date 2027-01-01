@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT20M","description":"Chicken legs marinated in soy, honey and sake, then barbecued over a slow fire","keywords":"japanese, main-course, poultry, savoury","name":"Teriyaki Chicken","prepTime":"PT20M","recipeCuisine":"Japanese","recipeIngredient":["8 chicken legs","3 cloves garlic (pounded)","1/2 tsp ground or grated ginger","3 tsp honey","50 g light soy sauce","75 g oil","1 tsp saki, rice wine, or dry sherry","50 g water"],"recipeInstructions":[{"@type":"HowToStep","text":"De-bone and score the chicken legs."},{"@type":"HowToStep","text":"Mix the other ingredients (water, light soy sauce, honey, garlic, ground or grated ginger, saki, rice wine, or dry sherry, and oil) and marinade the chicken."},{"@type":"HowToStep","text":"Barbecue at the side of a slow fire. Cook the meat part first, adding the skin part way through to prevent the meat becoming too dry."}],"recipeYield":"8"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Teriyaki Chicken</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Teriyaki Chicken
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -467,13 +468,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -482,7 +486,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chicken legs</span>
@@ -498,7 +502,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -515,7 +519,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground or grated ginger</span>
@@ -531,7 +535,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">honey</span>
@@ -547,7 +551,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">light soy sauce</span>
@@ -563,7 +567,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">oil</span>
@@ -579,7 +583,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">saki, rice wine, or dry sherry</span>
@@ -595,7 +599,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -631,7 +635,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         De-bone and score the 
@@ -641,7 +645,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chicken legs: 8
                                         </span>
                                         
@@ -661,7 +665,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Mix the other ingredients (
@@ -683,31 +687,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: 50 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             light soy sauce: 50 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             honey: 3 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 3 cloves <span class="italic text-faint break-words" aria-label="preparation: pounded">(pounded)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground or grated ginger: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             saki, rice wine, or dry sherry: 1 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             oil: 75 g
                                         </span>
                                         
@@ -727,7 +731,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Barbecue at the side of a slow fire. Cook the meat part first, adding the skin part way through to prevent the meat becoming too dry.
@@ -748,7 +752,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Teriyaki Chicken","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"chicken legs","note":null,"optional":false,"quantity":"8","unit":null},{"name":"garlic","note":"pounded","optional":false,"quantity":"3","unit":"cloves"},{"name":"ground or grated ginger","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"honey","note":null,"optional":false,"quantity":"3","unit":"tsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"oil","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"saki, rice wine, or dry sherry","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"water","note":null,"optional":false,"quantity":"50","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"chicken legs","note":null,"quantity":"8","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"water","note":null,"quantity":"50","unit":"g"},{"name":"light soy sauce","note":null,"quantity":"50","unit":"g"},{"name":"honey","note":null,"quantity":"3","unit":"tsp"},{"name":"garlic","note":"pounded","quantity":"3","unit":"cloves"},{"name":"ground or grated ginger","note":null,"quantity":"1/2","unit":"tsp"},{"name":"saki, rice wine, or dry sherry","note":null,"quantity":"1","unit":"tsp"},{"name":"oil","note":null,"quantity":"75","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Teriyaki Chicken","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"chicken legs","note":null,"optional":false,"quantity":"8","unit":null},{"name":"garlic","note":"pounded","optional":false,"quantity":"3","unit":"cloves"},{"name":"ground or grated ginger","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"honey","note":null,"optional":false,"quantity":"3","unit":"tsp"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"oil","note":null,"optional":false,"quantity":"75","unit":"g"},{"name":"saki, rice wine, or dry sherry","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"water","note":null,"optional":false,"quantity":"50","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"chicken legs","note":null,"optional":false,"quantity":"8","unit":null}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"water","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"light soy sauce","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"honey","note":null,"optional":false,"quantity":"3","unit":"tsp"},{"name":"garlic","note":"pounded","optional":false,"quantity":"3","unit":"cloves"},{"name":"ground or grated ginger","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"saki, rice wine, or dry sherry","note":null,"optional":false,"quantity":"1","unit":"tsp"},{"name":"oil","note":null,"optional":false,"quantity":"75","unit":"g"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT5M","description":"Seared tender steak tossed in a glossy-sweet glaze","keywords":"main-course, meat, savoury, vietnamese","name":"Vietnamese Style Sticky Shaking Beef","prepTime":"PT20M","recipeCategory":"Main","recipeCuisine":"Vietnamese","recipeIngredient":["1 tsp black pepper (ground)","1 tbsp cornflour (mixed to a paste with a little water)","1 tbsp dark soy sauce","1 tbsp fish sauce","2 cloves garlic (finely chopped)","4 tbsp oyster sauce","2 red onions (finely sliced)","500 g rump steak (cut into bite-sized cubes)","1 tbsp, 2 tsp sugar","4 tbsp water","4 tbsp white wine vinegar"],"recipeInstructions":[{"@type":"HowToStep","text":"Put the rump steak into a bowl with the marinade ingredients (garlic, dark soy sauce, fish sauce, sugar, and black pepper). Stir well and then set aside for 20 minutes."},{"@type":"HowToStep","text":"Combine the sauce ingredients (white wine vinegar, oyster sauce, water, sugar) in a small bowl and set aside."},{"@type":"HowToStep","text":"Heat a splash of oil in a non-stick frying pan over a high heat. When hot, add the marinated beef. Stir fry for 2 minutes until it begins to caramelise."},{"@type":"HowToStep","text":"Add three quarters of the red onions to the pan and stir fry for 1 minute."},{"@type":"HowToStep","text":"Pour in the sauce and cook for a further 2 minutes."},{"@type":"HowToStep","text":"Turn down the heat and quickly stir in the cornflour to thicken the sauce, making sure there are no lumps."},{"@type":"HowToStep","text":"Serve the sticky beef with rice and the remaining red onion scattered on top."}],"recipeYield":"2"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Vietnamese Style Sticky Shaking Beef</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Vietnamese Style Sticky Shaking Beef
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -468,13 +469,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -488,7 +492,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">black pepper</span>
@@ -505,7 +509,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">dark soy sauce</span>
@@ -521,7 +525,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fish sauce</span>
@@ -537,7 +541,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">garlic</span>
@@ -554,7 +558,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">rump steak</span>
@@ -571,7 +575,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sugar</span>
@@ -596,7 +600,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">oyster sauce</span>
@@ -612,7 +616,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sugar</span>
@@ -628,7 +632,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -644,7 +648,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">white wine vinegar</span>
@@ -669,7 +673,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cornflour</span>
@@ -686,7 +690,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">red onions</span>
@@ -726,7 +730,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Put the 
@@ -748,27 +752,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             rump steak: 500 g <span class="italic text-faint break-words" aria-label="preparation: cut into bite-sized cubes">(cut into bite-sized cubes)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             garlic: 2 cloves <span class="italic text-faint break-words" aria-label="preparation: finely chopped">(finely chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             dark soy sauce: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fish sauce: 1 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sugar: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             black pepper: 1 tsp <span class="italic text-faint break-words" aria-label="preparation: ground">(ground)</span>
                                         </span>
                                         
@@ -795,7 +799,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Combine the sauce ingredients (
@@ -811,19 +815,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             white wine vinegar: 4 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             oyster sauce: 4 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: 4 tbsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sugar: 1 tbsp
                                         </span>
                                         
@@ -850,7 +854,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat a splash of oil in a non-stick frying pan over a high heat. When hot, add the marinated beef. Stir fry for 
@@ -872,7 +876,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Add three quarters of the 
@@ -884,7 +888,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             red onions: 2 <span class="italic text-faint break-words" aria-label="preparation: finely sliced">(finely sliced)</span>
                                         </span>
                                         
@@ -904,7 +908,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Pour in the sauce and cook for a further 
@@ -926,7 +930,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Turn down the heat and quickly stir in the 
@@ -936,7 +940,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cornflour: 1 tbsp <span class="italic text-faint break-words" aria-label="preparation: mixed to a paste with a little water">(mixed to a paste with a little water)</span>
                                         </span>
                                         
@@ -956,7 +960,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Serve the sticky beef with rice and the remaining red onion scattered on top.
@@ -977,7 +981,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Vietnamese Style Sticky Shaking Beef","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"black pepper","note":"ground","optional":false,"quantity":"1","unit":"tsp"},{"name":"dark soy sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"fish sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"garlic","note":"finely chopped","optional":false,"quantity":"2","unit":"cloves"},{"name":"rump steak","note":"cut into bite-sized cubes","optional":false,"quantity":"500","unit":"g"},{"name":"sugar","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"rump steak","note":"cut into bite-sized cubes","quantity":"500","unit":"g"},{"name":"garlic","note":"finely chopped","quantity":"2","unit":"cloves"},{"name":"dark soy sauce","note":null,"quantity":"1","unit":"tbsp"},{"name":"fish sauce","note":null,"quantity":"1","unit":"tbsp"},{"name":"sugar","note":null,"quantity":"2","unit":"tsp"},{"name":"black pepper","note":"ground","quantity":"1","unit":"tsp"}],"number":1,"type":"step"}],"name":"Marinade Beef","stepOffset":0},{"ingredients":[{"name":"oyster sauce","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"sugar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"water","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"white wine vinegar","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"white wine vinegar","note":null,"quantity":"4","unit":"tbsp"},{"name":"oyster sauce","note":null,"quantity":"4","unit":"tbsp"},{"name":"water","note":null,"quantity":"4","unit":"tbsp"},{"name":"sugar","note":null,"quantity":"1","unit":"tbsp"}],"number":1,"type":"step"}],"name":"Sauce","stepOffset":1},{"ingredients":[{"name":"cornflour","note":"mixed to a paste with a little water","optional":false,"quantity":"1","unit":"tbsp"},{"name":"red onions","note":"finely sliced","optional":false,"quantity":"2","unit":null}],"items":[{"globalNumber":3,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"red onions","note":"finely sliced","quantity":"2","unit":null}],"number":2,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"cornflour","note":"mixed to a paste with a little water","quantity":"1","unit":"tbsp"}],"number":4,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":"Stir Fry Beef","stepOffset":2}]}
+{"image":null,"name":"Vietnamese Style Sticky Shaking Beef","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"black pepper","note":"ground","optional":false,"quantity":"1","unit":"tsp"},{"name":"dark soy sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"fish sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"garlic","note":"finely chopped","optional":false,"quantity":"2","unit":"cloves"},{"name":"rump steak","note":"cut into bite-sized cubes","optional":false,"quantity":"500","unit":"g"},{"name":"sugar","note":null,"optional":false,"quantity":"2","unit":"tsp"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"rump steak","note":"cut into bite-sized cubes","optional":false,"quantity":"500","unit":"g"},{"name":"garlic","note":"finely chopped","optional":false,"quantity":"2","unit":"cloves"},{"name":"dark soy sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"fish sauce","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"sugar","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"black pepper","note":"ground","optional":false,"quantity":"1","unit":"tsp"}],"number":1,"type":"step"}],"name":"Marinade Beef","stepOffset":0},{"ingredients":[{"name":"oyster sauce","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"sugar","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"water","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"white wine vinegar","note":null,"optional":false,"quantity":"4","unit":"tbsp"}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"white wine vinegar","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"oyster sauce","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"water","note":null,"optional":false,"quantity":"4","unit":"tbsp"},{"name":"sugar","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":1,"type":"step"}],"name":"Sauce","stepOffset":1},{"ingredients":[{"name":"cornflour","note":"mixed to a paste with a little water","optional":false,"quantity":"1","unit":"tbsp"},{"name":"red onions","note":"finely sliced","optional":false,"quantity":"2","unit":null}],"items":[{"globalNumber":3,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"red onions","note":"finely sliced","optional":false,"quantity":"2","unit":null}],"number":2,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"cornflour","note":"mixed to a paste with a little water","optional":false,"quantity":"1","unit":"tbsp"}],"number":4,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":5,"type":"step"}],"name":"Stir Fry Beef","stepOffset":2}]}
 </script>
 
 

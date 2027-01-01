@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Weight Watchers"},"cookTime":"PT10M","description":"Crisp, spicy coating and hot, tender squid make an irresistible combination","image":"https://v.cdn.ww.com/media/system/wine/58bee7c26bc042ab2e416205/095eac15-8f00-4dba-8b42-f634e3679a84/jbjlan7omq4eqkuoxrg7.jpg","keywords":"chinese, savoury, seafood, starter","name":"Salt and Pepper Calamari","prepTime":"PT20M","recipeCategory":"Starter","recipeCuisine":"Chinese","recipeIngredient":["1/2 tsp Chinese five spice powder","1 large avocado (thinly sliced)","150 g bean sprouts","400 g calamari tubes (cleaned)","1/2 tsp chilli flakes","1 cucumber (quartered and cut into thin strips)","handful fresh coriander (chopped)","2 tsp ground peppercorns","8 leaves iceberg lettuce (torn)","lemon wedges","1 tbsp olive oil","1 1/2 tsp sea salt flakes","1 spring onion (thinly sliced on diagonal)"],"recipeInstructions":[{"@type":"HowToStep","text":"Cut the calamari tubes tubes in half, from the opening to the tip. Lay them out flat, with the inside facing up, and use a knife to score them diagonally. Cut into 4 cm wide pieces, and chill until needed."},{"@type":"HowToStep","text":"Arrange the iceberg lettuce, bean sprouts, spring onion, cucumber, fresh coriander, avocado, and lemon wedges, on a serving platter."},{"@type":"HowToStep","text":"Pat the calamari dry with kitchen paper. Season with the ground peppercorns, sea salt flakes, chilli flakes, and Chinese five spice powder, and toss until evenly coated."},{"@type":"HowToStep","text":"Heat the olive oil in a large wok over a very high heat. Cook the calamari in three batches, turning occasionally, for 2 to 3 minutes or until golden."}],"recipeYield":"4"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Salt and Pepper Calamari</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Salt and Pepper Calamari
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -471,13 +472,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -491,7 +495,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">calamari tubes</span>
@@ -517,7 +521,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">avocado</span>
@@ -534,7 +538,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">bean sprouts</span>
@@ -550,7 +554,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cucumber</span>
@@ -567,7 +571,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh coriander</span>
@@ -584,7 +588,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">iceberg lettuce</span>
@@ -601,7 +605,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">lemon wedges</span>
@@ -617,7 +621,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">spring onion</span>
@@ -643,7 +647,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Chinese five spice powder</span>
@@ -659,7 +663,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">chilli flakes</span>
@@ -675,7 +679,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground peppercorns</span>
@@ -691,7 +695,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -707,7 +711,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sea salt flakes</span>
@@ -746,7 +750,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Cut the 
@@ -756,7 +760,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             calamari tubes: 400 g <span class="italic text-faint break-words" aria-label="preparation: cleaned">(cleaned)</span>
                                         </span>
                                         
@@ -783,7 +787,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Arrange the 
@@ -805,31 +809,31 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             iceberg lettuce: 8 leaves <span class="italic text-faint break-words" aria-label="preparation: torn">(torn)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             bean sprouts: 150 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             spring onion: 1 <span class="italic text-faint break-words" aria-label="preparation: thinly sliced on diagonal">(thinly sliced on diagonal)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             cucumber: 1 <span class="italic text-faint break-words" aria-label="preparation: quartered and cut into thin strips">(quartered and cut into thin strips)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh coriander: handful <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             avocado: 1 large <span class="italic text-faint break-words" aria-label="preparation: thinly sliced">(thinly sliced)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             lemon wedges
                                         </span>
                                         
@@ -856,7 +860,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Pat the calamari dry with kitchen paper. Season with the 
@@ -872,19 +876,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground peppercorns: 2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sea salt flakes: 1 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             chilli flakes: 1/2 tsp,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Chinese five spice powder: 1/2 tsp
                                         </span>
                                         
@@ -904,7 +908,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the 
@@ -916,7 +920,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil: 1 tbsp
                                         </span>
                                         
@@ -937,7 +941,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"https://v.cdn.ww.com/media/system/wine/58bee7c26bc042ab2e416205/095eac15-8f00-4dba-8b42-f634e3679a84/jbjlan7omq4eqkuoxrg7.jpg","name":"Salt and Pepper Calamari","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"calamari tubes","note":"cleaned","optional":false,"quantity":"400","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"calamari tubes","note":"cleaned","quantity":"400","unit":"g"}],"number":1,"type":"step"}],"name":"Prepare Calamari","stepOffset":0},{"ingredients":[{"name":"avocado","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"bean sprouts","note":null,"optional":false,"quantity":"150","unit":"g"},{"name":"cucumber","note":"quartered and cut into thin strips","optional":false,"quantity":"1","unit":null},{"name":"fresh coriander","note":"chopped","optional":false,"quantity":"handful","unit":null},{"name":"iceberg lettuce","note":"torn","optional":false,"quantity":"8","unit":"leaves"},{"name":"lemon wedges","note":null,"optional":false,"quantity":null,"unit":null},{"name":"spring onion","note":"thinly sliced on diagonal","optional":false,"quantity":"1","unit":null}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"iceberg lettuce","note":"torn","quantity":"8","unit":"leaves"},{"name":"bean sprouts","note":null,"quantity":"150","unit":"g"},{"name":"spring onion","note":"thinly sliced on diagonal","quantity":"1","unit":null},{"name":"cucumber","note":"quartered and cut into thin strips","quantity":"1","unit":null},{"name":"fresh coriander","note":"chopped","quantity":"handful","unit":null},{"name":"avocado","note":"thinly sliced","quantity":"1","unit":"large"},{"name":"lemon wedges","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Prepare Sides","stepOffset":1},{"ingredients":[{"name":"Chinese five spice powder","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"chilli flakes","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"ground peppercorns","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"sea salt flakes","note":null,"optional":false,"quantity":"1 1/2","unit":"tsp"}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"ground peppercorns","note":null,"quantity":"2","unit":"tsp"},{"name":"sea salt flakes","note":null,"quantity":"1 1/2","unit":"tsp"},{"name":"chilli flakes","note":null,"quantity":"1/2","unit":"tsp"},{"name":"Chinese five spice powder","note":null,"quantity":"1/2","unit":"tsp"}],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"olive oil","note":null,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"}],"name":"Cook Calamari","stepOffset":2}]}
+{"image":"https://v.cdn.ww.com/media/system/wine/58bee7c26bc042ab2e416205/095eac15-8f00-4dba-8b42-f634e3679a84/jbjlan7omq4eqkuoxrg7.jpg","name":"Salt and Pepper Calamari","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"calamari tubes","note":"cleaned","optional":false,"quantity":"400","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"calamari tubes","note":"cleaned","optional":false,"quantity":"400","unit":"g"}],"number":1,"type":"step"}],"name":"Prepare Calamari","stepOffset":0},{"ingredients":[{"name":"avocado","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"bean sprouts","note":null,"optional":false,"quantity":"150","unit":"g"},{"name":"cucumber","note":"quartered and cut into thin strips","optional":false,"quantity":"1","unit":null},{"name":"fresh coriander","note":"chopped","optional":false,"quantity":"handful","unit":null},{"name":"iceberg lettuce","note":"torn","optional":false,"quantity":"8","unit":"leaves"},{"name":"lemon wedges","note":null,"optional":false,"quantity":null,"unit":null},{"name":"spring onion","note":"thinly sliced on diagonal","optional":false,"quantity":"1","unit":null}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"iceberg lettuce","note":"torn","optional":false,"quantity":"8","unit":"leaves"},{"name":"bean sprouts","note":null,"optional":false,"quantity":"150","unit":"g"},{"name":"spring onion","note":"thinly sliced on diagonal","optional":false,"quantity":"1","unit":null},{"name":"cucumber","note":"quartered and cut into thin strips","optional":false,"quantity":"1","unit":null},{"name":"fresh coriander","note":"chopped","optional":false,"quantity":"handful","unit":null},{"name":"avocado","note":"thinly sliced","optional":false,"quantity":"1","unit":"large"},{"name":"lemon wedges","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"}],"name":"Prepare Sides","stepOffset":1},{"ingredients":[{"name":"Chinese five spice powder","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"chilli flakes","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"ground peppercorns","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"},{"name":"sea salt flakes","note":null,"optional":false,"quantity":"1 1/2","unit":"tsp"}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"ground peppercorns","note":null,"optional":false,"quantity":"2","unit":"tsp"},{"name":"sea salt flakes","note":null,"optional":false,"quantity":"1 1/2","unit":"tsp"},{"name":"chilli flakes","note":null,"optional":false,"quantity":"1/2","unit":"tsp"},{"name":"Chinese five spice powder","note":null,"optional":false,"quantity":"1/2","unit":"tsp"}],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"olive oil","note":null,"optional":false,"quantity":"1","unit":"tbsp"}],"number":2,"type":"step"}],"name":"Cook Calamari","stepOffset":2}]}
 </script>
 
 

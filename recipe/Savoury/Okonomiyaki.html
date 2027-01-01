@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Emi Kazuko"},"cookTime":"PT15M","description":"Cabbage \"noodle\" pancakes","image":"../../api/static/Savoury/Okonomiyaki.jpg","keywords":"japanese, main-course, savoury, seafood","name":"Osaka-style Okonomiyaki","prepTime":"PT15M","recipeCategory":"Main","recipeCuisine":"Japanese","recipeIngredient":["English mustard","Worcestershire sauce","ao nori (dried seaweed flakes)","beni-shoga (pickled red ginger)","2 eggs (beaten)","kezuri-bushi / katsuobushi (dried shaved tuna flakes)","mayonnaise","400 g plain flour","225 g raw prawns (heads and shells removed)","pinch salt","115 g scallops","4 spring onions (roughly chopped)","sunflower oil","200 ml water","400 g white cabbage (very finely shredded, excluding core)"],"recipeInstructions":[{"@type":"HowToStep","text":"Make the batter by mixing the plain flour and water. Add extra water as necessary to make a smooth batter without lumps. Add the eggs and salt, and blend together. Add the spring onions and one third of the white cabbage, then mix well. Repeat until all of the cabbage is mixed in and evenly coated with the batter."},{"@type":"HowToStep","text":"Heat the frying pan with a thin coating of sunflower oil until smoking, and reduce to a medium heat."},{"@type":"HowToStep","text":"Ladle some of the batter into the centre of the pan to form a circle about 1” thick and 4” diameter."},{"@type":"HowToStep","text":"Sprinkle the surface of the pancake with one-eighth of the raw prawns and scallops. Gently press down using a tablespoon."},{"@type":"HowToStep","text":"When the edge of the pancake is cooked and the surface has started to try, turn it over using two spatulas. Gently press the pancake to stretch it to 6” diameter and half the thickness."},{"@type":"HowToStep","text":"After 2 to 3 minutes turn over again. If the surface is still wet then turn over and cook for another 2 minutes. While the pancake is still in the pan, topping side up, spread on some Worcestershire sauce, English mustard, and mayonnaise. Sprinkle with kezuri-bushi / katsuobushi and ao nori."},{"@type":"HowToStep","text":"Keep the pancake warm while making seven more the same way."},{"@type":"HowToStep","text":"Serve hot with a sprinkling of beni-shoga on top."}],"recipeYield":"8"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Okonomiyaki</span>
@@ -374,11 +375,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Osaka-style Okonomiyaki
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -471,13 +472,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -491,7 +495,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">eggs</span>
@@ -508,7 +512,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -524,7 +528,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -540,7 +544,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">spring onions</span>
@@ -557,7 +561,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">water</span>
@@ -573,7 +577,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">white cabbage</span>
@@ -599,7 +603,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">English mustard</span>
@@ -615,7 +619,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">Worcestershire sauce</span>
@@ -631,7 +635,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ao nori</span>
@@ -648,7 +652,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">beni-shoga</span>
@@ -665,7 +669,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">kezuri-bushi / katsuobushi</span>
@@ -682,7 +686,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">mayonnaise</span>
@@ -698,7 +702,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">raw prawns</span>
@@ -715,7 +719,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">scallops</span>
@@ -731,7 +735,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">sunflower oil</span>
@@ -770,7 +774,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Make the batter by mixing the 
@@ -790,27 +794,27 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour: 400 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             water: 200 ml,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             eggs: 2 <span class="italic text-faint break-words" aria-label="preparation: beaten">(beaten)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: pinch,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             spring onions: 4 <span class="italic text-faint break-words" aria-label="preparation: roughly chopped">(roughly chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             white cabbage: 400 g <span class="italic text-faint break-words" aria-label="preparation: very finely shredded, excluding core">(very finely shredded, excluding core)</span>
                                         </span>
                                         
@@ -837,7 +841,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat the frying pan with a thin coating of 
@@ -847,7 +851,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             sunflower oil
                                         </span>
                                         
@@ -867,7 +871,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Ladle some of the batter into the centre of the pan to form a circle about 1” thick and 4” diameter.
@@ -887,7 +891,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Sprinkle the surface of the pancake with one-eighth of the 
@@ -899,11 +903,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             raw prawns: 225 g <span class="italic text-faint break-words" aria-label="preparation: heads and shells removed">(heads and shells removed)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             scallops: 115 g
                                         </span>
                                         
@@ -923,7 +927,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         When the edge of the pancake is cooked and the surface has started to try, turn it over using two spatulas. Gently press the pancake to stretch it to 6” diameter and half the thickness.
@@ -943,7 +947,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         After 2 to 
@@ -965,23 +969,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Worcestershire sauce,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             English mustard,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             mayonnaise,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             kezuri-bushi / katsuobushi <span class="italic text-faint break-words" aria-label="preparation: dried shaved tuna flakes">(dried shaved tuna flakes)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ao nori <span class="italic text-faint break-words" aria-label="preparation: dried seaweed flakes">(dried seaweed flakes)</span>
                                         </span>
                                         
@@ -1001,7 +1005,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">6</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Keep the pancake warm while making seven more the same way.
@@ -1021,7 +1025,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">7</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Serve hot with a sprinkling of 
@@ -1031,7 +1035,7 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             beni-shoga <span class="italic text-faint break-words" aria-label="preparation: pickled red ginger">(pickled red ginger)</span>
                                         </span>
                                         
@@ -1052,7 +1056,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":"../../api/static/Savoury/Okonomiyaki.jpg","name":"Osaka-style Okonomiyaki","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"eggs","note":"beaten","optional":false,"quantity":"2","unit":null},{"name":"plain flour","note":null,"optional":false,"quantity":"400","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"spring onions","note":"roughly chopped","optional":false,"quantity":"4","unit":null},{"name":"water","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"white cabbage","note":"very finely shredded, excluding core","optional":false,"quantity":"400","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"plain flour","note":null,"quantity":"400","unit":"g"},{"name":"water","note":null,"quantity":"200","unit":"ml"},{"name":"eggs","note":"beaten","quantity":"2","unit":null},{"name":"salt","note":null,"quantity":"pinch","unit":null},{"name":"spring onions","note":"roughly chopped","quantity":"4","unit":null},{"name":"white cabbage","note":"very finely shredded, excluding core","quantity":"400","unit":"g"}],"number":1,"type":"step"}],"name":"Batter","stepOffset":0},{"ingredients":[{"name":"English mustard","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":null,"unit":null},{"name":"ao nori","note":"dried seaweed flakes","optional":false,"quantity":null,"unit":null},{"name":"beni-shoga","note":"pickled red ginger","optional":false,"quantity":null,"unit":null},{"name":"kezuri-bushi / katsuobushi","note":"dried shaved tuna flakes","optional":false,"quantity":null,"unit":null},{"name":"mayonnaise","note":null,"optional":false,"quantity":null,"unit":null},{"name":"raw prawns","note":"heads and shells removed","optional":false,"quantity":"225","unit":"g"},{"name":"scallops","note":null,"optional":false,"quantity":"115","unit":"g"},{"name":"sunflower oil","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"sunflower oil","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":2,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"raw prawns","note":"heads and shells removed","quantity":"225","unit":"g"},{"name":"scallops","note":null,"quantity":"115","unit":"g"}],"number":3,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"Worcestershire sauce","note":null,"quantity":null,"unit":null},{"name":"English mustard","note":null,"quantity":null,"unit":null},{"name":"mayonnaise","note":null,"quantity":null,"unit":null},{"name":"kezuri-bushi / katsuobushi","note":"dried shaved tuna flakes","quantity":null,"unit":null},{"name":"ao nori","note":"dried seaweed flakes","quantity":null,"unit":null}],"number":5,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[{"name":"beni-shoga","note":"pickled red ginger","quantity":null,"unit":null}],"number":7,"type":"step"}],"name":"Okonomiyaki","stepOffset":1}]}
+{"image":"../../api/static/Savoury/Okonomiyaki.jpg","name":"Osaka-style Okonomiyaki","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"eggs","note":"beaten","optional":false,"quantity":"2","unit":null},{"name":"plain flour","note":null,"optional":false,"quantity":"400","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"spring onions","note":"roughly chopped","optional":false,"quantity":"4","unit":null},{"name":"water","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"white cabbage","note":"very finely shredded, excluding core","optional":false,"quantity":"400","unit":"g"}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"plain flour","note":null,"optional":false,"quantity":"400","unit":"g"},{"name":"water","note":null,"optional":false,"quantity":"200","unit":"ml"},{"name":"eggs","note":"beaten","optional":false,"quantity":"2","unit":null},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"spring onions","note":"roughly chopped","optional":false,"quantity":"4","unit":null},{"name":"white cabbage","note":"very finely shredded, excluding core","optional":false,"quantity":"400","unit":"g"}],"number":1,"type":"step"}],"name":"Batter","stepOffset":0},{"ingredients":[{"name":"English mustard","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":null,"unit":null},{"name":"ao nori","note":"dried seaweed flakes","optional":false,"quantity":null,"unit":null},{"name":"beni-shoga","note":"pickled red ginger","optional":false,"quantity":null,"unit":null},{"name":"kezuri-bushi / katsuobushi","note":"dried shaved tuna flakes","optional":false,"quantity":null,"unit":null},{"name":"mayonnaise","note":null,"optional":false,"quantity":null,"unit":null},{"name":"raw prawns","note":"heads and shells removed","optional":false,"quantity":"225","unit":"g"},{"name":"scallops","note":null,"optional":false,"quantity":"115","unit":"g"},{"name":"sunflower oil","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":2,"image":null,"ingredients":[{"name":"sunflower oil","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":2,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"raw prawns","note":"heads and shells removed","optional":false,"quantity":"225","unit":"g"},{"name":"scallops","note":null,"optional":false,"quantity":"115","unit":"g"}],"number":3,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":6,"image":null,"ingredients":[{"name":"Worcestershire sauce","note":null,"optional":false,"quantity":null,"unit":null},{"name":"English mustard","note":null,"optional":false,"quantity":null,"unit":null},{"name":"mayonnaise","note":null,"optional":false,"quantity":null,"unit":null},{"name":"kezuri-bushi / katsuobushi","note":"dried shaved tuna flakes","optional":false,"quantity":null,"unit":null},{"name":"ao nori","note":"dried seaweed flakes","optional":false,"quantity":null,"unit":null}],"number":5,"type":"step"},{"globalNumber":7,"image":null,"ingredients":[],"number":6,"type":"step"},{"globalNumber":8,"image":null,"ingredients":[{"name":"beni-shoga","note":"pickled red ginger","optional":false,"quantity":null,"unit":null}],"number":7,"type":"step"}],"name":"Okonomiyaki","stepOffset":1}]}
 </script>
 
 

@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","cookTime":"PT15M","description":"Classic light British scones","keywords":"british, dessert, sweet, vegetarian","name":"Scones","prepTime":"PT20M","recipeCategory":"Dessert","recipeCuisine":"British","recipeIngredient":["Lemon Curd","55 g butter (cold, cut into cubes)","25 g caster sugar","clotted cream","150 ml milk","pinch salt","225 g self-raising flour","strawberry jam"],"recipeInstructions":[{"@type":"HowToStep","text":"Preheat the oven to 220°C. Line a baking tray with greaseproof paper."},{"@type":"HowToStep","text":"Sift the self-raising flour and salt into a bowl. Using fingertips, lightly rub the butter into the flour until the mixture resembles breadcrumbs. Add the caster sugar and the milk and lightly mix until just combined. Avoid over mixing."},{"@type":"HowToStep","text":"Tip the mixture out onto a lightly floured work surface. Using the palm of the hand, flatten out the dough until it is about 2 cm / 1 inch thick (don't make too thin). Cut out 8-12 scones using a 58mm fluted cutter."},{"@type":"HowToStep","text":"Place the scones on to the lined baking tray and bake for 11 to 13 minutes, or until the scones are golden-brown and well-risen. Remove from the oven and place onto a wire rack until cool enough to handle."},{"@type":"HowToStep","text":"Serve the scones with clotted cream and either Lemon Curd or strawberry jam."}]}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Sweet.html" class="hover:text-text">Sweet</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Scones</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Scones
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -465,13 +466,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -480,7 +484,7 @@
                 <ul class="ingredient-list space-y-3">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <a href="../../recipe/Sweet/Lemon Curd.html" class="font-medium text-info hover:underline flex items-center gap-1">
@@ -501,7 +505,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -518,7 +522,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">caster sugar</span>
@@ -534,7 +538,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">clotted cream</span>
@@ -550,7 +554,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">milk</span>
@@ -566,7 +570,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -582,7 +586,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">self-raising flour</span>
@@ -598,7 +602,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">strawberry jam</span>
@@ -659,7 +663,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Preheat the oven to 220°C. Line a 
@@ -681,7 +685,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Sift the 
@@ -699,23 +703,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             self-raising flour: 225 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt: pinch,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 55 g <span class="italic text-faint break-words" aria-label="preparation: cold, cut into cubes">(cold, cut into cubes)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             caster sugar: 25 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             milk: 150 ml
                                         </span>
                                         
@@ -735,7 +739,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Tip the mixture out onto a lightly floured work surface. Using the palm of the hand, flatten out the dough until it is about 2 cm / 1 inch thick (don&#x27;t make too thin). Cut out 8-12 scones using a 
@@ -757,7 +761,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">4</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Place the scones on to the lined baking tray and bake for 11 to 
@@ -779,7 +783,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">5</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Serve the scones with 
@@ -793,16 +797,16 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             clotted cream,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             Lemon Curd,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
-                                            strawberry jam
+                                        <span class="inline-block max-w-full mr-3">
+                                            strawberry jam <span class="italic text-faint break-words">(optional)</span>
                                         </span>
                                         
                                     </div>
@@ -822,7 +826,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Scones","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Lemon Curd","note":null,"optional":false,"quantity":null,"unit":null},{"name":"butter","note":"cold, cut into cubes","optional":false,"quantity":"55","unit":"g"},{"name":"caster sugar","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"clotted cream","note":null,"optional":false,"quantity":null,"unit":null},{"name":"milk","note":null,"optional":false,"quantity":"150","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"self-raising flour","note":null,"optional":false,"quantity":"225","unit":"g"},{"name":"strawberry jam","note":null,"optional":true,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"self-raising flour","note":null,"quantity":"225","unit":"g"},{"name":"salt","note":null,"quantity":"pinch","unit":null},{"name":"butter","note":"cold, cut into cubes","quantity":"55","unit":"g"},{"name":"caster sugar","note":null,"quantity":"25","unit":"g"},{"name":"milk","note":null,"quantity":"150","unit":"ml"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"clotted cream","note":null,"quantity":null,"unit":null},{"name":"Lemon Curd","note":null,"quantity":null,"unit":null},{"name":"strawberry jam","note":null,"quantity":null,"unit":null}],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
+{"image":null,"name":"Scones","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"Lemon Curd","note":null,"optional":false,"quantity":null,"unit":null},{"name":"butter","note":"cold, cut into cubes","optional":false,"quantity":"55","unit":"g"},{"name":"caster sugar","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"clotted cream","note":null,"optional":false,"quantity":null,"unit":null},{"name":"milk","note":null,"optional":false,"quantity":"150","unit":"ml"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"self-raising flour","note":null,"optional":false,"quantity":"225","unit":"g"},{"name":"strawberry jam","note":null,"optional":true,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"self-raising flour","note":null,"optional":false,"quantity":"225","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":"pinch","unit":null},{"name":"butter","note":"cold, cut into cubes","optional":false,"quantity":"55","unit":"g"},{"name":"caster sugar","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"milk","note":null,"optional":false,"quantity":"150","unit":"ml"}],"number":2,"type":"step"},{"globalNumber":3,"image":null,"ingredients":[],"number":3,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[],"number":4,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"clotted cream","note":null,"optional":false,"quantity":null,"unit":null},{"name":"Lemon Curd","note":null,"optional":false,"quantity":null,"unit":null},{"name":"strawberry jam","note":null,"optional":true,"quantity":null,"unit":null}],"number":5,"type":"step"}],"name":null,"stepOffset":0}]}
 </script>
 
 

@@ -21,6 +21,7 @@
         // `--recipes-only` and nobody signed in: no shopping list or pantry.
         window.__RECIPES_ONLY__ = false;
     </script>
+    <script src="../../static/js/list-chip.js" defer></script>
     
     <style>
         .viewport {
@@ -344,17 +345,17 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Recipe","author":{"@type":"Person","name":"Rose Elliot"},"cookTime":"PT30M","description":"Crisp slices of aubergine in a creamy sauce","keywords":"british, savoury, starter, vegetarian","name":"Crispy Fried Aubergine with Parsley Sauce","prepTime":"PT15M","recipeCategory":"Starter","recipeCuisine":"British","recipeIngredient":["1 medium aubergine (about 225 g)","25 g butter","4 tbsp cream","1 egg (beaten)","1 tsp fresh dill (chopped, to garnish)","3 tbsp fresh parsley (chopped)","50 g ground almonds","300 ml milk","olive oil","pepper (freshly ground)","20 g plain flour","salt"],"recipeInstructions":[{"@type":"HowToStep","text":"Melt the butter in a saucepan and stir in the plain flour; when it froths, stir in half the milk, then beat well until it thickens. Stir in the rest of the milk and keep stirring vigorously over the heat, until the sauce is thick and smooth."},{"@type":"HowToStep","text":"Let the sauce simmer over a very low heat for about 7 minutes, checking to make sure it doesn't stick or burn. Then stir in the cream (if used), the fresh parsley and plenty of salt and pepper."},{"@type":"HowToStep","text":"Wash the aubergine and remove the stem. Cut the aubergine lengthwise into slices about 6 mm (1 inch) thick then season with salt and pepper."},{"@type":"HowToStep","text":"Mix the ground almonds with the fresh dill and some salt and pepper, and spread on a flat plate. Dip the aubergine slices first in egg and then into the ground almond mixture, making sure they are well-coated with almonds on both sides."},{"@type":"HowToStep","text":"Heat a little olive oil in a large frying pan then put in the aubergine slices. They will probably have to be cooked in two batches; turn on the grill so that the first batch can be kept warm. Fry the aubergine over a moderate heat for about 4 minutes per side, until crisp and golden on both sides and tender inside when pierced with a knife. Drain on kitchen paper, garnish with fresh dill and serve with the sauce."}],"recipeYield":"2"}</script>
 <div>
     <nav class="mb-4 breadcrumb print:hidden">
-        <ol class="flex items-center space-x-2 text-sm text-muted">
+        <ol class="flex flex-wrap items-center gap-x-2 text-sm text-muted">
             <li><a href="../../index.html" class="hover:text-text">Recipes</a></li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <a href="../../directory/Savoury.html" class="hover:text-text">Savoury</a>
                 
             </li>
             
-            <li class="flex items-center">
+            <li class="flex items-center min-w-0 wrap-anywhere">
                 <span class="mx-2 text-faint">/</span>
                 
                     <span class="text-text">Crispy Fried Aubergine</span>
@@ -371,11 +372,11 @@
 
         <!-- Title bar with scale and shopping list button -->
         <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6 print:flex-row print:items-center">
-            <h1 class="text-display font-bold text-text print:text-2xl">
+            <h1 class="text-display font-bold text-text min-w-0 break-words print:text-2xl">
                 Crispy Fried Aubergine with Parsley Sauce
             </h1>
             
-            <div class="flex flex-wrap items-center gap-2 lg:gap-3 print:hidden">
+            <div class="flex flex-wrap items-center gap-2 lg:gap-3 md:shrink-0 print:hidden">
                 
                 <button id="start-cooking-btn" onclick="startCookingMode()" class="btn btn-primary" title="Start Cooking">
                     <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -469,13 +470,16 @@
 
                 <!-- Custom metadata -->
                 
+
+                <!-- Metadata families (file, allergens, ...): one chip each -->
+                
             </div>
 
             
         </div>
     </div>
 
-    <div id="recipe-body" class="grid md:grid-cols-3 gap-8 mb-8">
+    <div id="recipe-body" class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
         <div class="md:col-span-1">
             <div class="card p-6">
                 <h2 class="text-title font-bold mb-4 text-accent-text">🥘 Ingredients</h2>
@@ -489,7 +493,7 @@
                 <ul class="ingredient-list space-y-3 mb-4">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">butter</span>
@@ -505,7 +509,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">cream</span>
@@ -523,7 +527,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh parsley</span>
@@ -540,7 +544,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">milk</span>
@@ -556,7 +560,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pepper</span>
@@ -573,7 +577,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">plain flour</span>
@@ -589,7 +593,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -614,7 +618,7 @@
                 <ul class="ingredient-list space-y-3 ">
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">aubergine</span>
@@ -631,7 +635,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">egg</span>
@@ -648,13 +652,13 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">fresh dill</span>
                             
                             
-                            <span class="row-note italic ml-1 break-words" aria-label="preparation: to garnish, chopped">(to garnish, chopped)</span>
+                            <span class="row-note italic ml-1 break-words" aria-label="preparation: chopped, to garnish">(chopped, to garnish)</span>
                             
                             
                         </div>
@@ -665,7 +669,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">ground almonds</span>
@@ -681,7 +685,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">olive oil</span>
@@ -697,7 +701,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">pepper</span>
@@ -713,7 +717,7 @@
                     </li>
                     
                     <li class="ingredient-row">
-                        <div class="flex-1 flex items-center">
+                        <div class="flex-1 min-w-0 flex flex-wrap items-center wrap-anywhere">
                             
                             
                             <span class="font-medium">salt</span>
@@ -775,7 +779,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Melt the 
@@ -791,15 +795,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             butter: 25 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             plain flour: 20 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             milk: 300 ml
                                         </span>
                                         
@@ -819,7 +823,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Let the sauce simmer over a very low heat for about 
@@ -837,19 +841,19 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
-                                            cream: 4 tbsp,
+                                        <span class="inline-block max-w-full mr-3">
+                                            cream: 4 tbsp <span class="italic text-faint break-words">(optional)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh parsley: 3 tbsp <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pepper <span class="italic text-faint break-words" aria-label="preparation: freshly ground">(freshly ground)</span>
                                         </span>
                                         
@@ -876,7 +880,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">1</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Wash the 
@@ -890,15 +894,15 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             aubergine: 1 medium <span class="italic text-faint break-words" aria-label="preparation: about 225 g">(about 225 g)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pepper
                                         </span>
                                         
@@ -918,7 +922,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">2</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Mix the 
@@ -936,23 +940,23 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             ground almonds: 50 g,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh dill: 1 tsp <span class="italic text-faint break-words" aria-label="preparation: chopped">(chopped)</span>,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             salt,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             pepper,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             egg: 1 <span class="italic text-faint break-words" aria-label="preparation: beaten">(beaten)</span>
                                         </span>
                                         
@@ -972,7 +976,7 @@
                             
                             <div class="flex gap-4">
                                 <div class="step-number">3</div>
-                                <div class="flex-1">
+                                <div class="flex-1 min-w-0 wrap-anywhere">
                                     <div class="step-body mb-2">
                                         
                                         Heat a little 
@@ -988,11 +992,11 @@
                                     
                                     <div class="step-refs">
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             olive oil,
                                         </span>
                                         
-                                        <span class="inline-block mr-3">
+                                        <span class="inline-block max-w-full mr-3">
                                             fresh dill <span class="italic text-faint break-words" aria-label="preparation: to garnish">(to garnish)</span>
                                         </span>
                                         
@@ -1013,7 +1017,7 @@
 </div>
 
 <script id="cooking-mode-data" type="application/json">
-{"image":null,"name":"Crispy Fried Aubergine with Parsley Sauce","noteLabel":"Note","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"butter","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"cream","note":null,"optional":true,"quantity":"4","unit":"tbsp"},{"name":"fresh parsley","note":"chopped","optional":false,"quantity":"3","unit":"tbsp"},{"name":"milk","note":null,"optional":false,"quantity":"300","unit":"ml"},{"name":"pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"plain flour","note":null,"optional":false,"quantity":"20","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"butter","note":null,"quantity":"25","unit":"g"},{"name":"plain flour","note":null,"quantity":"20","unit":"g"},{"name":"milk","note":null,"quantity":"300","unit":"ml"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"cream","note":null,"quantity":"4","unit":"tbsp"},{"name":"fresh parsley","note":"chopped","quantity":"3","unit":"tbsp"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"pepper","note":"freshly ground","quantity":null,"unit":null}],"number":2,"type":"step"}],"name":"Parsley Sauce","stepOffset":0},{"ingredients":[{"name":"aubergine","note":"about 225 g","optional":false,"quantity":"1","unit":"medium"},{"name":"egg","note":"beaten","optional":false,"quantity":"1","unit":null},{"name":"fresh dill","note":"chopped","optional":false,"quantity":"1","unit":"tsp"},{"name":"fresh dill","note":"to garnish","optional":false,"quantity":null,"unit":null},{"name":"ground almonds","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"olive oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"aubergine","note":"about 225 g","quantity":"1","unit":"medium"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"pepper","note":null,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"ground almonds","note":null,"quantity":"50","unit":"g"},{"name":"fresh dill","note":"chopped","quantity":"1","unit":"tsp"},{"name":"salt","note":null,"quantity":null,"unit":null},{"name":"pepper","note":null,"quantity":null,"unit":null},{"name":"egg","note":"beaten","quantity":"1","unit":null}],"number":2,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"olive oil","note":null,"quantity":null,"unit":null},{"name":"fresh dill","note":"to garnish","quantity":null,"unit":null}],"number":3,"type":"step"}],"name":"Aubergine Fritters","stepOffset":2}]}
+{"image":null,"name":"Crispy Fried Aubergine with Parsley Sauce","noteLabel":"Note","noteOptionalLabel":"({note}, optional)","optionalLabel":"(optional)","scale":1.0,"sections":[{"ingredients":[{"name":"butter","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"cream","note":null,"optional":true,"quantity":"4","unit":"tbsp"},{"name":"fresh parsley","note":"chopped","optional":false,"quantity":"3","unit":"tbsp"},{"name":"milk","note":null,"optional":false,"quantity":"300","unit":"ml"},{"name":"pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null},{"name":"plain flour","note":null,"optional":false,"quantity":"20","unit":"g"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":1,"image":null,"ingredients":[{"name":"butter","note":null,"optional":false,"quantity":"25","unit":"g"},{"name":"plain flour","note":null,"optional":false,"quantity":"20","unit":"g"},{"name":"milk","note":null,"optional":false,"quantity":"300","unit":"ml"}],"number":1,"type":"step"},{"globalNumber":2,"image":null,"ingredients":[{"name":"cream","note":null,"optional":true,"quantity":"4","unit":"tbsp"},{"name":"fresh parsley","note":"chopped","optional":false,"quantity":"3","unit":"tbsp"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":"freshly ground","optional":false,"quantity":null,"unit":null}],"number":2,"type":"step"}],"name":"Parsley Sauce","stepOffset":0},{"ingredients":[{"name":"aubergine","note":"about 225 g","optional":false,"quantity":"1","unit":"medium"},{"name":"egg","note":"beaten","optional":false,"quantity":"1","unit":null},{"name":"fresh dill","note":"chopped","optional":false,"quantity":"1","unit":"tsp"},{"name":"fresh dill","note":"to garnish","optional":false,"quantity":null,"unit":null},{"name":"ground almonds","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"olive oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null}],"items":[{"globalNumber":3,"image":null,"ingredients":[{"name":"aubergine","note":"about 225 g","optional":false,"quantity":"1","unit":"medium"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null}],"number":1,"type":"step"},{"globalNumber":4,"image":null,"ingredients":[{"name":"ground almonds","note":null,"optional":false,"quantity":"50","unit":"g"},{"name":"fresh dill","note":"chopped","optional":false,"quantity":"1","unit":"tsp"},{"name":"salt","note":null,"optional":false,"quantity":null,"unit":null},{"name":"pepper","note":null,"optional":false,"quantity":null,"unit":null},{"name":"egg","note":"beaten","optional":false,"quantity":"1","unit":null}],"number":2,"type":"step"},{"globalNumber":5,"image":null,"ingredients":[{"name":"olive oil","note":null,"optional":false,"quantity":null,"unit":null},{"name":"fresh dill","note":"to garnish","optional":false,"quantity":null,"unit":null}],"number":3,"type":"step"}],"name":"Aubergine Fritters","stepOffset":2}]}
 </script>
 
 
