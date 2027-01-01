@@ -1,5 +1,5 @@
 // Thouky's Recipes
-// Copyright © 2026 Alexander Thoukydides
+// Copyright © 2026-2027 Alexander Thoukydides
 
 // Reorder recipe metadata fields and sort tags (use --check to only report)
 

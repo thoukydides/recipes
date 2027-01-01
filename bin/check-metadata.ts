@@ -1,5 +1,5 @@
 // Thouky's Recipes
-// Copyright © 2026 Alexander Thoukydides
+// Copyright © 2026-2027 Alexander Thoukydides
 
 import { Parser, ScaledRecipeWithReport } from '@cooklang/cooklang';
 import { readdirSync, readFileSync } from 'node:fs';
